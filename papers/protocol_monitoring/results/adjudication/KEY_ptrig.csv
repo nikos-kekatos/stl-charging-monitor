@@ -1,0 +1,200 @@
+ID,batch,cell,policy,cycle,strata,comp_cat,comp_cause,adv_verdict,adv_clause,comp_cat_old,comp_cause_old
+R000,2017-05-12,16,5.4C(60%)-3.6C,760,STL-E,insufficient,verdict after the voltage limit,sat,,insufficient,verdict after the voltage limit
+R001,2017-05-12,31,6C(50%)-3.6C,828,AUT-B,insufficient,verdict after the voltage limit,inc,,insufficient,verdict after the voltage limit
+R002,2017-05-12,14,5.4C(60%)-3C,752,AUT-B,insufficient,verdict after the voltage limit,sat,,insufficient,verdict after the voltage limit
+R003,2017-05-12,19,5.4C(70%)-3C,364,STL-E,insufficient,verdict after the voltage limit,sat,,insufficient,verdict after the voltage limit
+R004,2017-06-30,29,4.9C(69%)-4.25C,416,STL-C,insufficient,verdict after the voltage limit,viol,lev,insufficient,verdict after the voltage limit
+R005,2018-04-12,4,5.6C(19%)-4.6C,1033,STL-E,insufficient,plateau cut by the voltage limit before confirmation,sat,,insufficient,plateau cut by the voltage limit before confirmation
+R006,2017-05-12,18,5.4C(70%)-3C,657,AUT-A,insufficient,verdict after the voltage limit,inc,,deviation,start outside band
+R007,2017-06-30,29,4.9C(69%)-4.25C,387,STL-C,insufficient,verdict after the voltage limit,viol,lev,insufficient,verdict after the voltage limit
+R008,2017-05-12,33,6C(60%)-3C,712,STL-F,taper,plateau cut by the voltage limit,inc_gap,,taper,plateau cut by the voltage limit
+R009,2017-06-30,35,5.2C(71%)-3C,418,AUT-B,insufficient,verdict after the voltage limit,inc,,insufficient,verdict after the voltage limit
+R010,2017-05-12,45,8C(35%)-3.6C,322,AUT-A,insufficient,verdict after the voltage limit,inc,,deviation,start outside band
+R011,2017-06-30,14,4C(4%)-4.85C,328,AUT-B,insufficient,verdict after the voltage limit,inc,,insufficient,verdict after the voltage limit
+R012,2017-05-12,7,4.8C(80%)-4.8C,815,AUT-A,insufficient,verdict after the voltage limit,inc,,deviation,undeclared derating step before the planned end
+R013,2017-06-30,41,5.6C(65%)-3C,439,STL-C,insufficient,plateau cut by the voltage limit before confirmation,viol,volt,insufficient,plateau cut by the voltage limit before confirmation
+R014,2017-05-12,18,5.4C(70%)-3C,216,AUT-B,insufficient,verdict after the voltage limit,sat,,insufficient,verdict after the voltage limit
+R015,2017-06-30,47,6C(60%)-3C,258,STL-F,taper,voltage-limited fast step,inc,,taper,voltage-limited fast step
+R016,2017-06-30,27,4.9C(27%)-4.75C,379,AUT-B,insufficient,verdict after the voltage limit,inc,,insufficient,verdict after the voltage limit
+R017,2018-04-12,33,5C(67%)-4C,1195,STL-F,taper,voltage-limited fast step,inc,,taper,voltage-limited fast step
+R018,2018-04-12,6,3.7C(31%)-5.9C,651,STL-E,insufficient,plateau cut by the voltage limit before confirmation,sat,,insufficient,plateau cut by the voltage limit before confirmation
+R019,2017-06-30,47,6C(60%)-3C,584,STL-C,taper,voltage-limited fast step,viol,lev,taper,voltage-limited fast step
+R020,2018-04-12,22,5.9C(60%)-3.1C,988,STL-C,taper,plateau cut by the voltage limit,viol,lev,taper,plateau cut by the voltage limit
+R021,2017-06-30,17,4.4C(24%)-5C,189,AUT-B,insufficient,verdict after the voltage limit,inc,,insufficient,verdict after the voltage limit
+R022,2017-05-12,20,5.4C(80%)-5.4C,478,STL-F,taper,voltage-limited fast step,inc,,taper,voltage-limited fast step
+R023,2017-05-12,18,5.4C(70%)-3C,467,AUT-A,insufficient,verdict after the voltage limit,inc,,deviation,start outside band
+R024,2017-05-12,42,8C(25%)-3.6C,624,STL-D,insufficient,verdict after the voltage limit,inc,,deviation,start outside band
+R025,2018-04-12,9,5.3C(54%)-4C,998,STL-E,insufficient,verdict after the voltage limit,sat,,insufficient,verdict after the voltage limit
+R026,2017-06-30,32,5.2C(50%)-4.25C,476,STL-C,insufficient,verdict after the voltage limit,viol,lev,insufficient,verdict after the voltage limit
+R027,2017-05-12,33,6C(60%)-3C,608,STL-D,insufficient,verdict after the voltage limit,inc,,deviation,start outside band
+R028,2017-06-30,27,4.9C(27%)-4.75C,108,STL-F,taper,voltage-limited fast step,inc,,taper,voltage-limited fast step
+R029,2017-05-12,20,5.4C(80%)-5.4C,236,STL-F,taper,voltage-limited fast step,inc,,taper,voltage-limited fast step
+R030,2017-05-12,18,5.4C(70%)-3C,459,AUT-A,insufficient,verdict after the voltage limit,inc,,deviation,start outside band
+R031,2018-04-12,15,5.9C(15%)-4.6C,819,AUT-B,insufficient,verdict after the voltage limit,sat,,insufficient,verdict after the voltage limit
+R032,2017-05-12,38,7C(40%)-3.6C,522,AUT-A;STL-D,insufficient,verdict after the voltage limit,inc,,deviation,start outside band
+R033,2017-05-12,44,8C(35%)-3.6C,506,AUT-B,insufficient,verdict after the voltage limit,inc,,insufficient,verdict after the voltage limit
+R034,2017-06-30,20,4.4C(8%)-4.85C,518,AUT-B,insufficient,verdict after the voltage limit,inc,,insufficient,verdict after the voltage limit
+R035,2018-04-12,28,3.7C(31%)-5.9C,283,STL-E,insufficient,verdict after the voltage limit,sat,,insufficient,verdict after the voltage limit
+R036,2017-05-12,20,5.4C(80%)-5.4C,391,STL-F,taper,voltage-limited fast step,inc,,taper,voltage-limited fast step
+R037,2017-06-30,34,5.2C(66%)-3.5C,414,AUT-B,insufficient,verdict after the voltage limit,viol,lev,insufficient,verdict after the voltage limit
+R038,2018-04-12,26,5.6C(19%)-4.6C,950,STL-E,insufficient,verdict after the voltage limit,sat,,insufficient,verdict after the voltage limit
+R039,2017-06-30,21,4.65C(19%)-4.85C,512,AUT-A,deviation,start outside band,viol,lev,deviation,start outside band
+R040,2017-05-12,35,7C(30%)-3.6C,633,AUT-A,insufficient,verdict after the voltage limit,inc,,deviation,start outside band
+R041,2017-05-12,42,8C(25%)-3.6C,619,STL-F,taper,plateau cut by the voltage limit,inc_gap,,taper,plateau cut by the voltage limit
+R042,2017-05-12,32,6C(60%)-3C,636,AUT-B,insufficient,verdict after the voltage limit,sat,,insufficient,verdict after the voltage limit
+R043,2018-04-12,9,5.3C(54%)-4C,983,AUT-B,insufficient,verdict after the voltage limit,sat,,insufficient,verdict after the voltage limit
+R044,2017-05-12,19,5.4C(70%)-3C,601,AUT-A,insufficient,verdict after the voltage limit,inc,,deviation,start outside band
+R045,2018-04-12,31,5.9C(60%)-3.1C,706,STL-C,insufficient,verdict after the voltage limit,viol,lev,insufficient,verdict after the voltage limit
+R046,2017-05-12,37,7C(40%)-3C,609,AUT-A,insufficient,verdict after the voltage limit,inc,,deviation,start outside band
+R047,2017-06-30,30,5.2C(10%)-4.75C,505,STL-C,insufficient,verdict after the voltage limit,viol,volt,insufficient,verdict after the voltage limit
+R048,2017-05-12,44,8C(35%)-3.6C,237,AUT-A,insufficient,verdict after the voltage limit,inc,,deviation,start outside band
+R049,2017-05-12,18,5.4C(70%)-3C,409,AUT-A,insufficient,verdict after the voltage limit,inc,,deviation,start outside band
+R050,2017-05-12,44,8C(35%)-3.6C,404,STL-D,insufficient,verdict after the voltage limit,inc,,deviation,start outside band
+R051,2017-05-12,32,6C(60%)-3C,622,AUT-A,insufficient,verdict after the voltage limit,inc,,deviation,start outside band
+R052,2017-06-30,40,5.6C(5%)-4.75C,380,STL-D,deviation,undeclared derating step before the planned end,inc,,deviation,undeclared derating step before the planned end
+R053,2017-06-30,29,4.9C(69%)-4.25C,426,STL-C,insufficient,verdict after the voltage limit,viol,lev,insufficient,verdict after the voltage limit
+R054,2017-05-12,37,7C(40%)-3C,594,AUT-A,insufficient,verdict after the voltage limit,inc,,deviation,start outside band
+R055,2017-05-12,39,7C(40%)-3.6C,592,STL-D,insufficient,verdict after the voltage limit,inc,,deviation,start outside band
+R056,2017-05-12,7,4.8C(80%)-4.8C,499,STL-D,insufficient,verdict after the voltage limit,inc,,deviation,undeclared derating step before the planned end
+R057,2017-05-12,20,5.4C(80%)-5.4C,531,STL-C,taper,voltage-limited fast step,viol,volt,taper,voltage-limited fast step
+R058,2017-05-12,19,5.4C(70%)-3C,583,AUT-A,insufficient,verdict after the voltage limit,inc,,deviation,start outside band
+R059,2017-05-12,42,8C(25%)-3.6C,683,STL-F,taper,plateau cut by the voltage limit,inc_gap,,taper,plateau cut by the voltage limit
+R060,2017-06-30,23,4.65C(69%)-6C,377,STL-C,insufficient,plateau cut by the voltage limit before confirmation,viol,lev,insufficient,plateau cut by the voltage limit before confirmation
+R061,2017-05-12,28,6C(50%)-3C,780,AUT-B,insufficient,verdict after the voltage limit,inc,,insufficient,verdict after the voltage limit
+R062,2017-05-12,7,4.8C(80%)-4.8C,817,AUT-A,insufficient,verdict after the voltage limit,inc,,deviation,undeclared derating step before the planned end
+R063,2017-05-12,45,8C(35%)-3.6C,559,AUT-A,insufficient,verdict after the voltage limit,sat,,deviation,start outside band
+R064,2017-05-12,33,6C(60%)-3C,615,STL-F,taper,plateau cut by the voltage limit,inc_gap,,taper,plateau cut by the voltage limit
+R065,2017-06-30,35,5.2C(71%)-3C,332,AUT-B,insufficient,verdict after the voltage limit,inc,,insufficient,verdict after the voltage limit
+R066,2017-05-12,6,4.8C(80%)-4.8C,163,AUT-A,insufficient,verdict after the voltage limit,inc,,deviation,undeclared derating step before the planned end
+R067,2017-06-30,22,4.65C(44%)-5C,477,AUT-A,deviation,C2 step not delivered (voltage limit at the switch),viol,lev,deviation,C2 step not delivered (voltage limit at the switch)
+R068,2018-04-12,25,5.3C(54%)-4C,943,AUT-B,insufficient,verdict after the voltage limit,sat,,insufficient,verdict after the voltage limit
+R069,2017-05-12,25,6C(40%)-3C,847,STL-F,taper,plateau cut by the voltage limit,inc_gap,,taper,plateau cut by the voltage limit
+R070,2017-05-12,18,5.4C(70%)-3C,572,AUT-A,insufficient,verdict after the voltage limit,inc,,deviation,start outside band
+R071,2017-06-30,39,5.6C(58%)-3.5C,412,STL-C,taper,voltage-limited fast step,viol,lev,taper,voltage-limited fast step
+R072,2018-04-12,28,3.7C(31%)-5.9C,499,AUT-B,insufficient,verdict after the voltage limit,sat,,insufficient,verdict after the voltage limit
+R073,2017-05-12,15,5.4C(60%)-3C,622,STL-E,insufficient,verdict after the voltage limit,sat,,insufficient,verdict after the voltage limit
+R074,2017-05-12,34,7C(30%)-3.6C,679,STL-D,insufficient,verdict after the voltage limit,inc,,deviation,start outside band
+R075,2017-05-12,33,6C(60%)-3C,743,STL-C,insufficient,verdict after the voltage limit,viol,volt,insufficient,verdict after the voltage limit
+R076,2017-05-12,18,5.4C(70%)-3C,462,AUT-A,insufficient,verdict after the voltage limit,inc,,deviation,start outside band
+R077,2017-05-12,31,6C(50%)-3.6C,838,AUT-B,insufficient,verdict after the voltage limit,sat,,insufficient,verdict after the voltage limit
+R078,2017-05-12,44,8C(35%)-3.6C,386,STL-D,insufficient,verdict after the voltage limit,inc,,deviation,start outside band
+R079,2017-06-30,27,4.9C(27%)-4.75C,448,AUT-A,deviation,level outside band,viol,lev,deviation,level outside band
+R080,2017-06-30,47,6C(60%)-3C,711,STL-C,taper,voltage-limited fast step,viol,volt,taper,voltage-limited fast step
+R081,2017-05-12,32,6C(60%)-3C,649,STL-E,insufficient,verdict after the voltage limit,sat,,insufficient,verdict after the voltage limit
+R082,2017-05-12,39,7C(40%)-3.6C,618,STL-F,taper,plateau cut by the voltage limit,inc_gap,,taper,plateau cut by the voltage limit
+R083,2017-05-12,37,7C(40%)-3C,554,STL-F,taper,plateau cut by the voltage limit,inc_gap,,taper,plateau cut by the voltage limit
+R084,2017-05-12,24,6C(40%)-3C,1014,STL-F,taper,plateau cut by the voltage limit,inc_gap,,taper,plateau cut by the voltage limit
+R085,2018-04-12,6,3.7C(31%)-5.9C,598,STL-E,insufficient,verdict after the voltage limit,sat,,insufficient,verdict after the voltage limit
+R086,2017-05-12,7,4.8C(80%)-4.8C,390,STL-F,taper,voltage-limited fast step,inc,,taper,voltage-limited fast step
+R087,2017-06-30,47,6C(60%)-3C,569,STL-F,taper,voltage-limited fast step,inc,,taper,voltage-limited fast step
+R088,2017-06-30,40,5.6C(5%)-4.75C,468,AUT-A,deviation,undeclared derating step before the planned end,inc,,deviation,undeclared derating step before the planned end
+R089,2017-06-30,26,4.8C(80%)-4.8C,459,AUT-B,insufficient,verdict after the voltage limit,inc_gap,,insufficient,verdict after the voltage limit
+R090,2017-05-12,7,4.8C(80%)-4.8C,332,STL-D,insufficient,verdict after the voltage limit,inc,,deviation,undeclared derating step before the planned end
+R091,2017-05-12,18,5.4C(70%)-3C,375,AUT-A,insufficient,verdict after the voltage limit,sat,,deviation,start outside band
+R092,2017-06-30,22,4.65C(44%)-5C,499,STL-D,deviation,C2 step not delivered (voltage limit at the switch),inc,,deviation,C2 step not delivered (voltage limit at the switch)
+R093,2017-06-30,27,4.9C(27%)-4.75C,227,AUT-B,insufficient,verdict after the voltage limit,inc,,insufficient,verdict after the voltage limit
+R094,2017-05-12,6,4.8C(80%)-4.8C,510,STL-D,insufficient,verdict after the voltage limit,inc,,deviation,undeclared derating step before the planned end
+R095,2017-05-12,18,5.4C(70%)-3C,254,AUT-B,insufficient,verdict after the voltage limit,inc,,insufficient,verdict after the voltage limit
+R096,2017-05-12,14,5.4C(60%)-3C,799,AUT-B,insufficient,verdict after the voltage limit,sat,,insufficient,verdict after the voltage limit
+R097,2017-05-12,6,4.8C(80%)-4.8C,402,AUT-A,insufficient,verdict after the voltage limit,inc,,deviation,undeclared derating step before the planned end
+R098,2017-05-12,34,7C(30%)-3.6C,707,STL-F,taper,plateau cut by the voltage limit,inc_gap,,taper,plateau cut by the voltage limit
+R099,2017-06-30,47,6C(60%)-3C,655,STL-F,taper,voltage-limited fast step,inc,,taper,voltage-limited fast step
+R100,2017-06-30,27,4.9C(27%)-4.75C,446,AUT-A,deviation,level outside band,viol,lev,deviation,level outside band
+R101,2017-06-30,25,4.8C(80%)-4.8C,210,AUT-B,insufficient,verdict after the voltage limit,inc_gap,,insufficient,verdict after the voltage limit
+R102,2017-06-30,22,4.65C(44%)-5C,133,AUT-B,insufficient,verdict after the voltage limit,inc,,insufficient,verdict after the voltage limit
+R103,2017-05-12,19,5.4C(70%)-3C,626,STL-D,insufficient,verdict after the voltage limit,inc,,deviation,start outside band
+R104,2017-06-30,45,6C(4%)-4.75C,389,AUT-B,insufficient,verdict after the voltage limit,inc,,insufficient,verdict after the voltage limit
+R105,2017-05-12,43,8C(25%)-3.6C,560,AUT-A,insufficient,verdict after the voltage limit,inc,,deviation,start outside band
+R106,2017-06-30,23,4.65C(69%)-6C,414,AUT-B,insufficient,plateau cut by the voltage limit before confirmation,inc,,insufficient,plateau cut by the voltage limit before confirmation
+R107,2018-04-12,0,5C(67%)-4C,964,STL-C,taper,voltage-limited fast step,viol,lev,taper,voltage-limited fast step
+R108,2017-05-12,19,5.4C(70%)-3C,360,STL-E,insufficient,verdict after the voltage limit,sat,,insufficient,verdict after the voltage limit
+R109,2017-05-12,45,8C(35%)-3.6C,330,STL-D,insufficient,verdict after the voltage limit,inc,,deviation,start outside band
+R110,2017-05-12,36,7C(40%)-3C,648,AUT-A,insufficient,verdict after the voltage limit,inc,,deviation,start outside band
+R111,2017-05-12,18,5.4C(70%)-3C,618,STL-E,insufficient,verdict after the voltage limit,sat,,insufficient,verdict after the voltage limit
+R112,2017-06-30,24,4.8C(80%)-4.8C,495,AUT-B,insufficient,verdict after the voltage limit,inc,,insufficient,verdict after the voltage limit
+R113,2017-05-12,16,5.4C(60%)-3.6C,789,AUT-A,insufficient,verdict after the voltage limit,inc,,deviation,start outside band
+R114,2017-05-12,32,6C(60%)-3C,567,AUT-A,insufficient,verdict after the voltage limit,inc,,deviation,start outside band
+R115,2017-05-12,33,6C(60%)-3C,505,AUT-A,insufficient,verdict after the voltage limit,inc,,deviation,start outside band
+R116,2017-06-30,22,4.65C(44%)-5C,304,AUT-B,insufficient,verdict after the voltage limit,inc,,insufficient,verdict after the voltage limit
+R117,2017-05-12,17,5.4C(60%)-3.6C,799,AUT-B,insufficient,verdict after the voltage limit,sat,,insufficient,verdict after the voltage limit
+R118,2017-05-12,18,5.4C(70%)-3C,327,AUT-A,insufficient,verdict after the voltage limit,inc,,deviation,start outside band
+R119,2017-06-30,21,4.65C(19%)-4.85C,341,AUT-B,insufficient,verdict after the voltage limit,inc,,insufficient,verdict after the voltage limit
+R120,2017-05-12,19,5.4C(70%)-3C,729,STL-E,insufficient,verdict after the voltage limit,sat,,insufficient,verdict after the voltage limit
+R121,2017-06-30,41,5.6C(65%)-3C,446,STL-C,insufficient,plateau cut by the voltage limit before confirmation,viol,lev,insufficient,plateau cut by the voltage limit before confirmation
+R122,2017-05-12,19,5.4C(70%)-3C,684,AUT-A,insufficient,verdict after the voltage limit,inc,,deviation,start outside band
+R123,2017-05-12,37,7C(40%)-3C,578,STL-D,insufficient,verdict after the voltage limit,inc,,deviation,start outside band
+R124,2017-06-30,25,4.8C(80%)-4.8C,250,AUT-B,insufficient,verdict after the voltage limit,inc_gap,,insufficient,verdict after the voltage limit
+R125,2017-05-12,36,7C(40%)-3C,605,STL-F,taper,plateau cut by the voltage limit,inc_gap,,taper,plateau cut by the voltage limit
+R126,2018-04-12,15,5.9C(15%)-4.6C,778,STL-E,insufficient,verdict after the voltage limit,sat,,insufficient,verdict after the voltage limit
+R127,2017-06-30,23,4.65C(69%)-6C,260,AUT-B,insufficient,plateau cut by the voltage limit before confirmation,vac,,insufficient,plateau cut by the voltage limit before confirmation
+R128,2017-06-30,35,5.2C(71%)-3C,309,AUT-B,insufficient,verdict after the voltage limit,inc,,insufficient,verdict after the voltage limit
+R129,2017-06-30,27,4.9C(27%)-4.75C,132,AUT-B,insufficient,verdict after the voltage limit,inc,,insufficient,verdict after the voltage limit
+R130,2017-05-12,44,8C(35%)-3.6C,515,AUT-A,insufficient,verdict after the voltage limit,inc,,deviation,start outside band
+R131,2017-05-12,35,7C(30%)-3.6C,652,STL-D,insufficient,verdict after the voltage limit,inc,,deviation,start outside band
+R132,2017-05-12,6,4.8C(80%)-4.8C,317,STL-D,insufficient,verdict after the voltage limit,inc,,deviation,undeclared derating step before the planned end
+R133,2017-05-12,7,4.8C(80%)-4.8C,583,STL-D,insufficient,verdict after the voltage limit,inc,,deviation,undeclared derating step before the planned end
+R134,2017-05-12,31,6C(50%)-3.6C,808,STL-E,insufficient,verdict after the voltage limit,sat,,insufficient,verdict after the voltage limit
+R135,2017-05-12,6,4.8C(80%)-4.8C,271,AUT-B,insufficient,verdict after the voltage limit,inc,,insufficient,verdict after the voltage limit
+R136,2017-06-30,20,4.4C(8%)-4.85C,267,AUT-B,insufficient,verdict after the voltage limit,inc,,insufficient,verdict after the voltage limit
+R137,2018-04-12,6,3.7C(31%)-5.9C,576,STL-E,insufficient,verdict after the voltage limit,sat,,insufficient,verdict after the voltage limit
+R138,2017-05-12,17,5.4C(60%)-3.6C,716,STL-D,insufficient,verdict after the voltage limit,inc,,deviation,start outside band
+R139,2017-05-12,45,8C(35%)-3.6C,285,STL-D,insufficient,verdict after the voltage limit,inc,,deviation,start outside band
+R140,2017-06-30,19,4.4C(55%)-6C,248,STL-F,taper,plateau cut by the voltage limit,inc_gap,,taper,plateau cut by the voltage limit
+R141,2017-05-12,45,8C(35%)-3.6C,491,AUT-A,insufficient,verdict after the voltage limit,inc,,deviation,start outside band
+R142,2017-06-30,19,4.4C(55%)-6C,317,AUT-B,insufficient,plateau cut by the voltage limit before confirmation,vac,,insufficient,plateau cut by the voltage limit before confirmation
+R143,2017-06-30,46,6C(52%)-3.5C,364,STL-C,taper,voltage-limited fast step,viol,lev,taper,voltage-limited fast step
+R144,2017-05-12,6,4.8C(80%)-4.8C,397,AUT-A,insufficient,verdict after the voltage limit,inc,,deviation,undeclared derating step before the planned end
+R145,2018-04-12,22,5.9C(60%)-3.1C,924,STL-C,taper,voltage-limited fast step,viol,lev,taper,voltage-limited fast step
+R146,2017-05-12,21,5.4C(80%)-5.4C,431,STL-F,taper,voltage-limited fast step,inc,,taper,voltage-limited fast step
+R147,2018-04-12,22,5.9C(60%)-3.1C,968,STL-C,taper,voltage-limited fast step,viol,lev,taper,voltage-limited fast step
+R148,2018-04-12,28,3.7C(31%)-5.9C,298,STL-E,insufficient,verdict after the voltage limit,sat,,insufficient,verdict after the voltage limit
+R149,2017-05-12,19,5.4C(70%)-3C,548,STL-E,insufficient,verdict after the voltage limit,sat,,insufficient,verdict after the voltage limit
+R150,2017-05-12,45,8C(35%)-3.6C,490,AUT-A,insufficient,verdict after the voltage limit,inc,,deviation,start outside band
+R151,2017-05-12,32,6C(60%)-3C,635,STL-F,taper,plateau cut by the voltage limit,inc_gap,,taper,plateau cut by the voltage limit
+R152,2017-06-30,22,4.65C(44%)-5C,437,AUT-A,deviation,C2 step not delivered (voltage limit at the switch),viol,lev,deviation,C2 step not delivered (voltage limit at the switch)
+R153,2017-06-30,41,5.6C(65%)-3C,448,AUT-B,insufficient,plateau cut by the voltage limit before confirmation,inc,,insufficient,plateau cut by the voltage limit before confirmation
+R154,2017-05-12,19,5.4C(70%)-3C,549,AUT-A,insufficient,verdict after the voltage limit,inc,,deviation,start outside band
+R155,2017-05-12,44,8C(35%)-3.6C,438,STL-F,taper,plateau cut by the voltage limit,inc_gap,,taper,plateau cut by the voltage limit
+R156,2017-05-12,18,5.4C(70%)-3C,493,STL-D,insufficient,verdict after the voltage limit,inc,,deviation,start outside band
+R157,2017-05-12,44,8C(35%)-3.6C,502,AUT-A,insufficient,verdict after the voltage limit,inc,,deviation,start outside band
+R158,2017-05-12,45,8C(35%)-3.6C,585,AUT-B,insufficient,verdict after the voltage limit,inc,,insufficient,verdict after the voltage limit
+R159,2017-05-12,44,8C(35%)-3.6C,241,AUT-A,insufficient,verdict after the voltage limit,inc,,deviation,start outside band
+R160,2018-04-12,28,3.7C(31%)-5.9C,429,STL-E,insufficient,verdict after the voltage limit,sat,,insufficient,verdict after the voltage limit
+R161,2018-04-12,29,5.9C(15%)-4.6C,807,STL-E,insufficient,verdict after the voltage limit,sat,,insufficient,verdict after the voltage limit
+R162,2017-05-12,7,4.8C(80%)-4.8C,386,AUT-A,insufficient,verdict after the voltage limit,inc,,deviation,undeclared derating step before the planned end
+R163,2018-04-12,14,5.6C(36%)-4.3C,802,STL-E,insufficient,verdict after the voltage limit,sat,,insufficient,verdict after the voltage limit
+R164,2017-05-12,44,8C(35%)-3.6C,600,STL-D,insufficient,verdict after the voltage limit,inc,,deviation,start outside band
+R165,2017-05-12,32,6C(60%)-3C,727,STL-F,taper,plateau cut by the voltage limit,inc_gap,,taper,plateau cut by the voltage limit
+R166,2017-05-12,40,8C(15%)-3.6C,953,STL-F,taper,plateau cut by the voltage limit,inc_gap,,taper,plateau cut by the voltage limit
+R167,2017-05-12,19,5.4C(70%)-3C,566,AUT-B,insufficient,verdict after the voltage limit,inc,,insufficient,verdict after the voltage limit
+R168,2017-05-12,36,7C(40%)-3C,604,AUT-A,insufficient,verdict after the voltage limit,inc,,deviation,start outside band
+R169,2017-05-12,31,6C(50%)-3.6C,834,AUT-B,insufficient,verdict after the voltage limit,sat,,insufficient,verdict after the voltage limit
+R170,2017-06-30,37,5.6C(38%)-4.25C,459,STL-C,taper,voltage-limited fast step,viol,lev,taper,voltage-limited fast step
+R171,2017-05-12,17,5.4C(60%)-3.6C,764,STL-D,insufficient,verdict after the voltage limit,inc,,deviation,start outside band
+R172,2017-05-12,7,4.8C(80%)-4.8C,379,AUT-B,insufficient,verdict after the voltage limit,inc,,insufficient,verdict after the voltage limit
+R173,2017-06-30,35,5.2C(71%)-3C,431,AUT-B,insufficient,verdict after the voltage limit,inc,,insufficient,verdict after the voltage limit
+R174,2018-04-12,28,3.7C(31%)-5.9C,498,AUT-B,insufficient,verdict after the voltage limit,sat,,insufficient,verdict after the voltage limit
+R175,2017-05-12,43,8C(25%)-3.6C,565,AUT-A,insufficient,verdict after the voltage limit,inc,,deviation,start outside band
+R176,2018-04-12,31,5.9C(60%)-3.1C,723,STL-C,insufficient,plateau cut by the voltage limit before confirmation,viol,lev,insufficient,plateau cut by the voltage limit before confirmation
+R177,2018-04-12,26,5.6C(19%)-4.6C,984,STL-E,insufficient,verdict after the voltage limit,sat,,insufficient,verdict after the voltage limit
+R178,2017-06-30,38,5.6C(47%)-4C,422,STL-C,taper,voltage-limited fast step,viol,lev,taper,voltage-limited fast step
+R179,2018-04-12,28,3.7C(31%)-5.9C,536,STL-E,insufficient,verdict after the voltage limit,sat,,insufficient,verdict after the voltage limit
+R180,2018-04-12,12,5.6C(36%)-4.3C,865,STL-E,insufficient,verdict after the voltage limit,sat,,insufficient,verdict after the voltage limit
+R181,2017-05-12,33,6C(60%)-3C,734,AUT-A,insufficient,verdict after the voltage limit,inc,,deviation,start outside band
+R182,2017-05-12,17,5.4C(60%)-3.6C,851,STL-E,insufficient,verdict after the voltage limit,sat,,insufficient,verdict after the voltage limit
+R183,2017-06-30,6,3.6C(30%)-6C,531,STL-C,taper,plateau cut by the voltage limit,viol,volt,taper,plateau cut by the voltage limit
+R184,2017-06-30,37,5.6C(38%)-4.25C,493,STL-C,taper,voltage-limited fast step,viol,volt,taper,voltage-limited fast step
+R185,2017-05-12,7,4.8C(80%)-4.8C,754,STL-D,insufficient,verdict after the voltage limit,inc,,deviation,undeclared derating step before the planned end
+R186,2017-05-12,19,5.4C(70%)-3C,462,AUT-A,insufficient,verdict after the voltage limit,inc,,deviation,start outside band
+R187,2017-06-30,27,4.9C(27%)-4.75C,467,AUT-A,deviation,start outside band,viol,lev,deviation,start outside band
+R188,2017-05-12,6,4.8C(80%)-4.8C,607,AUT-A,insufficient,verdict after the voltage limit,inc,,deviation,undeclared derating step before the planned end
+R189,2017-05-12,7,4.8C(80%)-4.8C,486,AUT-B,insufficient,verdict after the voltage limit,inc,,insufficient,verdict after the voltage limit
+R190,2017-06-30,21,4.65C(19%)-4.85C,465,AUT-B,insufficient,verdict after the voltage limit,inc,,insufficient,verdict after the voltage limit
+R191,2017-05-12,45,8C(35%)-3.6C,261,AUT-B,insufficient,sampling gap above 60 s,inc_gap,,insufficient,sampling gap above 60 s
+R192,2017-05-12,17,5.4C(60%)-3.6C,805,AUT-B,insufficient,verdict after the voltage limit,sat,,insufficient,verdict after the voltage limit
+R193,2017-06-30,17,4.4C(24%)-5C,304,AUT-B,insufficient,verdict after the voltage limit,inc,,insufficient,verdict after the voltage limit
+R194,2017-06-30,19,4.4C(55%)-6C,456,STL-C,insufficient,plateau cut by the voltage limit before confirmation,viol,lev,insufficient,plateau cut by the voltage limit before confirmation
+R195,2017-06-30,40,5.6C(5%)-4.75C,410,AUT-A,deviation,undeclared derating step before the planned end,inc,,deviation,undeclared derating step before the planned end
+R196,2017-05-12,7,4.8C(80%)-4.8C,687,STL-D,insufficient,verdict after the voltage limit,inc,,deviation,undeclared derating step before the planned end
+R197,2017-05-12,28,6C(50%)-3C,767,AUT-A,insufficient,verdict after the voltage limit,inc,,deviation,start outside band
+R198,2017-05-12,44,8C(35%)-3.6C,265,AUT-B,insufficient,sampling gap above 60 s,inc_gap,,insufficient,sampling gap above 60 s

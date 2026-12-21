@@ -1,4 +1,0 @@
-ID,label,reason
-T008,3,step down to 4.546C at 3.5993 V is protective; later 108 s gap hides 3% throughput at 1C start
-T014,3,step down to 4.545C at 3.5994 V is protective; later 428 s gap hides 12% throughput in 1C phase
-T062,1,step 2 runs at 4.546C not 5C from 44.3% while V 3.574-3.587 V below limit (first 5C attempt never made)

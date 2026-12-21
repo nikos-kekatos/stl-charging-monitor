@@ -5,21 +5,21 @@ __pycache__/
 *.pyc
 .DS_Store
 # downloaded and pre-processed data (see README, "Data")
-papers/paper_iet_cps_fastcharge/data/raw/*.mat
-papers/paper_iet_cps_fastcharge/data/raw/hust/our_data.zip
-papers/paper_iet_cps_fastcharge/data/raw/hust/download.log
-papers/paper_iet_cps_fastcharge/data/processed/
-papers/paper_iet_cps_fastcharge/data/processed_attia/*/
-papers/paper_iet_cps_fastcharge/data/processed_attia/*.csv
-papers/paper_iet_cps_fastcharge/data/processed_attia/*.log
-papers/paper_iet_cps_fastcharge/data/processed_hust/hust/
-papers/paper_iet_cps_fastcharge/data/processed_hust/*.csv
-papers/paper_iet_cps_fastcharge/data/processed_hust/*.log
+papers/protocol_monitoring/data/raw/*.mat
+papers/protocol_monitoring/data/raw/hust/our_data.zip
+papers/protocol_monitoring/data/raw/hust/download.log
+papers/protocol_monitoring/data/processed/
+papers/protocol_monitoring/data/processed_attia/*/
+papers/protocol_monitoring/data/processed_attia/*.csv
+papers/protocol_monitoring/data/processed_attia/*.log
+papers/protocol_monitoring/data/processed_hust/hust/
+papers/protocol_monitoring/data/processed_hust/*.csv
+papers/protocol_monitoring/data/processed_hust/*.log
 # scratch outputs and per-cell caches written by the scripts
 papers/*/experiments/out/
-papers/paper_iet_cps_fastcharge/experiments/phys/out/
-papers/paper_iet_cps_fastcharge/experiments/uconn/out*/
-papers/paper_iet_cps_fastcharge/experiments/uconn/overhead/charges.bin
-papers/paper_iet_cps_fastcharge/experiments/uconn/overhead/proto
-# third-party jar (see papers/paper_iet_cps_fastcharge/vendor/README.md)
-papers/paper_iet_cps_fastcharge/vendor/*.jar
+papers/protocol_monitoring/experiments/phys/out/
+papers/protocol_monitoring/experiments/uconn/out*/
+papers/protocol_monitoring/experiments/uconn/overhead/charges.bin
+papers/protocol_monitoring/experiments/uconn/overhead/proto
+# third-party jar (see papers/protocol_monitoring/vendor/README.md)
+papers/protocol_monitoring/vendor/*.jar

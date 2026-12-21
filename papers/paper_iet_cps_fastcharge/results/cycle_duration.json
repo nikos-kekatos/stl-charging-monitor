@@ -1,7 +1,0 @@
-{
- "cycle_record_duration_min_median": 51.95094299316406,
- "p10": 45.061187744140625,
- "p90": 60.03050994873047,
- "cycles": 12400,
- "note": "t[-1]-t[0] of each cycle record, cycles 1-100, 124 cells (deep review 2026-10-25)"
-}

@@ -1,7 +1,0 @@
-{
- "spec": "out = historically(((once[25,25](ok >= 0)) and (ok >= 0)) -> ((cv - once[25,25](cv)) <= 0))",
- "cells": 124,
- "max_abs_diff_native_vs_frozen": 0.0,
- "us_per_update": 15.078126485568767,
- "updates": 11780
-}

@@ -1,0 +1,58 @@
+% Figure fig:trace in pgfplots. Data: figures/data/trace_aged.csv and trace_aged_meta.csv, written by
+% experiments/fig_trace_tikz.py (same charge and monitor calls as experiments/fig_trace.py).
+% Constants from trace_aged_meta.csv: C1 5.4 +- 0.162, C2 3 +- 0.09, tail 1 +- 0.05, Q1 60, eps 2,
+% V_S 3.5995, V_P 3.59, first violation of hold and none at q 56.5177.
+% Needs: \usepackage{pgfplots}, \usepgfplotslibrary{groupplots,fillbetween}.
+\definecolor{trblue}{HTML}{1F77B4}\definecolor{trorange}{HTML}{FF7F0E}
+\definecolor{trred}{HTML}{D62728}\definecolor{trpurple}{HTML}{9467BD}
+\providecommand{\tracewidth}{0.70}
+\begin{tikzpicture}
+\begin{groupplot}[clip mode=individual, group style={group size=1 by 3, vertical sep=3mm, xlabels at=edge bottom, xticklabels at=edge bottom},
+  width=\tracewidth\linewidth, xmin=-0.5, xmax=84, scale only axis,
+  tick label style={font=\footnotesize}, label style={font=\footnotesize},
+  every axis plot/.append style={line join=round}]
+% current
+\nextgroupplot[height=3.6cm, ylabel={Current (C)}, ymin=0, ymax=6.3]
+\fill[trorange, opacity=0.14] (axis cs:58,0) rectangle (axis cs:62,6.3);
+\fill[trorange, opacity=0.14] (axis cs:78,0) rectangle (axis cs:82,6.3);
+\fill[trblue, opacity=0.2] (axis cs:0,5.238) rectangle (axis cs:60,5.562);
+\fill[trblue, opacity=0.2] (axis cs:60,2.91) rectangle (axis cs:80,3.09);
+\fill[trblue, opacity=0.2] (axis cs:80,0.95) rectangle (axis cs:84,1.05);
+\addplot[black, line width=0.6pt, mark=none] table[col sep=comma, x=q, y=I] {figures/data/trace_aged.csv};
+\draw[trpurple, dotted, line width=0.8pt] (axis cs:56.5177,0) -- (axis cs:56.5177,6.3);
+\node[trpurple, font=\footnotesize, anchor=east, align=right] at (axis cs:55.8,1.4)
+  {violation if the early\\step-down is not admitted};
+\node[font=\footnotesize, anchor=west, align=left] at (axis cs:62,4.3) {early step-down\\to 3C};
+\node[trorange!85!black, font=\footnotesize, anchor=south] at (axis cs:60,6.3) {declared switch};
+% voltage
+\nextgroupplot[height=2.5cm, ylabel={Voltage (V)}, ymin=3.42, ymax=3.615,
+  yticklabel style={/pgf/number format/.cd, fixed, fixed zerofill, precision=2}]
+\fill[trorange, opacity=0.14] (axis cs:58,3.42) rectangle (axis cs:62,3.615);
+\fill[trorange, opacity=0.14] (axis cs:78,3.42) rectangle (axis cs:82,3.615);
+\addplot[black, line width=0.6pt, mark=none] table[col sep=comma, x=q, y=V] {figures/data/trace_aged.csv};
+\draw[trred, line width=0.5pt] (axis cs:-0.5,3.5995) -- (axis cs:84,3.5995);
+\draw[trred, dashed, line width=0.5pt] (axis cs:-0.5,3.59) -- (axis cs:84,3.59);
+\node[trred, font=\footnotesize, anchor=north west, align=left, inner sep=1pt] at (axis cs:1,3.585)
+  {at-limit threshold (solid) and\\possibly-at-limit threshold (dashed)};
+\node[font=\footnotesize, anchor=east] (lr) at (axis cs:45,3.47) {limit reached};
+\draw[-stealth, line width=0.4pt] (lr.east) -- (axis cs:53.6,3.588);
+\draw[trpurple, dotted, line width=0.8pt] (axis cs:56.5177,3.42) -- (axis cs:56.5177,3.615);
+% guards and flags
+\nextgroupplot[height=1.9cm, ymin=0, ymax=4, xlabel={Throughput (\% of 1.1~Ah)},
+  ytick={0.5,1.5,2.5,3.5}, yticklabels={{step 2 started},{step-down admitted},{at limit},{possibly at limit}},
+  ytick style={draw=none}]
+\addplot[draw=none, name path=b3, forget plot] coordinates {(-0.5,3.1) (84,3.1)};
+\addplot[draw=none, name path=b2, forget plot] coordinates {(-0.5,2.1) (84,2.1)};
+\addplot[draw=none, name path=b1, forget plot] coordinates {(-0.5,1.1) (84,1.1)};
+\addplot[draw=none, name path=b0, forget plot] coordinates {(-0.5,0.1) (84,0.1)};
+\addplot[draw=none, const plot mark left, name path=f3, forget plot] table[col sep=comma, x=q, y expr=3.1+0.8*\thisrow{Lp}] {figures/data/trace_aged.csv};
+\addplot[draw=none, const plot mark left, name path=f2, forget plot] table[col sep=comma, x=q, y expr=2.1+0.8*\thisrow{Ls}] {figures/data/trace_aged.csv};
+\addplot[draw=none, const plot mark left, name path=f1, forget plot] table[col sep=comma, x=q, y expr=1.1+0.8*\thisrow{A1}] {figures/data/trace_aged.csv};
+\addplot[draw=none, const plot mark left, name path=f0, forget plot] table[col sep=comma, x=q, y expr=0.1+0.8*\thisrow{s2}] {figures/data/trace_aged.csv};
+\addplot[black!70] fill between[of=f3 and b3];
+\addplot[black!70] fill between[of=f2 and b2];
+\addplot[black!70] fill between[of=f1 and b1];
+\addplot[black!70] fill between[of=f0 and b0];
+\draw[trpurple, dotted, line width=0.8pt] (axis cs:56.5177,0) -- (axis cs:56.5177,4);
+\end{groupplot}
+\end{tikzpicture}

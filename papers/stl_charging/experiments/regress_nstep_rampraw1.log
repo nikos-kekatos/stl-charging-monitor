@@ -1,0 +1,26 @@
+module <repo>/papers/stl_charging/experiments/stl_monitor.py md5 330e419b477f5bc144a771be21d9fea3
+2017-05-12 3 1224 charges
+2017-05-12 40 964 charges
+2017-06-30 0 325 charges
+2017-06-30 27 494 charges
+2018-04-12 6 665 charges
+2018-04-12 7 1834 charges
+changed charges by variant (before verdict -> after verdict):
+   ('adv', 'viol', 'viol') 3
+   ('hold', 'viol', 'viol') 3
+   ('mc', 'viol', 'viol') 3
+   ('none', 'viol', 'viol') 3
+charges with any change: 3
+DIFF ('2017-06-30', 27, 439) none 
+  before {'verdict': 'viol', 'first': ('lev', 209.0, 28.04898001781106), 'rho': {'lev': -23.079431567275734, 'up': 0.9979557634210952, 'mon': 0.9982836842536924, 'volt': 0.9171447753906214, 'end': 1.0}, 'clause': {'lev': 'viol', 'up': 'sat', 'mon': 'sat', 'volt': 'sat', 'end': 'sat'}, 'evidence': [(True, True), (True, False)], 'fast_vlim': True, 'q_vlim': 52.07953845200603, 'advanced': False} 
+  after  {'verdict': 'viol', 'first': ('lev', 208.0, 28.04898001781106), 'rho': {'lev': -23.079431567275734, 'up': 0.9979557634210952, 'mon': 0.9982836842536924, 'volt': 0.9171447753906214, 'end': 1.0}, 'clause': {'lev': 'viol', 'up': 'sat', 'mon': 'sat', 'volt': 'sat', 'end': 'sat'}, 'evidence': [(True, True), (True, False)], 'fast_vlim': True, 'q_vlim': 52.07953845200603, 'advanced': False}
+DIFF ('2017-06-30', 27, 439) hold 
+  before {'verdict': 'viol', 'first': ('lev', 209.0, 28.04898001781106), 'rho': {'lev': -0.4323217826977112, 'up': 0.9979557634210952, 'mon': 0.9982836842536924, 'volt': 0.9171447753906214, 'end': 1.0}, 'clause': {'lev': 'viol', 'up': 'sat', 'mon': 'sat', 'volt': 'sat', 'end': 'sat'}, 'evidence': [(True, True), (True, False)], 'fast_vlim': True, 'q_vlim': 52.07953845200603, 'advanced': False} 
+  after  {'verdict': 'viol', 'first': ('lev', 208.0, 28.04898001781106), 'rho': {'lev': -0.4323217826977112, 'up': 0.9979557634210952, 'mon': 0.9982836842536924, 'volt': 0.9171447753906214, 'end': 1.0}, 'clause': {'lev': 'viol', 'up': 'sat', 'mon': 'sat', 'volt': 'sat', 'end': 'sat'}, 'evidence': [(True, True), (True, False)], 'fast_vlim': True, 'q_vlim': 52.07953845200603, 'advanced': False}
+DIFF ('2017-06-30', 27, 439) adv 
+  before {'verdict': 'viol', 'first': ('lev', 209.0, 28.04898001781106), 'rho': {'lev': -0.4323217826977112, 'up': 0.9979557634210952, 'mon': 0.9982836842536924, 'volt': 0.9171447753906214, 'end': 1.0}, 'clause': {'lev': 'viol', 'up': 'sat', 'mon': 'sat', 'volt': 'sat', 'end': 'sat'}, 'evidence': [(True, True), (True, False)], 'fast_vlim': True, 'q_vlim': 52.07953845200603, 'advanced': False} 
+  after  {'verdict': 'viol', 'first': ('lev', 208.0, 28.04898001781106), 'rho': {'lev': -0.4323217826977112, 'up': 0.9979557634210952, 'mon': 0.9982836842536924, 'volt': 0.9171447753906214, 'end': 1.0}, 'clause': {'lev': 'viol', 'up': 'sat', 'mon': 'sat', 'volt': 'sat', 'end': 'sat'}, 'evidence': [(True, True), (True, False)], 'fast_vlim': True, 'q_vlim': 52.07953845200603, 'advanced': False}
+cells {('2017-05-12', 3): 1224, ('2017-05-12', 40): 964, ('2017-06-30', 0): 325, ('2017-06-30', 27): 494, ('2018-04-12', 6): 665, ('2018-04-12', 7): 1834}
+charges 5506; compared result dicts 44048; differences 24
+monitor_charge_n with merge='observable' differs from the frozen monitor on 494 charges (expected only for the non-observable pair 2017-06-30/27, 4.9C-4.75C)
+REGRESSION FAIL

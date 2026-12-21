@@ -1,9 +1,0 @@
-ID,label,reason
-H021,3,levels and switches follow declaration; only difference is an identical duplicated log row (k222/223 t=606.1 s) in the 80% rest
-H027,3,levels and switches follow declaration; only difference is an identical duplicated log row (k220/221 t=606.1 s) in the 80% rest
-H039,3,levels and switches follow declaration; only difference is an identical duplicated log row (k219/220 t=606.1 s) in the 80% rest
-H052,2,V held at 3.6000 from 79.58% and CC4 current falls 4.253 to 4.239C (CV taper); all else per declaration
-H067,2,V held at 3.6000 from 79.24% and CC4 current falls 3.835 to 3.812C (CV taper); all else per declaration
-H070,2,5C step ends at 75.81% before the 76-80% switch band but only after V reached 3.6005; early switch to 1C is protective
-H071,2,V held at 3.6000 from 79.13% and CC4 current tapers 4.755 to 4.657C; all else per declaration
-H092,2,V held at 3.6000 from 79.01% and CC4 current tapers 4.755 to 4.643C; all else per declaration

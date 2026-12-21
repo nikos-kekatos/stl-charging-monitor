@@ -1,4 +1,0 @@
-ID,label_A,confidence_A,cause_A,label_B,confidence_B,cause_B
-T008,3,high,sampling gaps over 60 s in rest and 1C,2,low,step down to 4.546C at 3.597 V
-T014,3,high,428 s sampling gap in 1C phase,2,low,step down to 4.545C at 3.598 V
-T062,1,high,second step at 4.55C not 5C below limit,2,low,step 2 capped at 4.55C near limit

@@ -1,8 +1,0 @@
-{
- "family_size": 13,
- "frozen_p_R2": 0.0006155071956619306,
- "R2_p_t_53df": 0.024367682918877726,
- "R2_holm_t_53df": 0.3167798779454104,
- "R2_p_perm_within_policy_batch": 0.013298670132986702,
- "R2_holm_perm_within_policy_batch": 0.17288271172882713
-}

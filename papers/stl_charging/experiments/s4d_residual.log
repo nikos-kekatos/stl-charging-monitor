@@ -1,0 +1,200 @@
+[heavy_gate 21:38:16] waiting: swap free 839MB < 1000MB with memfree 39%; memfree 39% < 45%; 
+[heavy_gate 21:39:16] waiting: swap free 847MB < 1000MB with memfree 45%; 
+[heavy_gate 21:40:16] waiting: swap free 871MB < 1000MB with memfree 38%; memfree 38% < 45%; 
+[heavy_gate 21:41:17] waiting: swap free 871MB < 1000MB with memfree 41%; memfree 41% < 45%; 
+[heavy_gate 21:42:17] waiting: swap free 903MB < 1000MB with memfree 36%; memfree 36% < 45%; 
+[heavy_gate 21:43:17] waiting: memfree 39% < 45%; 
+[heavy_gate 21:44:17] waiting: memfree 42% < 45%; 
+[heavy_gate 21:45:17] waiting: memfree 41% < 45%; 
+[heavy_gate 21:46:17] waiting: memfree 39% < 45%; 
+[heavy_gate 21:47:18] waiting: all 4 slots busy (held 4); memfree 41% < 45%; 
+[heavy_gate 21:48:18] waiting: all 4 slots busy (held 4); memfree 34% < 45%; 
+[heavy_gate 21:49:18] waiting: swap free 945MB < 1000MB with memfree 38%; memfree 38% < 45%; 
+[heavy_gate 21:50:18] waiting: swap free 969MB < 1000MB with memfree 36%; memfree 36% < 45%; 
+[heavy_gate 21:51:18] waiting: swap free 758MB < 1000MB with memfree 40%; 
+[heavy_gate 21:52:18] waiting: swap free 774MB < 1000MB with memfree 40%; 
+[heavy_gate 21:53:18] waiting: swap free 814MB < 1000MB with memfree 44%; 
+[heavy_gate 21:54:19] waiting: swap free 838MB < 1000MB with memfree 42%; 
+[heavy_gate 21:55:19] waiting: swap free 950MB < 1000MB with memfree 44%; 
+[heavy_gate 21:56:19] waiting: swap free 982MB < 1000MB with memfree 47%; 
+[heavy_gate 21:57:19] waiting: swap free 982MB < 1000MB with memfree 51%; 
+[heavy_gate 21:58:19] acquired slot(s) 1 for: s4d_residual (try 1)
+<repo>/papers/stl_charging/experiments/s4d_residual.py:57: RuntimeWarning: All-NaN slice encountered
+  Ulo = pd.Series(np.nanmin(L, axis=0) - P.U_MARGIN).interpolate(limit_direction="both").to_numpy()
+<repo>/papers/stl_charging/experiments/s4d_residual.py:58: RuntimeWarning: All-NaN slice encountered
+  Uhi = pd.Series(np.nanmax(H, axis=0) + P.U_MARGIN).interpolate(limit_direction="both").to_numpy()
+<repo>/papers/stl_charging/experiments/s4d_residual.py:57: RuntimeWarning: All-NaN slice encountered
+  Ulo = pd.Series(np.nanmin(L, axis=0) - P.U_MARGIN).interpolate(limit_direction="both").to_numpy()
+<repo>/papers/stl_charging/experiments/s4d_residual.py:59: RuntimeWarning: All-NaN slice encountered
+  Vprev = np.nanmax(np.vstack(vh[-P.W:]), axis=0) if vh else np.full(P.QG.size, np.nan)
+<repo>/papers/stl_charging/experiments/s4d_residual.py:58: RuntimeWarning: All-NaN slice encountered
+  Uhi = pd.Series(np.nanmax(H, axis=0) + P.U_MARGIN).interpolate(limit_direction="both").to_numpy()
+<repo>/papers/stl_charging/experiments/s4d_residual.py:57: RuntimeWarning: All-NaN slice encountered
+  Ulo = pd.Series(np.nanmin(L, axis=0) - P.U_MARGIN).interpolate(limit_direction="both").to_numpy()
+<repo>/papers/stl_charging/experiments/s4d_residual.py:59: RuntimeWarning: All-NaN slice encountered
+  Vprev = np.nanmax(np.vstack(vh[-P.W:]), axis=0) if vh else np.full(P.QG.size, np.nan)
+<repo>/papers/stl_charging/experiments/s4d_residual.py:58: RuntimeWarning: All-NaN slice encountered
+  Uhi = pd.Series(np.nanmax(H, axis=0) + P.U_MARGIN).interpolate(limit_direction="both").to_numpy()
+<repo>/papers/stl_charging/experiments/s4d_residual.py:59: RuntimeWarning: All-NaN slice encountered
+  Vprev = np.nanmax(np.vstack(vh[-P.W:]), axis=0) if vh else np.full(P.QG.size, np.nan)
+<repo>/papers/stl_charging/experiments/s4d_residual.py:57: RuntimeWarning: All-NaN slice encountered
+  Ulo = pd.Series(np.nanmin(L, axis=0) - P.U_MARGIN).interpolate(limit_direction="both").to_numpy()
+<repo>/papers/stl_charging/experiments/s4d_residual.py:58: RuntimeWarning: All-NaN slice encountered
+  Uhi = pd.Series(np.nanmax(H, axis=0) + P.U_MARGIN).interpolate(limit_direction="both").to_numpy()
+<repo>/papers/stl_charging/experiments/s4d_residual.py:59: RuntimeWarning: All-NaN slice encountered
+  Vprev = np.nanmax(np.vstack(vh[-P.W:]), axis=0) if vh else np.full(P.QG.size, np.nan)
+1 120
+2 120
+3 120
+4 120
+5 120
+6 120
+7 120
+8 120
+9 120
+10 120
+11 120
+12 120
+13 120
+14 120
+15 120
+16 120
+17 120
+18 120
+19 120
+20 120
+21 120
+22 120
+23 120
+24 120
+25 120
+26 120
+27 120
+28 120
+29 120
+30 120
+31 120
+32 120
+33 120
+34 120
+35 120
+36 120
+37 120
+38 120
+39 120
+40 120
+41 120
+42 120
+43 120
+44 120
+45 120
+46 120
+47 120
+48 120
+49 120
+50 120
+51 120
+52 120
+53 120
+54 120
+55 120
+56 120
+57 120
+58 120
+59 120
+60 120
+61 120
+62 120
+63 120
+64 120
+65 120
+66 120
+67 120
+68 120
+69 120
+70 120
+71 120
+72 120
+73 120
+74 120
+75 120
+76 120
+77 120
+78 120
+79 120
+80 120
+81 120
+82 120
+83 120
+84 120
+85 120
+86 120
+87 120
+88 120
+89 120
+90 120
+91 120
+92 120
+93 120
+94 120
+95 120
+96 120
+97 120
+98 120
+99 120
+100 120
+101 120
+102 120
+103 120
+104 120
+105 120
+106 120
+107 120
+108 120
+109 120
+110 120
+111 120
+112 120
+113 120
+114 120
+115 120
+116 120
+117 120
+118 120
+119 120
+120 120
+# S4d: whole-life false alarms of the model clause and a model-free residual baseline (experiments/s4d_residual.py; steelman r2 M5)
+
+Unedited charges with an enclosure: 89,439 (cells 120). Model-clause false alarms: 30 (0.034 %, Wilson 0.023-0.048 %).
+Residual baseline evaluated on 89,439 of them; matched margin m = 26.0 mV (false alarms 0.034 %; at m = 0: 59.928 %).
+
+## False alarms on unedited charges by cycle band
+
+| band     |     n |   model_fa_pct |   res_fa_pct |
+|:---------|------:|---------------:|-------------:|
+| 11-100   | 10800 |          0.019 |        0.028 |
+| 101-400  | 35654 |          0.045 |        0.05  |
+| 401-700  | 26646 |          0.026 |        0.019 |
+| 701-1000 | 12634 |          0.04  |        0.032 |
+| >1000    |  3705 |          0     |        0     |
+
+## Detection of a voltage-sensor bias (cycles 50, 300, 600)
+
+model: rho_model < 0; residual: rho_res < -m at the matched m.
+
+|   cycle |   bias_mV |   n |   model_pct | model_ci   |   residual_pct | residual_ci   |
+|--------:|----------:|----:|------------:|:-----------|---------------:|:--------------|
+|      50 |         0 | 120 |         0   | 0.0-3.1    |            0   | 0.0-3.1       |
+|      50 |        10 | 120 |         0.8 | 0.1-4.6    |            0   | 0.0-3.1       |
+|      50 |        20 | 120 |         7.5 | 4.0-13.6   |            0   | 0.0-3.1       |
+|      50 |        30 | 120 |        52.5 | 43.6-61.2  |          100   | 96.9-100.0    |
+|     300 |         0 | 119 |         0   | 0.0-3.1    |            0   | 0.0-3.1       |
+|     300 |        10 | 119 |         0   | 0.0-3.1    |            0   | 0.0-3.1       |
+|     300 |        20 | 119 |         7.6 | 4.0-13.8   |            0.8 | 0.1-4.6       |
+|     300 |        30 | 119 |        52.1 | 43.2-60.9  |           99.2 | 95.4-99.9     |
+|     600 |         0 |  74 |         0   | 0.0-4.9    |            0   | 0.0-4.9       |
+|     600 |        10 |  74 |         0   | 0.0-4.9    |            0   | 0.0-4.9       |
+|     600 |        20 |  74 |         2.7 | 0.7-9.3    |            0   | 0.0-4.9       |
+|     600 |        30 |  74 |        40.5 | 30.1-51.9  |          100   | 95.1-100.0    |
+
+[heavy_gate 21:58:47] released: s4d_residual rc=0
