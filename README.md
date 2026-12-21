@@ -12,7 +12,7 @@ below), and it reuses that study's pre-processed per-cell files. Both folders ar
 The manuscripts are not part of this repository. The folder names and relative paths are those of the authors' working tree, so the scripts run
 unchanged.
 
-Licence: to be decided by the authors before release. The datasets keep their own licences (section "Data").
+Licence: MIT (file `LICENSE`) for the code, specifications and result files of this repository. The datasets keep their own licences (section "Data").
 
 ## Contents
 
