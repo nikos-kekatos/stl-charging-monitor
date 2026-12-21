@@ -1,0 +1,29 @@
+ID,label,q_departure,confidence,cause
+T028,2,,high,lower step at 54% at 3.599 V then CV taper
+T029,0,,low,switch at 82.0% band edge; voltage frozen 79-82%
+T030,0,,high,follows declaration
+T031,2,,high,taper at limit and late 1C switch at limit
+T032,3,,high,large sampling gap after 60% throughput jumps
+T033,2,,low,lower step at 77.5% after 3.598 V
+T034,2,,high,early switch at 18% at 3.600 V then taper
+T035,2,,high,taper at limit and late 1C switch at limit
+T036,2,,high,taper at limit before 80% switch
+T037,2,,high,lower step at 74.6% after 3.598 V then taper
+T038,2,,high,lower step at 66% after 3.601 V
+T039,2,,high,lower step at 79% at 3.600 V
+T040,2,,high,lower step at 59% at 3.603 V then taper
+T041,2,,low,lower step at 71% at 3.594 V noisy voltage
+T042,3,,high,long sampling gap throughput beyond 170%
+T043,2,,high,lower step at 76% after 3.597 V then taper
+T044,0,,low,3.6C switch at 81.9% inside band edge
+T045,2,,high,lower step at 76.5% at 3.599 V then taper
+T046,2,,high,early switch at 10.9% at 3.600 V then taper
+T047,2,,high,lower step at 70% at 3.601 V then taper
+T048,0,,high,follows declaration
+T049,2,,high,early switch at 60.8% at 3.598 V
+T050,2,,high,taper from 43.6% at 3.599 V no 5C step
+T051,2,,high,lower step at 65.5% at 3.599 V then taper
+T052,0,,high,follows declaration
+T053,2,,high,taper at limit and late 1C switch at limit
+T054,2,,high,early switch at 43.4% at 3.600 V then taper
+T055,2,,high,taper at limit from 73% before 80% switch

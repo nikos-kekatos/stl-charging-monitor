@@ -1,0 +1,22 @@
+ID,label,q_departure,confidence,cause
+D000,0,,high,follows declaration; CV taper only after 3.6 V in 1C
+D001,1,24.6,high,step 2 at 4.55C not 5C below limit
+D002,1,24.6,high,step 2 at 4.55C not 5C below limit
+D003,2,,high,step 2 reduced and tapered after reaching 3.6 V
+D004,1,24.6,high,step 2 at 4.55C not 5C below limit
+D005,1,44.3,high,step 2 at 4.55C not 5C below limit
+D006,1,24.6,high,step 2 at 4.55C not 5C below limit
+D007,1,37.7,high,5C drops to 2.7C at 37.7% below limit
+D008,2,,high,step 2 reduced at 3.5985 V then taper
+D009,2,,high,early switch at 56% when voltage hit 3.6 V
+D010,2,,high,early switch at 47.6% when voltage hit 3.598 V
+D011,1,82.0,high,fast step ends at 82.4% outside band below limit
+D012,2,,high,step 2 taper after reaching 3.6 V
+D013,1,44.3,high,step 2 at 4.55C not 5C below limit
+D014,1,44.3,high,step 2 at 4.55C not 5C below limit
+D015,1,44.3,high,step 2 at 4.55C not 5C below limit
+D016,1,44.3,high,step 2 at 4.55C not 5C below limit
+D017,1,44.3,high,step 2 at 4.55C not 5C below limit
+D018,2,,low,step 1 cut to 4.55C at 3.599 V then early-ish switch
+D019,1,44.3,high,step 2 at 4.55C not 5C below limit
+D020,1,44.3,high,step 2 at 4.55C not 5C below limit

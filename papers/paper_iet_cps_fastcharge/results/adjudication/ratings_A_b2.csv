@@ -1,0 +1,67 @@
+ID,label,q_departure,confidence,cause
+R067,1,44.3,high,C2 at 4.55C not 5C while V 3.54-3.57
+R068,2,,high,C2 taper and late 1C switch at 3.6 V
+R069,3,,high,366 s gap jumps throughput 35.7 to 66.2 %
+R070,2,,high,early switch at 55.9 % with V 3.600
+R071,2,,high,C1 and C2 tapers at 3.6 V limit
+R072,2,,high,C2 taper and 1C switch at 86 % at limit
+R073,2,,high,early switch at 57.4 % with V 3.600
+R074,2,,high,early switch at 26.3 % with V 3.600
+R075,1,79.8,high,resumed below 1C at 3.55 V then overshoot 3.626 V
+R076,2,,high,early switch at 63.4 % with V 3.600
+R077,2,,high,early switch at 37.7 % with V 3.600
+R078,2,,high,early switch at 30.7 % with V 3.6005
+R079,1,27.3,high,C2 at 4.55C not 4.75C while V 3.54
+R080,2,,low,tapers at limit; 8 mV overshoot after final rest
+R081,2,,high,early switch at 44.9 % with V 3.600
+R082,3,,high,426 s gap jumps throughput 17.3 to 59.8 %
+R083,3,,high,489 s gap jumps throughput 35.1 to 75.8 %
+R084,3,,high,373 s gap jumps throughput 35.4 to 66.4 %
+R085,2,,high,C2 taper and late 1C switch at 3.600 V
+R086,2,,low,4.55C plateau after drop at 3.598 V
+R087,2,,high,C1 and C2 tapers at 3.6 V limit
+R088,2,,high,4.55C plateau begins at 3.599 V then taper
+R089,2,,high,4.55C plateau begins at 3.600 V then taper
+R090,2,,high,drop to 4.55C at 78.3 % with V 3.600
+R091,2,,high,early switch at 65.1 % with V 3.600
+R092,1,44.3,high,C2 at 4.54C not 5C while V 3.55-3.59
+R093,2,,high,drop to 4.55C at 73 % with V 3.599
+R094,2,,high,drop to 4.55C at 68 % with V 3.600
+R095,2,,high,early switch at 66.7 % with V 3.599
+R096,2,,high,early switch at 53.3 % with V 3.600
+R097,2,,high,drop to 4.54C at 70.4 % with V 3.598
+R098,3,,high,445 s gap jumps throughput 21.7 to 66.2 %
+R099,2,,high,C1 and C2 tapers at 3.6 V limit
+R100,1,27.3,high,C2 at 4.55C not 4.75C while V 3.53
+R101,3,,high,440 s gap in 1C step 80.0 to 92.2 %
+R102,2,,high,drop to 4.55C at 77.5 % with V 3.599
+R103,2,,high,early switch at 55.4 % with V 3.600
+R104,2,,high,drop to 4.55C at 63.2 % with V 3.599
+R105,2,,high,early switch at 22.3 % with V 3.600
+R106,2,,high,C1 taper and C2 held below 6C at limit
+R107,2,,high,C1 and C2 tapers at 3.6 V limit
+R108,2,,high,early switch at 67.4 % with V 3.600
+R109,2,,high,early switch at 30.9 % with V 3.600
+R110,2,,high,early switch at 29.5 % with V 3.600
+R111,2,,high,early switch at 50.8 % with V 3.600
+R112,2,,high,4.55C plateau begins at 3.600 V then taper
+R113,2,,high,early switch at 53.0 % with V 3.600
+R114,2,,high,early switch at 53.7 % with V 3.600
+R115,2,,high,early switch at 56.0 % with V 3.600
+R116,2,,high,drop to 4.55C at 66.9 % with V 3.599
+R117,2,,high,early switch at 50.5 % with V 3.600
+R118,2,,high,early switch at 64.5 % with V 3.600
+R119,2,,high,drop to 4.55C at 62.8 % with V 3.599
+R120,2,,high,early switch at 45.7 % with V 3.600
+R121,1,64.6,high,C2 ramps below 3C at 3.51 V; overshoot 3.624 V
+R122,2,,high,early switch at 50.4 % with V 3.600
+R123,2,,high,early switch at 32.2 % with V 3.600
+R124,3,,high,408 s gap in 1C step 80.0 to 91.3 %
+R125,3,,high,494 s gap jumps throughput 35.0 to 76.2 %
+R126,2,,high,C2 taper and late 1C switch at 3.600 V
+R127,2,,high,C2 limited below 6C once V reached 3.600
+R128,2,,high,drop to 4.55C at 62.9 % with V 3.600
+R129,2,,high,drop to 4.55C at 78.7 % with V 3.598
+R130,2,,high,early switch at 18.7 % with V 3.600
+R131,2,,high,early switch at 25.7 % with V 3.600
+R132,2,,high,drop to 4.54C at 71.8 % with V 3.598

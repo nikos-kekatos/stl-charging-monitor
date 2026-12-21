@@ -1,0 +1,21 @@
+ID,label,q_departure,confidence,cause
+S021,2,,high,second step tapers at 3.6 V then rest at 80%
+S022,2,,high,taper at 3.6 V near 80% then short rest
+S023,2,,high,5C cut at 3.6 V near 61% then 1C
+S024,2,,high,second step tapers at 3.6 V from 55% then rest
+S025,2,,high,5C cut at 3.6 V near 74% then 1C
+S026,2,,high,at 3.6 V from 77% then short rest at 80%
+S027,2,,high,3.6C reaches limit at 77% then rest at 80%
+S028,2,,high,5C cut at 3.6 V near 67% then 1C
+S029,2,,high,5C cut at 3.6 V near 64% then 1C
+S030,2,,low,tapers at 3.6 V from 70% and fast end at 83%
+S031,2,,high,5C tapers at 3.6 V from 73% then rest
+S032,2,,high,5.9C tapers at 3.6 V from 63% then rest
+S033,2,,high,4.6C tapers at 3.6 V from 72% and ends 81.6%
+S034,2,,low,5.9C tapers at 3.6 V and fast end at 82.3%
+S035,2,,high,3C tapers at 3.6 V from 75% then rest
+S036,2,,high,4.25C tapers at 3.6 V from 76% then rest
+S037,2,,high,5.5C tapers at 3.6 V from 70% then rest
+S038,2,,high,at 3.6 V from 76% then short rest at 80%
+S039,2,,high,4.16C tapers at 3.6 V from 72% then rest
+S040,2,,high,5C cut at 3.6 V near 69% then 1C

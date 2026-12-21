@@ -1,0 +1,231 @@
+[heavy_gate 19:44:49] waiting: memfree 32% < 45%; 
+[heavy_gate 19:45:49] waiting: memfree 42% < 45%; 
+[heavy_gate 19:46:49] waiting: memfree 35% < 45%; 
+[heavy_gate 19:47:49] waiting: swap free 860MB < 1000MB with memfree 36%; memfree 36% < 45%; 
+[heavy_gate 19:48:49] waiting: memfree 34% < 45%; 
+[heavy_gate 19:49:50] waiting: memfree 40% < 45%; 
+[heavy_gate 19:50:50] waiting: memfree 35% < 45%; 
+[heavy_gate 19:51:50] waiting: swap free 433MB < 1000MB with memfree 32%; memfree 32% < 45%; 
+[heavy_gate 19:52:50] waiting: swap free 598MB < 1000MB with memfree 35%; memfree 35% < 45%; 
+[heavy_gate 19:53:50] waiting: swap free 644MB < 1000MB with memfree 37%; 
+[heavy_gate 19:54:51] waiting: swap free 781MB < 1000MB with memfree 36%; 
+[heavy_gate 19:55:51] waiting: swap free 748MB < 1000MB with memfree 37%; 
+[heavy_gate 19:56:51] waiting: swap free 623MB < 1000MB with memfree 35%; 
+[heavy_gate 19:57:51] waiting: swap free 663MB < 1000MB with memfree 36%; 
+[heavy_gate 19:58:51] waiting: swap free 624MB < 1000MB with memfree 36%; 
+[heavy_gate 19:59:51] waiting: swap free 347MB < 1000MB with memfree 39%; 
+[heavy_gate 20:00:51] waiting: swap free 333MB < 1000MB with memfree 38%; 
+[heavy_gate 20:01:51] waiting: swap free 496MB < 1000MB with memfree 38%; 
+[heavy_gate 20:02:51] waiting: swap free 572MB < 1000MB with memfree 34%; memfree 34% < 35%; 
+[heavy_gate 20:03:51] waiting: swap free 660MB < 1000MB with memfree 34%; memfree 34% < 35%; 
+[heavy_gate 20:04:51] waiting: swap free 745MB < 1000MB with memfree 39%; 
+[heavy_gate 20:05:52] waiting: swap free 929MB < 1000MB with memfree 42%; 
+[heavy_gate 20:06:52] waiting: memfree 40% < 45%; 
+[heavy_gate 20:07:52] waiting: memfree 37% < 45%; 
+[heavy_gate 20:08:52] waiting: memfree 37% < 45%; 
+[heavy_gate 20:09:52] waiting: swap free 665MB < 1000MB with memfree 36%; memfree 36% < 45%; 
+[heavy_gate 20:10:52] waiting: memfree 33% < 45%; 
+[heavy_gate 20:11:53] waiting: swap free 707MB < 1000MB with memfree 35%; memfree 35% < 45%; 
+[heavy_gate 20:12:53] waiting: swap free 746MB < 1000MB with memfree 33%; memfree 33% < 45%; 
+[heavy_gate 20:13:53] waiting: swap free 895MB < 1000MB with memfree 35%; memfree 35% < 45%; 
+[heavy_gate 20:14:53] waiting: swap free 605MB < 1000MB with memfree 35%; memfree 35% < 45%; 
+[heavy_gate 20:15:53] waiting: swap free 789MB < 1000MB with memfree 34%; memfree 34% < 45%; 
+[heavy_gate 20:16:54] waiting: swap free 939MB < 1000MB with memfree 36%; memfree 36% < 45%; 
+[heavy_gate 20:17:54] waiting: swap free 963MB < 1000MB with memfree 32%; memfree 32% < 45%; 
+[heavy_gate 20:18:54] waiting: swap free 917MB < 1000MB with memfree 34%; memfree 34% < 45%; 
+[heavy_gate 20:19:54] waiting: swap free 957MB < 1000MB with memfree 32%; memfree 32% < 45%; 
+[heavy_gate 20:20:55] waiting: swap free 726MB < 1000MB with memfree 33%; memfree 33% < 45%; 
+[heavy_gate 20:21:55] waiting: swap free 768MB < 1000MB with memfree 33%; memfree 33% < 45%; 
+[heavy_gate 20:22:55] waiting: swap free 491MB < 1000MB with memfree 39%; memfree 39% < 45%; 
+[heavy_gate 20:23:55] waiting: swap free 764MB < 1000MB with memfree 34%; memfree 34% < 45%; 
+[heavy_gate 20:24:55] waiting: swap free 671MB < 1000MB with memfree 29%; memfree 29% < 45%; 
+[heavy_gate 20:25:56] waiting: swap free 703MB < 1000MB with memfree 34%; memfree 34% < 45%; 
+[heavy_gate 20:26:56] waiting: swap free 663MB < 1000MB with memfree 32%; memfree 32% < 45%; 
+[heavy_gate 20:27:56] waiting: swap free 832MB < 1000MB with memfree 31%; memfree 31% < 45%; 
+[heavy_gate 20:28:56] waiting: swap free 903MB < 1000MB with memfree 33%; memfree 33% < 45%; 
+[heavy_gate 20:29:56] waiting: memfree 33% < 45%; 
+[heavy_gate 20:30:56] waiting: memfree 31% < 45%; 
+[heavy_gate 20:31:57] waiting: memfree 36% < 45%; 
+[heavy_gate 20:32:57] waiting: swap free 974MB < 1000MB with memfree 30%; memfree 30% < 45%; 
+[heavy_gate 20:33:57] waiting: swap free 845MB < 1000MB with memfree 46%; 
+[heavy_gate 20:34:57] waiting: swap free 965MB < 1000MB with memfree 44%; 
+[heavy_gate 20:35:57] acquired slot(s) 4 for: s4c_headroom (try 1)
+1 124
+2 124
+3 124
+4 124
+5 124
+6 124
+7 124
+8 124
+9 124
+10 124
+11 124
+12 124
+13 124
+14 124
+15 124
+16 124
+17 124
+18 124
+19 124
+20 124
+21 124
+22 124
+23 124
+24 124
+25 124
+26 124
+27 124
+28 124
+29 124
+30 124
+31 124
+32 124
+33 124
+34 124
+35 124
+36 124
+37 124
+38 124
+39 124
+40 124
+41 124
+42 124
+43 124
+44 124
+45 124
+46 124
+47 124
+48 124
+49 124
+50 124
+51 124
+52 124
+53 124
+54 124
+55 124
+56 124
+57 124
+58 124
+59 124
+60 124
+61 124
+62 124
+63 124
+64 124
+65 124
+66 124
+67 124
+68 124
+69 124
+70 124
+71 124
+72 124
+73 124
+74 124
+75 124
+76 124
+77 124
+78 124
+79 124
+80 124
+81 124
+82 124
+83 124
+84 124
+85 124
+86 124
+87 124
+88 124
+89 124
+90 124
+91 124
+92 124
+93 124
+94 124
+95 124
+96 124
+97 124
+98 124
+99 124
+100 124
+101 124
+102 124
+103 124
+104 124
+105 124
+106 124
+107 124
+108 124
+109 124
+110 124
+111 124
+112 124
+113 124
+114 124
+115 124
+116 124
+117 124
+118 124
+119 124
+120 124
+121 124
+122 124
+123 124
+124 124
+# S4c: headroom baseline, tightness, precision at recall 1 (experiments/s4c_headroom.py; steelman r1 MAJOR 4)
+
+87639 predicted charges (cycles > 25, 120 cells), 31930 limited, 144 first episodes; base rate 0.3643; h missing (fewer than 10 previous cycles with a fast step) 0.
+
+Headroom flag matched to the enclosure's flag rate 0.7697: threshold 3.5609 V, d = 38.6 mV below V_S.
+
+|                  |   flag_rate |   recall_limited |   precision |   first_recall |   first_hits |   nonlimited_flag |
+|:-----------------|------------:|-----------------:|------------:|---------------:|-------------:|------------------:|
+| reach            |      0.7697 |           1      |      0.4734 |         1      |          144 |            0.6377 |
+| headroom_matched |      0.7697 |           1      |      0.4733 |         1      |          144 |            0.6378 |
+| persist          |      0.3632 |           0.9718 |      0.975  |         0      |            0 |            0.0143 |
+| point            |      0.1203 |           0.2849 |      0.8629 |         0.1736 |           25 |            0.0259 |
+
+## Headroom at fixed d
+
+|       |   flag_rate |   recall_limited |   precision |   first_recall |   first_hits |   nonlimited_flag |
+|:------|------------:|-----------------:|------------:|---------------:|-------------:|------------------:|
+| 5 mV  |      0.4284 |           0.9998 |      0.8502 |         0.9514 |          137 |            0.101  |
+| 10 mV |      0.4714 |           1      |      0.7729 |         1      |          144 |            0.1684 |
+| 20 mV |      0.5582 |           1      |      0.6527 |         1      |          144 |            0.3049 |
+| 30 mV |      0.6623 |           1      |      0.5501 |         1      |          144 |            0.4688 |
+| 50 mV |      0.8855 |           1      |      0.4114 |         1      |          144 |            0.8199 |
+
+## Precision when every first episode is flagged (threshold = smallest score among the first episodes)
+
+|           |   threshold |   flag_rate |   precision |
+|:----------|------------:|------------:|------------:|
+| s_reach   |        5    |      0.6782 |      0.5372 |
+| s_persist |        0    |      1      |      0.3643 |
+| s_point   |        0    |      1      |      0.3643 |
+| s_head    |        3.59 |      0.4667 |      0.7807 |
+
+## AUROC, limited vs not, 95 % interval from 1,000 bootstrap resamples of cells
+
+|           |   est |    lo |    hi |
+|:----------|------:|------:|------:|
+| s_reach   | 0.814 | 0.769 | 0.857 |
+| s_persist | 0.979 | 0.968 | 0.988 |
+| s_point   | 0.63  | 0.597 | 0.666 |
+| s_head    | 0.993 | 0.989 | 0.997 |
+
+headroom minus enclosure: {'est': np.float64(0.1792092557924696), 'lo': 0.1367405248271835, 'hi': 0.22352065843742475}
+
+## Tightness: q_lim - q_lo on limited charges, percentage points (neg_share: q_lo above q_lim + 1)
+
+| band     |     n |   median |    p90 |   neg_share |
+|:---------|------:|---------:|-------:|------------:|
+| 1001-end |  1908 |   11.515 | 26.913 |           0 |
+| 101-200  |  2084 |   13.678 | 16.486 |           0 |
+| 201-400  |  8489 |   12.943 | 21.559 |           0 |
+| 26-100   |  1066 |   14.964 | 17.327 |           0 |
+| 401-700  | 10810 |   12.622 | 36.085 |           0 |
+| 701-1000 |  7573 |   13.032 | 43.499 |           0 |
+| all      | 31930 |   13.014 | 33.679 |           0 |
+[heavy_gate 20:36:29] released: s4c_headroom rc=0

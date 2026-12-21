@@ -1,0 +1,29 @@
+ID,label,q_departure,confidence,cause
+T000,2,,high,step cut to 4.55C after voltage reached limit
+T001,2,,high,early switch to 3C right after voltage at limit
+T002,3,,high,8 h sampling gap with throughput jump
+T003,2,,high,early switch to 3C at 3.600 V
+T004,2,,high,current reduced after voltage reached 3.598 V
+T005,1,44.31,high,second step 4.55C not 5C below voltage limit
+T006,3,,high,8 h sampling gap mid first step
+T007,3,,high,4 h sampling gap mid second step
+T008,3,,high,sampling gaps over 60 s in rest and 1C
+T009,2,,high,current reduced after voltage reached limit
+T010,2,,high,early switch to 3C after voltage reached limit
+T011,2,,high,early switch at 18% at 3.600 V
+T012,2,,high,early switch at 27% at 3.600 V then taper
+T013,1,44.31,high,second step 4.55C not 5C below voltage limit
+T014,3,,high,428 s sampling gap in 1C phase
+T015,2,,high,early switch to 3C after voltage reached limit
+T016,2,,high,early switch at 27% at 3.600 V
+T017,2,,high,early switch at 31% at 3.600 V
+T018,2,,high,current reduced after voltage reached limit
+T019,0,,low,fast step ends at 82.00% on band edge
+T020,1,82.10,low,fast step ends at 82.1% beyond band below limit
+T021,2,,high,current reduced after voltage reached limit
+T022,1,82.04,low,fast step ends at 82.04% beyond band below limit
+T023,1,44.30,high,second step 4.55C not 5C below voltage limit
+T024,2,,high,taper and lower second step at voltage limit
+T025,0,,low,fast step ends at 82.00% on band edge
+T026,3,,high,8 h sampling gap with throughput jump
+T027,2,,high,early switch at 53% at 3.600 V

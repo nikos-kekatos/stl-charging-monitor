@@ -1,0 +1,134 @@
+{
+ "1": {
+  "cycles_1_100": [
+   {
+    "category": "deviation",
+    "cause": "level outside band",
+    "cells": 4,
+    "cycles": 400
+   },
+   {
+    "category": "insufficient",
+    "cause": "sampling gap above 60 s",
+    "cells": 10,
+    "cycles": 10
+   },
+   {
+    "category": "insufficient",
+    "cause": "verdict after the voltage limit",
+    "cells": 4,
+    "cycles": 43
+   },
+   {
+    "category": "taper",
+    "cause": "plateau cut by the voltage limit",
+    "cells": 1,
+    "cycles": 96
+   },
+   {
+    "category": "taper",
+    "cause": "voltage-limited fast step",
+    "cells": 32,
+    "cycles": 2253
+   }
+  ],
+  "after_100": {
+   "charges": 78639,
+   "deviation": 343,
+   "taper": 29284,
+   "insufficient": 11955
+  }
+ },
+ "2": {
+  "cycles_1_100": [
+   {
+    "category": "deviation",
+    "cause": "level outside band",
+    "cells": 4,
+    "cycles": 400
+   },
+   {
+    "category": "insufficient",
+    "cause": "plateau cut by the voltage limit before confirmation",
+    "cells": 1,
+    "cycles": 17
+   },
+   {
+    "category": "insufficient",
+    "cause": "sampling gap above 60 s",
+    "cells": 10,
+    "cycles": 10
+   },
+   {
+    "category": "insufficient",
+    "cause": "verdict after the voltage limit",
+    "cells": 4,
+    "cycles": 43
+   },
+   {
+    "category": "taper",
+    "cause": "plateau cut by the voltage limit",
+    "cells": 1,
+    "cycles": 79
+   },
+   {
+    "category": "taper",
+    "cause": "voltage-limited fast step",
+    "cells": 32,
+    "cycles": 2253
+   }
+  ],
+  "after_100": {
+   "charges": 78639,
+   "deviation": 343,
+   "taper": 28735,
+   "insufficient": 12504
+  }
+ },
+ "3": {
+  "cycles_1_100": [
+   {
+    "category": "deviation",
+    "cause": "level outside band",
+    "cells": 4,
+    "cycles": 400
+   },
+   {
+    "category": "insufficient",
+    "cause": "plateau cut by the voltage limit before confirmation",
+    "cells": 1,
+    "cycles": 58
+   },
+   {
+    "category": "insufficient",
+    "cause": "sampling gap above 60 s",
+    "cells": 10,
+    "cycles": 10
+   },
+   {
+    "category": "insufficient",
+    "cause": "verdict after the voltage limit",
+    "cells": 4,
+    "cycles": 43
+   },
+   {
+    "category": "taper",
+    "cause": "plateau cut by the voltage limit",
+    "cells": 1,
+    "cycles": 38
+   },
+   {
+    "category": "taper",
+    "cause": "voltage-limited fast step",
+    "cells": 32,
+    "cycles": 2253
+   }
+  ],
+  "after_100": {
+   "charges": 78639,
+   "deviation": 343,
+   "insufficient": 13338,
+   "taper": 27901
+  }
+ }
+}

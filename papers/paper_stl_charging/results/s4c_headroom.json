@@ -1,0 +1,183 @@
+{
+ "n": 87639,
+ "n_limited": 31930,
+ "n_first": 144,
+ "h_missing": 0,
+ "base_rate": 0.3643355127283515,
+ "headroom_d_mV": 38.5687942504882,
+ "headroom_threshold_V": 3.5609312057495117,
+ "reach": {
+  "flag_rate": 0.7696915756683668,
+  "recall_limited": 1.0,
+  "precision": 0.47335260544066415,
+  "first_recall": 1.0,
+  "first_hits": 144,
+  "nonlimited_flag": 0.6376887038001041
+ },
+ "headroom_matched": {
+  "flag_rate": 0.7697372174488527,
+  "recall_limited": 1.0,
+  "precision": 0.47332453786744544,
+  "first_recall": 1.0,
+  "first_hits": 144,
+  "nonlimited_flag": 0.6377605054838535
+ },
+ "persist": {
+  "flag_rate": 0.3631602368808407,
+  "recall_limited": 0.9718446601941747,
+  "precision": 0.9749897885443177,
+  "first_recall": 0.0,
+  "first_hits": 0,
+  "nonlimited_flag": 0.014288535066147301
+ },
+ "point": {
+  "flag_rate": 0.12030032291559693,
+  "recall_limited": 0.28493579705606015,
+  "precision": 0.8629422365550602,
+  "first_recall": 0.1736111111111111,
+  "first_hits": 25,
+  "nonlimited_flag": 0.025938358254501068
+ },
+ "headroom_fixed": {
+  "5 mV": {
+   "flag_rate": 0.42843939342073734,
+   "recall_limited": 0.9997807704353273,
+   "precision": 0.8501917545541706,
+   "first_recall": 0.9513888888888888,
+   "first_hits": 137,
+   "nonlimited_flag": 0.10097111777271177
+  },
+  "10 mV": {
+   "flag_rate": 0.47138830885792854,
+   "recall_limited": 1.0,
+   "precision": 0.7728989155693261,
+   "first_recall": 1.0,
+   "first_hits": 144,
+   "nonlimited_flag": 0.16841084923441454
+  },
+  "20 mV": {
+   "flag_rate": 0.5581761544517851,
+   "recall_limited": 1.0,
+   "precision": 0.6527249683143219,
+   "first_recall": 1.0,
+   "first_hits": 144,
+   "nonlimited_flag": 0.3049417508840582
+  },
+  "30 mV": {
+   "flag_rate": 0.6623078766302674,
+   "recall_limited": 1.0,
+   "precision": 0.550099924195438,
+   "first_recall": 1.0,
+   "first_hits": 144,
+   "nonlimited_flag": 0.46875729235850583
+  },
+  "50 mV": {
+   "flag_rate": 0.8855190040963498,
+   "recall_limited": 1.0,
+   "precision": 0.41143726000566966,
+   "first_recall": 1.0,
+   "first_hits": 144,
+   "nonlimited_flag": 0.819903426735357
+  }
+ },
+ "precision_at_first_recall1": {
+  "s_reach": {
+   "threshold": 5.0,
+   "flag_rate": 0.6781912162393455,
+   "precision": 0.5372165017834309
+  },
+  "s_persist": {
+   "threshold": 0.0,
+   "flag_rate": 1.0,
+   "precision": 0.3643355127283515
+  },
+  "s_point": {
+   "threshold": 0.0,
+   "flag_rate": 1.0,
+   "precision": 0.3643355127283515
+  },
+  "s_head": {
+   "threshold": 3.5900344848632812,
+   "flag_rate": 0.46666438457764237,
+   "precision": 0.7807227737297667
+  }
+ },
+ "auroc": {
+  "s_reach": {
+   "est": 0.8141963490013149,
+   "lo": 0.7690178087353153,
+   "hi": 0.8569569654023428
+  },
+  "s_persist": {
+   "est": 0.9792738376741242,
+   "lo": 0.9679127783631347,
+   "hi": 0.9881759935238723
+  },
+  "s_point": {
+   "est": 0.6304306883342171,
+   "lo": 0.597013138836293,
+   "hi": 0.6659764915807707
+  },
+  "s_head": {
+   "est": 0.9934056047937845,
+   "lo": 0.9888388263068957,
+   "hi": 0.9967246529269757
+  }
+ },
+ "auroc_head_minus_reach": {
+  "est": 0.1792092557924696,
+  "lo": 0.1367405248271835,
+  "hi": 0.22352065843742475
+ },
+ "tightness": [
+  {
+   "band": "1001-end",
+   "n": 1908,
+   "median": 11.515499641814586,
+   "p90": 26.913012702917694,
+   "neg_share": 0.0
+  },
+  {
+   "band": "101-200",
+   "n": 2084,
+   "median": 13.677502973767215,
+   "p90": 16.486162459297212,
+   "neg_share": 0.0
+  },
+  {
+   "band": "201-400",
+   "n": 8489,
+   "median": 12.943110896873904,
+   "p90": 21.559425055843217,
+   "neg_share": 0.0
+  },
+  {
+   "band": "26-100",
+   "n": 1066,
+   "median": 14.964455277532053,
+   "p90": 17.326975343723568,
+   "neg_share": 0.0
+  },
+  {
+   "band": "401-700",
+   "n": 10810,
+   "median": 12.622293811201054,
+   "p90": 36.08491042456928,
+   "neg_share": 0.0
+  },
+  {
+   "band": "701-1000",
+   "n": 7573,
+   "median": 13.031928679571386,
+   "p90": 43.49927218604317,
+   "neg_share": 0.0
+  },
+  {
+   "band": "all",
+   "n": 31930,
+   "median": 13.014112554857292,
+   "p90": 33.679100174755064,
+   "neg_share": 0.0
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+[
+ {
+  "batch": "2017-05-12",
+  "cell": 6,
+  "label": "4.8C(80%)-4.8C",
+  "cycles": 100,
+  "level_median_C": 4.8,
+  "level_min_C": 4.7999,
+  "level_max_C": 4.8
+ },
+ {
+  "batch": "2017-05-12",
+  "cell": 7,
+  "label": "4.8C(80%)-4.8C",
+  "cycles": 100,
+  "level_median_C": 4.8,
+  "level_min_C": 4.7999,
+  "level_max_C": 4.8
+ },
+ {
+  "batch": "2017-06-30",
+  "cell": 24,
+  "label": "4.8C(80%)-4.8C",
+  "cycles": 100,
+  "level_median_C": 4.8,
+  "level_min_C": 4.7999,
+  "level_max_C": 4.8
+ },
+ {
+  "batch": "2017-06-30",
+  "cell": 25,
+  "label": "4.8C(80%)-4.8C",
+  "cycles": 100,
+  "level_median_C": 4.8,
+  "level_min_C": 4.8,
+  "level_max_C": 4.8001
+ },
+ {
+  "batch": "2017-06-30",
+  "cell": 26,
+  "label": "4.8C(80%)-4.8C",
+  "cycles": 100,
+  "level_median_C": 4.8,
+  "level_min_C": 4.8,
+  "level_max_C": 4.8001
+ },
+ {
+  "batch": "2018-04-12",
+  "cell": 7,
+  "label": "4.8C(80%)-4.8C-newstructure",
+  "cycles": 100,
+  "level_median_C": 4.3638,
+  "level_min_C": 4.3629,
+  "level_max_C": 4.3649
+ },
+ {
+  "batch": "2018-04-12",
+  "cell": 10,
+  "label": "4.8C(80%)-4.8C-newstructure",
+  "cycles": 100,
+  "level_median_C": 4.364,
+  "level_min_C": 4.3632,
+  "level_max_C": 4.3645
+ },
+ {
+  "batch": "2018-04-12",
+  "cell": 16,
+  "label": "4.8C(80%)-4.8C-newstructure",
+  "cycles": 100,
+  "level_median_C": 4.3632,
+  "level_min_C": 4.3627,
+  "level_max_C": 4.3639
+ },
+ {
+  "batch": "2018-04-12",
+  "cell": 45,
+  "label": "4.8C(80%)-4.8C-newstructure",
+  "cycles": 100,
+  "level_median_C": 4.3641,
+  "level_min_C": 4.3628,
+  "level_max_C": 4.3649
+ }
+]

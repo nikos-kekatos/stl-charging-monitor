@@ -1,0 +1,42 @@
+ID,label,q_departure,confidence,cause
+H000,0,,low,follows declaration; tapers only in CV at limit
+H001,2,,high,switch to 1C at limit before band
+H002,2,,high,switch to 1C at limit before band
+H003,0,,high,follows declaration; tapers only in CV at limit
+H004,2,,high,taper and step cut at 3.6 V limit
+H005,2,,low,switch to 1C at limit before band
+H006,0,,high,follows declaration; tapers only in CV at limit
+H007,2,,high,switch to 1C at limit before band
+H008,2,,high,taper and step cut at 3.6 V limit
+H009,0,,high,follows declaration; tapers only in CV at limit
+H010,2,,high,switch to 1C at limit before band
+H011,0,,high,follows declaration; tapers only in CV at limit
+H012,2,,high,taper and step cut at 3.6 V limit
+H013,2,,high,taper and step cut at 3.6 V limit
+H014,0,,low,follows declaration; tapers only in CV at limit
+H015,2,,high,switch to 1C at limit before band
+H016,0,,high,follows declaration; tapers only in CV at limit
+H017,0,,high,follows declaration; tapers only in CV at limit
+H018,0,,high,follows declaration; tapers only in CV at limit
+H019,2,,high,switch to 1C at limit before band
+H020,2,,high,taper and step cut at 3.6 V limit
+H021,0,,high,follows declaration; tapers only in CV at limit
+H022,2,,high,switch to 1C at limit before band
+H023,0,,high,follows declaration; tapers only in CV at limit
+H024,0,,high,follows declaration; tapers only in CV at limit
+H025,2,,high,taper and step cut at 3.6 V limit
+H026,2,,high,taper and step cut at 3.6 V limit
+H027,0,,high,follows declaration; tapers only in CV at limit
+H028,0,,high,follows declaration; tapers only in CV at limit
+H029,0,,high,follows declaration; tapers only in CV at limit
+H030,2,,high,switch to 1C at limit before band
+H031,0,,high,follows declaration; tapers only in CV at limit
+H032,0,,high,follows declaration; tapers only in CV at limit
+H033,2,,high,taper and step cut at 3.6 V limit
+H034,0,,high,follows declaration; tapers only in CV at limit
+H035,2,,high,switch to 1C at limit before band
+H036,2,,high,switch to 1C at limit before band
+H037,2,,high,switch to 1C at limit before band
+H038,2,,high,taper and step cut at 3.6 V limit
+H039,0,,high,follows declaration; tapers only in CV at limit
+H040,2,,high,taper and step cut at 3.6 V limit

@@ -1,0 +1,42 @@
+ID,label,q_departure,confidence,cause
+H041,2,,high,5C ended early at 3.6 V
+H042,2,,high,taper at voltage limit
+H043,2,,high,taper at voltage limit
+H044,0,,high,follows declaration
+H045,2,,low,slight droop at 3.6 V
+H046,0,,high,follows declaration
+H047,2,,high,taper at voltage limit
+H048,0,,high,follows declaration
+H049,0,,high,follows declaration
+H050,0,,high,follows declaration
+H051,0,,high,follows declaration
+H052,0,,high,follows declaration
+H053,2,,low,droop to 4.5C at 3.6 V
+H054,0,,high,follows declaration
+H055,2,,high,early switch at 3.6 V
+H056,0,,high,follows declaration
+H057,0,,high,follows declaration
+H058,2,,high,taper at voltage limit
+H059,0,,high,follows declaration
+H060,0,,high,follows declaration
+H061,0,,high,follows declaration
+H062,0,,high,follows declaration
+H063,2,,high,taper at voltage limit
+H064,0,,high,follows declaration
+H065,0,,high,follows declaration
+H066,2,,high,taper at voltage limit
+H067,0,,high,follows declaration
+H068,0,,high,follows declaration
+H069,2,,high,early switch at 3.6 V
+H070,0,,high,follows declaration
+H071,0,,high,follows declaration
+H072,0,,high,follows declaration
+H073,2,,high,taper at voltage limit
+H074,1,37.5,high,5C dropped to 2.7C at 3.46 V
+H075,0,,high,follows declaration
+H076,0,,high,follows declaration
+H077,0,,high,follows declaration
+H078,2,,high,taper at voltage limit
+H079,0,,high,follows declaration
+H080,0,,high,follows declaration
+H081,0,,high,follows declaration

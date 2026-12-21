@@ -1,0 +1,62 @@
+ID,dataset,batch,cell,cell_id,cycle,cat,cause,heldout_id,A,B,cons,cons_name
+D000,Severson,2017-05-12,25,2017-05-12/25,524,none,,,0,0,0,no difference
+D001,Severson,2017-06-30,17,2017-06-30/17,509,deviation,start outside band,,1,1,1,departure
+D002,Severson,2017-06-30,17,2017-06-30/17,521,deviation,start outside band,,1,1,1,departure
+D003,Severson,2017-06-30,40,2017-06-30/40,434,deviation,undeclared derating step before the planned end,,2,2,2,protective
+D004,Severson,2017-06-30,17,2017-06-30/17,496,deviation,start outside band,,1,1,1,departure
+D005,Severson,2017-06-30,22,2017-06-30/22,457,deviation,C2 step not delivered (voltage limit at the switch),,1,1,1,departure
+D006,Severson,2017-06-30,17,2017-06-30/17,504,deviation,start outside band,,1,1,1,departure
+D007,HUST,,51,7-7,2,deviation,undeclared derating step before the planned end,H074,1,1,1,departure
+D008,Severson,2017-06-30,45,2017-06-30/45,315,insufficient,verdict after the voltage limit,,2,2,2,protective
+D009,Severson,2017-05-12,17,2017-05-12/17,730,deviation,start outside band,,2,2,2,protective
+D010,Severson,2017-05-12,19,2017-05-12/19,705,insufficient,verdict after the voltage limit,,2,2,2,protective
+D011,Severson,2017-05-12,0,2017-05-12/0,523,deviation,start outside band,,1,1,1,departure
+D012,Severson,2018-04-12,5,2018-04-12/5,649,taper,voltage-limited fast step,,2,2,2,protective
+D013,Severson,2017-06-30,22,2017-06-30/22,466,deviation,C2 step not delivered (voltage limit at the switch),,1,1,1,departure
+D014,Severson,2017-06-30,22,2017-06-30/22,483,deviation,C2 step not delivered (voltage limit at the switch),,1,1,1,departure
+D015,Severson,2017-06-30,22,2017-06-30/22,484,deviation,C2 step not delivered (voltage limit at the switch),,1,1,1,departure
+D016,Severson,2017-06-30,22,2017-06-30/22,478,deviation,C2 step not delivered (voltage limit at the switch),,1,1,1,departure
+D017,Severson,2017-06-30,22,2017-06-30/22,500,deviation,C2 step not delivered (voltage limit at the switch),,1,1,1,departure
+D018,Severson,2017-06-30,29,2017-06-30/29,355,insufficient,verdict after the voltage limit,,2,2,2,protective
+D019,Severson,2017-06-30,22,2017-06-30/22,402,deviation,C2 step not delivered (voltage limit at the switch),,1,1,1,departure
+D020,Severson,2017-06-30,22,2017-06-30/22,471,deviation,C2 step not delivered (voltage limit at the switch),,1,1,1,departure
+D021,Severson,2017-05-12,26,2017-05-12/26,605,none,,,0,0,0,no difference
+D022,Severson,2017-06-30,22,2017-06-30/22,495,deviation,C2 step not delivered (voltage limit at the switch),,1,1,1,departure
+D023,Severson,2017-06-30,22,2017-06-30/22,400,deviation,C2 step not delivered (voltage limit at the switch),,1,1,1,departure
+D024,Severson,2017-06-30,12,2017-06-30/12,482,taper,voltage-limited fast step,,2,2,2,protective
+D025,Severson,2018-04-12,41,2018-04-12/41,528,taper,voltage-limited fast step,,2,2,2,protective
+D026,Severson,2017-06-30,27,2017-06-30/27,449,deviation,level outside band,,1,1,1,departure
+D027,Severson,2017-06-30,22,2017-06-30/22,383,deviation,C2 step not delivered (voltage limit at the switch),,1,1,1,departure
+D028,Severson,2017-06-30,27,2017-06-30/27,479,deviation,start outside band,,1,1,1,departure
+D029,Severson,2017-06-30,22,2017-06-30/22,464,deviation,C2 step not delivered (voltage limit at the switch),,1,1,1,departure
+D030,Severson,2017-06-30,22,2017-06-30/22,460,deviation,C2 step not delivered (voltage limit at the switch),,1,1,1,departure
+D031,Severson,2017-06-30,21,2017-06-30/21,516,deviation,start outside band,,1,1,1,departure
+D032,Severson,2017-05-12,27,2017-05-12/27,836,insufficient,verdict after the voltage limit,,2,2,2,protective
+D033,Severson,2018-04-12,38,2018-04-12/38,978,none,,,0,0,0,no difference
+D034,Severson,2017-06-30,22,2017-06-30/22,375,deviation,C2 step not delivered (voltage limit at the switch),,1,1,1,departure
+D035,Severson,2017-06-30,22,2017-06-30/22,453,deviation,C2 step not delivered (voltage limit at the switch),,1,1,1,departure
+D036,Severson,2017-06-30,22,2017-06-30/22,476,deviation,C2 step not delivered (voltage limit at the switch),,1,1,1,departure
+D037,Severson,2017-05-12,4,2017-05-12/4,696,none,,,0,0,0,no difference
+D038,Severson,2017-05-12,23,2017-05-12/23,942,taper,voltage-limited fast step,,2,2,2,protective
+D039,Severson,2017-06-30,42,2017-06-30/42,482,taper,voltage-limited fast step,,2,2,2,protective
+D040,Severson,2017-06-30,22,2017-06-30/22,429,deviation,C2 step not delivered (voltage limit at the switch),,1,1,1,departure
+D041,Severson,2017-05-12,4,2017-05-12/4,1171,taper,voltage-limited fast step,,0,0,0,no difference
+D042,Severson,2017-06-30,40,2017-06-30/40,471,deviation,undeclared derating step before the planned end,,2,2,2,protective
+D043,Severson,2017-06-30,19,2017-06-30/19,327,insufficient,plateau cut by the voltage limit before confirmation,,2,2,2,protective
+D044,Severson,2017-06-30,17,2017-06-30/17,492,deviation,start outside band,,1,1,1,departure
+D045,Severson,2017-06-30,35,2017-06-30/35,289,insufficient,verdict after the voltage limit,,2,2,2,protective
+D046,Severson,2017-06-30,22,2017-06-30/22,377,deviation,C2 step not delivered (voltage limit at the switch),,1,1,1,departure
+D047,Severson,2017-05-12,36,2017-05-12/36,242,none,,,0,0,0,no difference
+D048,Severson,2017-06-30,17,2017-06-30/17,515,deviation,start outside band,,1,1,1,departure
+D049,Severson,2017-06-30,27,2017-06-30/27,486,deviation,start outside band,,1,1,1,departure
+D050,Severson,2017-06-30,22,2017-06-30/22,468,deviation,C2 step not delivered (voltage limit at the switch),,1,1,1,departure
+D051,Severson,2017-05-12,16,2017-05-12/16,836,deviation,start outside band,,2,2,2,protective
+D052,Severson,2017-06-30,21,2017-06-30/21,509,deviation,start outside band,,1,1,1,departure
+D053,Severson,2017-06-30,22,2017-06-30/22,482,deviation,C2 step not delivered (voltage limit at the switch),,1,1,1,departure
+D054,Severson,2017-06-30,22,2017-06-30/22,485,deviation,C2 step not delivered (voltage limit at the switch),,1,1,1,departure
+D055,Severson,2017-05-12,17,2017-05-12/17,323,none,,,0,0,0,no difference
+D056,Severson,2017-06-30,17,2017-06-30/17,506,deviation,start outside band,,1,1,1,departure
+D057,Severson,2017-06-30,22,2017-06-30/22,359,deviation,C2 step not delivered (voltage limit at the switch),,1,1,1,departure
+D058,Severson,2017-05-12,15,2017-05-12/15,695,insufficient,verdict after the voltage limit,,2,2,2,protective
+D059,Severson,2017-05-12,45,2017-05-12/45,436,taper,plateau cut by the voltage limit,,3,3,3,data
+D060,Severson,2017-06-30,22,2017-06-30/22,469,deviation,C2 step not delivered (voltage limit at the switch),,1,1,1,departure

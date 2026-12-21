@@ -1,0 +1,21 @@
+ID,label,q_departure,confidence,cause
+S001,2,,high,step 4 taper after 3.6 V at 77.6%
+S002,2,,high,3.6C step tapers after 3.6 V at 76.6%
+S003,2,,high,4.3C step tapers after 3.6 V at 72.5%
+S004,0,,high,all steps and switches in band
+S005,2,,high,4.5C step tapers after 3.6 V at 56%
+S006,2,,high,step 4 taper after 3.6 V near 77.6%
+S007,2,,high,5C cut at 3.6 V at 74.4% then 1C
+S008,2,,high,5C cut at 3.6 V at 69.4% then 1C
+S009,2,,high,4.6C step tapers after 3.6 V near 77.7%
+S010,2,,high,steps 3-4 taper after 3.6 V from 59.4%
+S011,2,,high,4.6C step tapers after 3.6 V at 66%
+S012,2,,high,4.6C step tapers after 3.6 V at 70.6%
+S013,2,,low,1 s current dip at 3.599 V then taper at limit
+S014,2,,high,5C cut at 3.6 V at 72.5% then 1C
+S015,2,,high,6C tapers after 3.6 V before 60% switch
+S016,2,,high,5C cut at 3.6 V at 67.6% then 1C
+S017,2,,high,5.5C step tapers after 3.6 V at 68.7%
+S018,2,,high,5.5C step tapers after 3.6 V at 45.4%
+S019,2,,high,step 4 taper after 3.6 V at 71.3%
+S020,2,,high,step 4 taper after 3.6 V at 71.7%

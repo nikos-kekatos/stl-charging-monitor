@@ -1,0 +1,9 @@
+{
+  "_note": "PROVISIONAL smoke-test values, not the threshold rule of PROPERTIES.md. Units: T_* in 0.1 degC, HEAT_RATE in 0.1 degC/min, T_CV and T_HEAT in s, DV_RELAX in mV.",
+  "T_BAND": 330,
+  "T_ABS": 600,
+  "HEAT_RATE": 5,
+  "T_HEAT": 300,
+  "T_CV": 900,
+  "DV_RELAX": 150
+}

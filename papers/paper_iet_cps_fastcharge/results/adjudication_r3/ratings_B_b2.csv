@@ -1,0 +1,29 @@
+ID,label,q_departure,confidence,cause
+T028,2,,high,step cut or taper at voltage limit
+T029,0,,high,follows declaration
+T030,0,,high,follows declaration
+T031,2,,high,step cut or taper at voltage limit
+T032,3,,high,large sampling gap in log
+T033,2,,high,step cut or taper at voltage limit
+T034,2,,high,step cut or taper at voltage limit
+T035,2,,high,step cut or taper at voltage limit
+T036,2,,high,step cut or taper at voltage limit
+T037,2,,high,step cut or taper at voltage limit
+T038,2,,high,step cut or taper at voltage limit
+T039,2,,high,step cut or taper at voltage limit
+T040,2,,high,step cut or taper at voltage limit
+T041,2,,high,step cut or taper at voltage limit
+T042,3,,high,large sampling gap in log
+T043,2,,high,step cut or taper at voltage limit
+T044,0,,high,follows declaration
+T045,2,,high,step cut or taper at voltage limit
+T046,2,,high,step cut or taper at voltage limit
+T047,2,,high,step cut or taper at voltage limit
+T048,0,,high,follows declaration
+T049,2,,high,step cut or taper at voltage limit
+T050,2,,high,step cut or taper at voltage limit
+T051,2,,high,step cut or taper at voltage limit
+T052,0,,high,follows declaration
+T053,2,,high,step cut or taper at voltage limit
+T054,2,,high,step cut or taper at voltage limit
+T055,2,,high,step cut or taper at voltage limit

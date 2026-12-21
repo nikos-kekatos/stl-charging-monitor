@@ -1,0 +1,21 @@
+ID,label,q_departure,confidence,cause
+S041,2,,high,5C cut short at 3.6 V before 78 percent
+S042,2,,high,5C cut short at 3.6 V near 75 percent
+S043,2,,high,8C and 3.94C taper only at 3.6 V limit
+S044,2,,high,4.3C taper at 3.6 V near 77 percent
+S045,2,,low,5.5C held at 3.6 V from 22 percent. CV to end
+S046,2,,high,6C and 3C taper at 3.6 V limit
+S047,2,,high,4.16C taper starts at 3.6 V at 74.5 percent
+S048,2,,high,4.16C taper at 3.6 V near 77 percent
+S049,2,,high,4C taper at 3.6 V near 77 percent
+S050,2,,high,5C cut short at 3.6 V at 66.7 percent
+S051,2,,high,5C cut short at 3.6 V at 68 percent
+S052,2,,high,3.652C taper starts at 3.6 V at 73.7 percent
+S053,2,,high,3.652C taper starts at 3.6 V at 74.6 percent
+S054,2,,high,5C cut short at 3.6 V at 72 percent
+S055,2,,high,4.6C taper at 3.6 V near 70 percent
+S056,0,,high,levels and switches in band. rest at 80 in band
+S057,2,,high,3.6C taper at 3.6 V from 77 percent
+S058,2,,high,4.16C taper at 3.6 V near 78 percent
+S059,2,,high,5C cut short at 3.6 V at 60 percent
+S060,0,,high,levels and switches in band. rest at 80 in band

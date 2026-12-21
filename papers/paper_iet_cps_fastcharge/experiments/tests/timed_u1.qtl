@@ -1,0 +1,5 @@
+prop cvDurationBounded :
+  chend -> P[<=900] cv
+
+prop sustainedHeatingBounded :
+  heatoff -> P[<=300] heaton

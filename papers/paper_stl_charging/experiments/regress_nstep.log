@@ -1,0 +1,13 @@
+[heavy_gate 09:25:08] acquired slot(s) 1 for: regress_check4 (try 1)
+module <repo>/papers/paper_stl_charging/experiments/stl_monitor.py md5 d3140e0f8711e352e9ddae04d5d2bbfb
+2017-05-12 3 1224 charges
+2017-05-12 40 964 charges
+2017-06-30 0 325 charges
+2017-06-30 27 494 charges
+2018-04-12 6 665 charges
+2018-04-12 7 1834 charges
+cells {('2017-05-12', 3): 1224, ('2017-05-12', 40): 964, ('2017-06-30', 0): 325, ('2017-06-30', 27): 494, ('2018-04-12', 6): 665, ('2018-04-12', 7): 1834}
+charges 5506; compared result dicts 44048; differences 0
+monitor_charge_n with merge='observable' differs from the frozen monitor on 494 charges (expected only for the non-observable pair 2017-06-30/27, 4.9C-4.75C)
+REGRESSION PASS
+[heavy_gate 09:26:08] released: regress_check4 rc=0

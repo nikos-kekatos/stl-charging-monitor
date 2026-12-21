@@ -1,0 +1,5689 @@
+{
+ "early_max": 0.1,
+ "start": 30,
+ "methods": {
+  "STL": {
+   "cells": 124,
+   "warned_before_knee": 0.49193548387096775,
+   "early": 0.10483870967741936,
+   "late": 0.29838709677419356,
+   "no_alarm": 0.10483870967741936,
+   "lead_median_cycles": 133.0,
+   "lead_median_frac_of_knee": 0.2085889570552147,
+   "alarm_frac_of_life_median": 0.6614509246088194,
+   "theta_median": 1.0,
+   "theta_at_grid_floor": 0.0,
+   "theta_at_grid_end": 0.0,
+   "no_threshold_folds": 0,
+   "rows": [
+    {
+     "cell": "2017-06-30|0",
+     "policy": "1C(4%)-6C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-06-30|1",
+     "policy": "2C(10%)-6C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-06-30|2",
+     "policy": "2C(2%)-5C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 19.0
+    },
+    {
+     "cell": "2017-06-30|3",
+     "policy": "2C(7%)-5.5C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-06-30|5",
+     "policy": "3.6C(2%)-4.85C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -15.0
+    },
+    {
+     "cell": "2017-06-30|4",
+     "policy": "3.6C(22%)-5.5C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -49.0
+    },
+    {
+     "cell": "2017-06-30|6",
+     "policy": "3.6C(30%)-6C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-05-12|0",
+     "policy": "3.6C(80%)-3.6C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -220.0
+    },
+    {
+     "cell": "2017-05-12|1",
+     "policy": "3.6C(80%)-3.6C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -87.0
+    },
+    {
+     "cell": "2017-05-12|2",
+     "policy": "3.6C(80%)-3.6C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -60.0
+    },
+    {
+     "cell": "2017-06-30|10",
+     "policy": "3.6C(9%)-5C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -69.0
+    },
+    {
+     "cell": "2018-04-12|6",
+     "policy": "3.7C(31%)-5.9C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 81.0
+    },
+    {
+     "cell": "2018-04-12|21",
+     "policy": "3.7C(31%)-5.9C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -103.0
+    },
+    {
+     "cell": "2018-04-12|28",
+     "policy": "3.7C(31%)-5.9C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 131.0
+    },
+    {
+     "cell": "2017-06-30|17",
+     "policy": "4.4C(24%)-5C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -32.0
+    },
+    {
+     "cell": "2017-06-30|18",
+     "policy": "4.4C(47%)-5.5C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -27.0
+    },
+    {
+     "cell": "2017-06-30|19",
+     "policy": "4.4C(55%)-6C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-06-30|20",
+     "policy": "4.4C(8%)-4.85C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -40.0
+    },
+    {
+     "cell": "2017-05-12|5",
+     "policy": "4.4C(80%)-4.4C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 364.0
+    },
+    {
+     "cell": "2017-06-30|21",
+     "policy": "4.65C(19%)-4.85C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -44.0
+    },
+    {
+     "cell": "2017-06-30|22",
+     "policy": "4.65C(44%)-5C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -11.0
+    },
+    {
+     "cell": "2017-06-30|23",
+     "policy": "4.65C(69%)-6C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -21.0
+    },
+    {
+     "cell": "2017-05-12|6",
+     "policy": "4.8C(80%)-4.8C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-05-12|7",
+     "policy": "4.8C(80%)-4.8C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -9.0
+    },
+    {
+     "cell": "2017-06-30|24",
+     "policy": "4.8C(80%)-4.8C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-06-30|25",
+     "policy": "4.8C(80%)-4.8C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 175.0
+    },
+    {
+     "cell": "2017-06-30|26",
+     "policy": "4.8C(80%)-4.8C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 149.0
+    },
+    {
+     "cell": "2018-04-12|7",
+     "policy": "4.8C(80%)-4.8C",
+     "warned": false,
+     "early": true,
+     "late": false,
+     "none": false,
+     "lead": 762.0
+    },
+    {
+     "cell": "2018-04-12|10",
+     "policy": "4.8C(80%)-4.8C",
+     "warned": false,
+     "early": true,
+     "late": false,
+     "none": false,
+     "lead": 552.0
+    },
+    {
+     "cell": "2018-04-12|16",
+     "policy": "4.8C(80%)-4.8C",
+     "warned": false,
+     "early": true,
+     "late": false,
+     "none": false,
+     "lead": 759.0
+    },
+    {
+     "cell": "2018-04-12|45",
+     "policy": "4.8C(80%)-4.8C",
+     "warned": false,
+     "early": true,
+     "late": false,
+     "none": false,
+     "lead": 1019.0
+    },
+    {
+     "cell": "2017-06-30|27",
+     "policy": "4.9C(27%)-4.75C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -15.0
+    },
+    {
+     "cell": "2017-06-30|28",
+     "policy": "4.9C(61%)-4.5C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -41.0
+    },
+    {
+     "cell": "2017-06-30|29",
+     "policy": "4.9C(69%)-4.25C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -5.0
+    },
+    {
+     "cell": "2017-06-30|11",
+     "policy": "4C(13%)-5C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-06-30|12",
+     "policy": "4C(31%)-5.5C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-06-30|14",
+     "policy": "4C(4%)-4.85C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -29.0
+    },
+    {
+     "cell": "2017-06-30|13",
+     "policy": "4C(40%)-6C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -23.0
+    },
+    {
+     "cell": "2017-05-12|3",
+     "policy": "4C(80%)-4C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 449.0
+    },
+    {
+     "cell": "2017-05-12|4",
+     "policy": "4C(80%)-4C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 379.0
+    },
+    {
+     "cell": "2017-06-30|30",
+     "policy": "5.2C(10%)-4.75C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -10.0
+    },
+    {
+     "cell": "2017-06-30|31",
+     "policy": "5.2C(37%)-4.5C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 2.0
+    },
+    {
+     "cell": "2017-06-30|32",
+     "policy": "5.2C(50%)-4.25C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 144.0
+    },
+    {
+     "cell": "2017-06-30|33",
+     "policy": "5.2C(58%)-4C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 1.0
+    },
+    {
+     "cell": "2017-06-30|34",
+     "policy": "5.2C(66%)-3.5C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 6.0
+    },
+    {
+     "cell": "2017-06-30|35",
+     "policy": "5.2C(71%)-3C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -37.0
+    },
+    {
+     "cell": "2018-04-12|1",
+     "policy": "5.3C(54%)-4C",
+     "warned": false,
+     "early": true,
+     "late": false,
+     "none": false,
+     "lead": 494.0
+    },
+    {
+     "cell": "2018-04-12|9",
+     "policy": "5.3C(54%)-4C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 360.0
+    },
+    {
+     "cell": "2018-04-12|17",
+     "policy": "5.3C(54%)-4C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 501.0
+    },
+    {
+     "cell": "2018-04-12|25",
+     "policy": "5.3C(54%)-4C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 295.0
+    },
+    {
+     "cell": "2018-04-12|30",
+     "policy": "5.3C(54%)-4C",
+     "warned": false,
+     "early": true,
+     "late": false,
+     "none": false,
+     "lead": 408.0
+    },
+    {
+     "cell": "2018-04-12|34",
+     "policy": "5.3C(54%)-4C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 367.0
+    },
+    {
+     "cell": "2018-04-12|39",
+     "policy": "5.3C(54%)-4C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|44",
+     "policy": "5.3C(54%)-4C",
+     "warned": false,
+     "early": true,
+     "late": false,
+     "none": false,
+     "lead": 427.0
+    },
+    {
+     "cell": "2017-05-12|9",
+     "policy": "5.4C(40%)-3.6C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 29.0
+    },
+    {
+     "cell": "2017-05-12|11",
+     "policy": "5.4C(50%)-3C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-05-12|16",
+     "policy": "5.4C(60%)-3.6C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 133.0
+    },
+    {
+     "cell": "2017-05-12|17",
+     "policy": "5.4C(60%)-3.6C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 136.0
+    },
+    {
+     "cell": "2017-05-12|14",
+     "policy": "5.4C(60%)-3C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 127.0
+    },
+    {
+     "cell": "2017-05-12|15",
+     "policy": "5.4C(60%)-3C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-05-12|18",
+     "policy": "5.4C(70%)-3C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -11.0
+    },
+    {
+     "cell": "2017-05-12|19",
+     "policy": "5.4C(70%)-3C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 56.0
+    },
+    {
+     "cell": "2017-05-12|20",
+     "policy": "5.4C(80%)-5.4C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -74.0
+    },
+    {
+     "cell": "2017-05-12|21",
+     "policy": "5.4C(80%)-5.4C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -51.0
+    },
+    {
+     "cell": "2018-04-12|4",
+     "policy": "5.6C(19%)-4.6C",
+     "warned": false,
+     "early": true,
+     "late": false,
+     "none": false,
+     "lead": 408.0
+    },
+    {
+     "cell": "2018-04-12|11",
+     "policy": "5.6C(19%)-4.6C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 133.0
+    },
+    {
+     "cell": "2018-04-12|13",
+     "policy": "5.6C(19%)-4.6C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -149.0
+    },
+    {
+     "cell": "2018-04-12|18",
+     "policy": "5.6C(19%)-4.6C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 142.0
+    },
+    {
+     "cell": "2018-04-12|26",
+     "policy": "5.6C(19%)-4.6C",
+     "warned": false,
+     "early": true,
+     "late": false,
+     "none": false,
+     "lead": 543.0
+    },
+    {
+     "cell": "2018-04-12|35",
+     "policy": "5.6C(19%)-4.6C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -195.0
+    },
+    {
+     "cell": "2018-04-12|40",
+     "policy": "5.6C(19%)-4.6C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 99.0
+    },
+    {
+     "cell": "2017-06-30|36",
+     "policy": "5.6C(25%)-4.5C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -2.0
+    },
+    {
+     "cell": "2018-04-12|3",
+     "policy": "5.6C(36%)-4.3C",
+     "warned": false,
+     "early": true,
+     "late": false,
+     "none": false,
+     "lead": 488.0
+    },
+    {
+     "cell": "2018-04-12|5",
+     "policy": "5.6C(36%)-4.3C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 304.0
+    },
+    {
+     "cell": "2018-04-12|12",
+     "policy": "5.6C(36%)-4.3C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 247.0
+    },
+    {
+     "cell": "2018-04-12|14",
+     "policy": "5.6C(36%)-4.3C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 167.0
+    },
+    {
+     "cell": "2018-04-12|19",
+     "policy": "5.6C(36%)-4.3C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -64.0
+    },
+    {
+     "cell": "2018-04-12|27",
+     "policy": "5.6C(36%)-4.3C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 206.0
+    },
+    {
+     "cell": "2018-04-12|36",
+     "policy": "5.6C(36%)-4.3C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 63.0
+    },
+    {
+     "cell": "2018-04-12|41",
+     "policy": "5.6C(36%)-4.3C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 66.0
+    },
+    {
+     "cell": "2017-06-30|37",
+     "policy": "5.6C(38%)-4.25C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 3.0
+    },
+    {
+     "cell": "2017-06-30|38",
+     "policy": "5.6C(47%)-4C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -21.0
+    },
+    {
+     "cell": "2017-06-30|40",
+     "policy": "5.6C(5%)-4.75C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -35.0
+    },
+    {
+     "cell": "2017-06-30|39",
+     "policy": "5.6C(58%)-3.5C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 0.0
+    },
+    {
+     "cell": "2017-06-30|41",
+     "policy": "5.6C(65%)-3C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -34.0
+    },
+    {
+     "cell": "2018-04-12|15",
+     "policy": "5.9C(15%)-4.6C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 161.0
+    },
+    {
+     "cell": "2018-04-12|29",
+     "policy": "5.9C(15%)-4.6C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 154.0
+    },
+    {
+     "cell": "2018-04-12|22",
+     "policy": "5.9C(60%)-3.1C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 309.0
+    },
+    {
+     "cell": "2018-04-12|31",
+     "policy": "5.9C(60%)-3.1C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 278.0
+    },
+    {
+     "cell": "2018-04-12|0",
+     "policy": "5C(67%)-4C",
+     "warned": false,
+     "early": true,
+     "late": false,
+     "none": false,
+     "lead": 425.0
+    },
+    {
+     "cell": "2018-04-12|8",
+     "policy": "5C(67%)-4C",
+     "warned": false,
+     "early": true,
+     "late": false,
+     "none": false,
+     "lead": 390.0
+    },
+    {
+     "cell": "2018-04-12|20",
+     "policy": "5C(67%)-4C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 330.0
+    },
+    {
+     "cell": "2018-04-12|24",
+     "policy": "5C(67%)-4C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 165.0
+    },
+    {
+     "cell": "2018-04-12|33",
+     "policy": "5C(67%)-4C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 232.0
+    },
+    {
+     "cell": "2018-04-12|38",
+     "policy": "5C(67%)-4C",
+     "warned": false,
+     "early": true,
+     "late": false,
+     "none": false,
+     "lead": 794.0
+    },
+    {
+     "cell": "2017-06-30|42",
+     "policy": "6C(20%)-4.5C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 105.0
+    },
+    {
+     "cell": "2017-05-12|23",
+     "policy": "6C(30%)-3.6C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 258.0
+    },
+    {
+     "cell": "2017-06-30|43",
+     "policy": "6C(31%)-4.25C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 16.0
+    },
+    {
+     "cell": "2017-06-30|45",
+     "policy": "6C(4%)-4.75C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -16.0
+    },
+    {
+     "cell": "2017-05-12|26",
+     "policy": "6C(40%)-3.6C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -34.0
+    },
+    {
+     "cell": "2017-05-12|27",
+     "policy": "6C(40%)-3.6C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 127.0
+    },
+    {
+     "cell": "2017-05-12|24",
+     "policy": "6C(40%)-3C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -12.0
+    },
+    {
+     "cell": "2017-05-12|25",
+     "policy": "6C(40%)-3C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 114.0
+    },
+    {
+     "cell": "2017-06-30|44",
+     "policy": "6C(40%)-4C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 5.0
+    },
+    {
+     "cell": "2017-05-12|30",
+     "policy": "6C(50%)-3.6C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 33.0
+    },
+    {
+     "cell": "2017-05-12|31",
+     "policy": "6C(50%)-3.6C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 155.0
+    },
+    {
+     "cell": "2017-05-12|28",
+     "policy": "6C(50%)-3C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 114.0
+    },
+    {
+     "cell": "2017-05-12|29",
+     "policy": "6C(50%)-3C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 170.0
+    },
+    {
+     "cell": "2017-06-30|46",
+     "policy": "6C(52%)-3.5C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -2.0
+    },
+    {
+     "cell": "2017-05-12|32",
+     "policy": "6C(60%)-3C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 23.0
+    },
+    {
+     "cell": "2017-05-12|33",
+     "policy": "6C(60%)-3C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 47.0
+    },
+    {
+     "cell": "2017-06-30|47",
+     "policy": "6C(60%)-3C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-05-12|34",
+     "policy": "7C(30%)-3.6C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 64.0
+    },
+    {
+     "cell": "2017-05-12|35",
+     "policy": "7C(30%)-3.6C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 56.0
+    },
+    {
+     "cell": "2017-05-12|38",
+     "policy": "7C(40%)-3.6C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 20.0
+    },
+    {
+     "cell": "2017-05-12|39",
+     "policy": "7C(40%)-3.6C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 21.0
+    },
+    {
+     "cell": "2017-05-12|36",
+     "policy": "7C(40%)-3C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 25.0
+    },
+    {
+     "cell": "2017-05-12|37",
+     "policy": "7C(40%)-3C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -9.0
+    },
+    {
+     "cell": "2017-05-12|40",
+     "policy": "8C(15%)-3.6C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 192.0
+    },
+    {
+     "cell": "2017-05-12|41",
+     "policy": "8C(15%)-3.6C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 297.0
+    },
+    {
+     "cell": "2017-05-12|42",
+     "policy": "8C(25%)-3.6C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 22.0
+    },
+    {
+     "cell": "2017-05-12|43",
+     "policy": "8C(25%)-3.6C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -13.0
+    },
+    {
+     "cell": "2017-05-12|44",
+     "policy": "8C(35%)-3.6C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 141.0
+    },
+    {
+     "cell": "2017-05-12|45",
+     "policy": "8C(35%)-3.6C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 199.0
+    }
+   ]
+  },
+  "SLOPE": {
+   "cells": 124,
+   "warned_before_knee": 0.4596774193548387,
+   "early": 0.11290322580645161,
+   "late": 0.10483870967741936,
+   "no_alarm": 0.3225806451612903,
+   "lead_median_cycles": 132.0,
+   "lead_median_frac_of_knee": 0.32142857142857145,
+   "alarm_frac_of_life_median": 0.5045894450943659,
+   "theta_median": 1.1,
+   "theta_at_grid_floor": 0.0,
+   "theta_at_grid_end": 0.0,
+   "no_threshold_folds": 0,
+   "rows": [
+    {
+     "cell": "2017-06-30|0",
+     "policy": "1C(4%)-6C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 70.0
+    },
+    {
+     "cell": "2017-06-30|1",
+     "policy": "2C(10%)-6C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-06-30|2",
+     "policy": "2C(2%)-5C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 82.0
+    },
+    {
+     "cell": "2017-06-30|3",
+     "policy": "2C(7%)-5.5C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-06-30|5",
+     "policy": "3.6C(2%)-4.85C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 78.0
+    },
+    {
+     "cell": "2017-06-30|4",
+     "policy": "3.6C(22%)-5.5C",
+     "warned": false,
+     "early": true,
+     "late": false,
+     "none": false,
+     "lead": 171.0
+    },
+    {
+     "cell": "2017-06-30|6",
+     "policy": "3.6C(30%)-6C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 146.0
+    },
+    {
+     "cell": "2017-05-12|0",
+     "policy": "3.6C(80%)-3.6C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -205.0
+    },
+    {
+     "cell": "2017-05-12|1",
+     "policy": "3.6C(80%)-3.6C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -50.0
+    },
+    {
+     "cell": "2017-05-12|2",
+     "policy": "3.6C(80%)-3.6C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -47.0
+    },
+    {
+     "cell": "2017-06-30|10",
+     "policy": "3.6C(9%)-5C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|6",
+     "policy": "3.7C(31%)-5.9C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|21",
+     "policy": "3.7C(31%)-5.9C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -120.0
+    },
+    {
+     "cell": "2018-04-12|28",
+     "policy": "3.7C(31%)-5.9C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-06-30|17",
+     "policy": "4.4C(24%)-5C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 39.0
+    },
+    {
+     "cell": "2017-06-30|18",
+     "policy": "4.4C(47%)-5.5C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 130.0
+    },
+    {
+     "cell": "2017-06-30|19",
+     "policy": "4.4C(55%)-6C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 150.0
+    },
+    {
+     "cell": "2017-06-30|20",
+     "policy": "4.4C(8%)-4.85C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 110.0
+    },
+    {
+     "cell": "2017-05-12|5",
+     "policy": "4.4C(80%)-4.4C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 371.0
+    },
+    {
+     "cell": "2017-06-30|21",
+     "policy": "4.65C(19%)-4.85C",
+     "warned": false,
+     "early": true,
+     "late": false,
+     "none": false,
+     "lead": 197.0
+    },
+    {
+     "cell": "2017-06-30|22",
+     "policy": "4.65C(44%)-5C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 141.0
+    },
+    {
+     "cell": "2017-06-30|23",
+     "policy": "4.65C(69%)-6C",
+     "warned": false,
+     "early": true,
+     "late": false,
+     "none": false,
+     "lead": 212.0
+    },
+    {
+     "cell": "2017-05-12|6",
+     "policy": "4.8C(80%)-4.8C",
+     "warned": false,
+     "early": true,
+     "late": false,
+     "none": false,
+     "lead": 378.0
+    },
+    {
+     "cell": "2017-05-12|7",
+     "policy": "4.8C(80%)-4.8C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 255.0
+    },
+    {
+     "cell": "2017-06-30|24",
+     "policy": "4.8C(80%)-4.8C",
+     "warned": false,
+     "early": true,
+     "late": false,
+     "none": false,
+     "lead": 286.0
+    },
+    {
+     "cell": "2017-06-30|25",
+     "policy": "4.8C(80%)-4.8C",
+     "warned": false,
+     "early": true,
+     "late": false,
+     "none": false,
+     "lead": 186.0
+    },
+    {
+     "cell": "2017-06-30|26",
+     "policy": "4.8C(80%)-4.8C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 159.0
+    },
+    {
+     "cell": "2018-04-12|7",
+     "policy": "4.8C(80%)-4.8C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|10",
+     "policy": "4.8C(80%)-4.8C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|16",
+     "policy": "4.8C(80%)-4.8C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|45",
+     "policy": "4.8C(80%)-4.8C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -288.0
+    },
+    {
+     "cell": "2017-06-30|27",
+     "policy": "4.9C(27%)-4.75C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -4.0
+    },
+    {
+     "cell": "2017-06-30|28",
+     "policy": "4.9C(61%)-4.5C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -30.0
+    },
+    {
+     "cell": "2017-06-30|29",
+     "policy": "4.9C(69%)-4.25C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 139.0
+    },
+    {
+     "cell": "2017-06-30|11",
+     "policy": "4C(13%)-5C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -102.0
+    },
+    {
+     "cell": "2017-06-30|12",
+     "policy": "4C(31%)-5.5C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 79.0
+    },
+    {
+     "cell": "2017-06-30|14",
+     "policy": "4C(4%)-4.85C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 9.0
+    },
+    {
+     "cell": "2017-06-30|13",
+     "policy": "4C(40%)-6C",
+     "warned": false,
+     "early": true,
+     "late": false,
+     "none": false,
+     "lead": 214.0
+    },
+    {
+     "cell": "2017-05-12|3",
+     "policy": "4C(80%)-4C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 460.0
+    },
+    {
+     "cell": "2017-05-12|4",
+     "policy": "4C(80%)-4C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 391.0
+    },
+    {
+     "cell": "2017-06-30|30",
+     "policy": "5.2C(10%)-4.75C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 124.0
+    },
+    {
+     "cell": "2017-06-30|31",
+     "policy": "5.2C(37%)-4.5C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 2.0
+    },
+    {
+     "cell": "2017-06-30|32",
+     "policy": "5.2C(50%)-4.25C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 152.0
+    },
+    {
+     "cell": "2017-06-30|33",
+     "policy": "5.2C(58%)-4C",
+     "warned": false,
+     "early": true,
+     "late": false,
+     "none": false,
+     "lead": 335.0
+    },
+    {
+     "cell": "2017-06-30|34",
+     "policy": "5.2C(66%)-3.5C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -1.0
+    },
+    {
+     "cell": "2017-06-30|35",
+     "policy": "5.2C(71%)-3C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 117.0
+    },
+    {
+     "cell": "2018-04-12|1",
+     "policy": "5.3C(54%)-4C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|9",
+     "policy": "5.3C(54%)-4C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|17",
+     "policy": "5.3C(54%)-4C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|25",
+     "policy": "5.3C(54%)-4C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|30",
+     "policy": "5.3C(54%)-4C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|34",
+     "policy": "5.3C(54%)-4C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|39",
+     "policy": "5.3C(54%)-4C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|44",
+     "policy": "5.3C(54%)-4C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-05-12|9",
+     "policy": "5.4C(40%)-3.6C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 294.0
+    },
+    {
+     "cell": "2017-05-12|11",
+     "policy": "5.4C(50%)-3C",
+     "warned": false,
+     "early": true,
+     "late": false,
+     "none": false,
+     "lead": 334.0
+    },
+    {
+     "cell": "2017-05-12|16",
+     "policy": "5.4C(60%)-3.6C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 282.0
+    },
+    {
+     "cell": "2017-05-12|17",
+     "policy": "5.4C(60%)-3.6C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 147.0
+    },
+    {
+     "cell": "2017-05-12|14",
+     "policy": "5.4C(60%)-3C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 132.0
+    },
+    {
+     "cell": "2017-05-12|15",
+     "policy": "5.4C(60%)-3C",
+     "warned": false,
+     "early": true,
+     "late": false,
+     "none": false,
+     "lead": 467.0
+    },
+    {
+     "cell": "2017-05-12|18",
+     "policy": "5.4C(70%)-3C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 190.0
+    },
+    {
+     "cell": "2017-05-12|19",
+     "policy": "5.4C(70%)-3C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 69.0
+    },
+    {
+     "cell": "2017-05-12|20",
+     "policy": "5.4C(80%)-5.4C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -58.0
+    },
+    {
+     "cell": "2017-05-12|21",
+     "policy": "5.4C(80%)-5.4C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 193.0
+    },
+    {
+     "cell": "2018-04-12|4",
+     "policy": "5.6C(19%)-4.6C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|11",
+     "policy": "5.6C(19%)-4.6C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|13",
+     "policy": "5.6C(19%)-4.6C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|18",
+     "policy": "5.6C(19%)-4.6C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|26",
+     "policy": "5.6C(19%)-4.6C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|35",
+     "policy": "5.6C(19%)-4.6C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|40",
+     "policy": "5.6C(19%)-4.6C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-06-30|36",
+     "policy": "5.6C(25%)-4.5C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 7.0
+    },
+    {
+     "cell": "2018-04-12|3",
+     "policy": "5.6C(36%)-4.3C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|5",
+     "policy": "5.6C(36%)-4.3C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|12",
+     "policy": "5.6C(36%)-4.3C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|14",
+     "policy": "5.6C(36%)-4.3C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|19",
+     "policy": "5.6C(36%)-4.3C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|27",
+     "policy": "5.6C(36%)-4.3C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|36",
+     "policy": "5.6C(36%)-4.3C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -46.0
+    },
+    {
+     "cell": "2018-04-12|41",
+     "policy": "5.6C(36%)-4.3C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-06-30|37",
+     "policy": "5.6C(38%)-4.25C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 2.0
+    },
+    {
+     "cell": "2017-06-30|38",
+     "policy": "5.6C(47%)-4C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 117.0
+    },
+    {
+     "cell": "2017-06-30|40",
+     "policy": "5.6C(5%)-4.75C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 118.0
+    },
+    {
+     "cell": "2017-06-30|39",
+     "policy": "5.6C(58%)-3.5C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 18.0
+    },
+    {
+     "cell": "2017-06-30|41",
+     "policy": "5.6C(65%)-3C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 71.0
+    },
+    {
+     "cell": "2018-04-12|15",
+     "policy": "5.9C(15%)-4.6C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|29",
+     "policy": "5.9C(15%)-4.6C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|22",
+     "policy": "5.9C(60%)-3.1C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|31",
+     "policy": "5.9C(60%)-3.1C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -4.0
+    },
+    {
+     "cell": "2018-04-12|0",
+     "policy": "5C(67%)-4C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|8",
+     "policy": "5C(67%)-4C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|20",
+     "policy": "5C(67%)-4C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|24",
+     "policy": "5C(67%)-4C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|33",
+     "policy": "5C(67%)-4C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|38",
+     "policy": "5C(67%)-4C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-06-30|42",
+     "policy": "6C(20%)-4.5C",
+     "warned": false,
+     "early": true,
+     "late": false,
+     "none": false,
+     "lead": 221.0
+    },
+    {
+     "cell": "2017-05-12|23",
+     "policy": "6C(30%)-3.6C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 273.0
+    },
+    {
+     "cell": "2017-06-30|43",
+     "policy": "6C(31%)-4.25C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 147.0
+    },
+    {
+     "cell": "2017-06-30|45",
+     "policy": "6C(4%)-4.75C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -13.0
+    },
+    {
+     "cell": "2017-05-12|26",
+     "policy": "6C(40%)-3.6C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 321.0
+    },
+    {
+     "cell": "2017-05-12|27",
+     "policy": "6C(40%)-3.6C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 139.0
+    },
+    {
+     "cell": "2017-05-12|24",
+     "policy": "6C(40%)-3C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 257.0
+    },
+    {
+     "cell": "2017-05-12|25",
+     "policy": "6C(40%)-3C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 255.0
+    },
+    {
+     "cell": "2017-06-30|44",
+     "policy": "6C(40%)-4C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 104.0
+    },
+    {
+     "cell": "2017-05-12|30",
+     "policy": "6C(50%)-3.6C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 95.0
+    },
+    {
+     "cell": "2017-05-12|31",
+     "policy": "6C(50%)-3.6C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 161.0
+    },
+    {
+     "cell": "2017-05-12|28",
+     "policy": "6C(50%)-3C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 126.0
+    },
+    {
+     "cell": "2017-05-12|29",
+     "policy": "6C(50%)-3C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 174.0
+    },
+    {
+     "cell": "2017-06-30|46",
+     "policy": "6C(52%)-3.5C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 165.0
+    },
+    {
+     "cell": "2017-05-12|32",
+     "policy": "6C(60%)-3C",
+     "warned": false,
+     "early": true,
+     "late": false,
+     "none": false,
+     "lead": 373.0
+    },
+    {
+     "cell": "2017-05-12|33",
+     "policy": "6C(60%)-3C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 187.0
+    },
+    {
+     "cell": "2017-06-30|47",
+     "policy": "6C(60%)-3C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-05-12|34",
+     "policy": "7C(30%)-3.6C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 80.0
+    },
+    {
+     "cell": "2017-05-12|35",
+     "policy": "7C(30%)-3.6C",
+     "warned": false,
+     "early": true,
+     "late": false,
+     "none": false,
+     "lead": 310.0
+    },
+    {
+     "cell": "2017-05-12|38",
+     "policy": "7C(40%)-3.6C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 22.0
+    },
+    {
+     "cell": "2017-05-12|39",
+     "policy": "7C(40%)-3.6C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 20.0
+    },
+    {
+     "cell": "2017-05-12|36",
+     "policy": "7C(40%)-3C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 53.0
+    },
+    {
+     "cell": "2017-05-12|37",
+     "policy": "7C(40%)-3C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 121.0
+    },
+    {
+     "cell": "2017-05-12|40",
+     "policy": "8C(15%)-3.6C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 338.0
+    },
+    {
+     "cell": "2017-05-12|41",
+     "policy": "8C(15%)-3.6C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 308.0
+    },
+    {
+     "cell": "2017-05-12|42",
+     "policy": "8C(25%)-3.6C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 132.0
+    },
+    {
+     "cell": "2017-05-12|43",
+     "policy": "8C(25%)-3.6C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 9.0
+    },
+    {
+     "cell": "2017-05-12|44",
+     "policy": "8C(35%)-3.6C",
+     "warned": false,
+     "early": true,
+     "late": false,
+     "none": false,
+     "lead": 235.0
+    },
+    {
+     "cell": "2017-05-12|45",
+     "policy": "8C(35%)-3.6C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 205.0
+    }
+   ]
+  },
+  "CUSUM": {
+   "cells": 124,
+   "warned_before_knee": 0.18548387096774194,
+   "early": 0.0967741935483871,
+   "late": 0.12903225806451613,
+   "no_alarm": 0.5887096774193549,
+   "lead_median_cycles": 117.0,
+   "lead_median_frac_of_knee": 0.2962962962962963,
+   "alarm_frac_of_life_median": 0.5333333333333333,
+   "theta_median": 5.4,
+   "theta_at_grid_floor": 0.0,
+   "theta_at_grid_end": 0.0,
+   "no_threshold_folds": 0,
+   "rows": [
+    {
+     "cell": "2017-06-30|0",
+     "policy": "1C(4%)-6C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-06-30|1",
+     "policy": "2C(10%)-6C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-06-30|2",
+     "policy": "2C(2%)-5C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-06-30|3",
+     "policy": "2C(7%)-5.5C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-06-30|5",
+     "policy": "3.6C(2%)-4.85C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-06-30|4",
+     "policy": "3.6C(22%)-5.5C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-06-30|6",
+     "policy": "3.6C(30%)-6C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 149.0
+    },
+    {
+     "cell": "2017-05-12|0",
+     "policy": "3.6C(80%)-3.6C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 63.0
+    },
+    {
+     "cell": "2017-05-12|1",
+     "policy": "3.6C(80%)-3.6C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -66.0
+    },
+    {
+     "cell": "2017-05-12|2",
+     "policy": "3.6C(80%)-3.6C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -43.0
+    },
+    {
+     "cell": "2017-06-30|10",
+     "policy": "3.6C(9%)-5C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|6",
+     "policy": "3.7C(31%)-5.9C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|21",
+     "policy": "3.7C(31%)-5.9C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|28",
+     "policy": "3.7C(31%)-5.9C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-06-30|17",
+     "policy": "4.4C(24%)-5C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-06-30|18",
+     "policy": "4.4C(47%)-5.5C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 130.0
+    },
+    {
+     "cell": "2017-06-30|19",
+     "policy": "4.4C(55%)-6C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-06-30|20",
+     "policy": "4.4C(8%)-4.85C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -53.0
+    },
+    {
+     "cell": "2017-05-12|5",
+     "policy": "4.4C(80%)-4.4C",
+     "warned": false,
+     "early": true,
+     "late": false,
+     "none": false,
+     "lead": 612.0
+    },
+    {
+     "cell": "2017-06-30|21",
+     "policy": "4.65C(19%)-4.85C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -78.0
+    },
+    {
+     "cell": "2017-06-30|22",
+     "policy": "4.65C(44%)-5C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-06-30|23",
+     "policy": "4.65C(69%)-6C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-05-12|6",
+     "policy": "4.8C(80%)-4.8C",
+     "warned": false,
+     "early": true,
+     "late": false,
+     "none": false,
+     "lead": 393.0
+    },
+    {
+     "cell": "2017-05-12|7",
+     "policy": "4.8C(80%)-4.8C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-06-30|24",
+     "policy": "4.8C(80%)-4.8C",
+     "warned": false,
+     "early": true,
+     "late": false,
+     "none": false,
+     "lead": 332.0
+    },
+    {
+     "cell": "2017-06-30|25",
+     "policy": "4.8C(80%)-4.8C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-06-30|26",
+     "policy": "4.8C(80%)-4.8C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|7",
+     "policy": "4.8C(80%)-4.8C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|10",
+     "policy": "4.8C(80%)-4.8C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|16",
+     "policy": "4.8C(80%)-4.8C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|45",
+     "policy": "4.8C(80%)-4.8C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-06-30|27",
+     "policy": "4.9C(27%)-4.75C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -35.0
+    },
+    {
+     "cell": "2017-06-30|28",
+     "policy": "4.9C(61%)-4.5C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -125.0
+    },
+    {
+     "cell": "2017-06-30|29",
+     "policy": "4.9C(69%)-4.25C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 193.0
+    },
+    {
+     "cell": "2017-06-30|11",
+     "policy": "4C(13%)-5C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-06-30|12",
+     "policy": "4C(31%)-5.5C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-06-30|14",
+     "policy": "4C(4%)-4.85C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-06-30|13",
+     "policy": "4C(40%)-6C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -39.0
+    },
+    {
+     "cell": "2017-05-12|3",
+     "policy": "4C(80%)-4C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 463.0
+    },
+    {
+     "cell": "2017-05-12|4",
+     "policy": "4C(80%)-4C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 391.0
+    },
+    {
+     "cell": "2017-06-30|30",
+     "policy": "5.2C(10%)-4.75C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 124.0
+    },
+    {
+     "cell": "2017-06-30|31",
+     "policy": "5.2C(37%)-4.5C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-06-30|32",
+     "policy": "5.2C(50%)-4.25C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 152.0
+    },
+    {
+     "cell": "2017-06-30|33",
+     "policy": "5.2C(58%)-4C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -9.0
+    },
+    {
+     "cell": "2017-06-30|34",
+     "policy": "5.2C(66%)-3.5C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -30.0
+    },
+    {
+     "cell": "2017-06-30|35",
+     "policy": "5.2C(71%)-3C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 117.0
+    },
+    {
+     "cell": "2018-04-12|1",
+     "policy": "5.3C(54%)-4C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|9",
+     "policy": "5.3C(54%)-4C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|17",
+     "policy": "5.3C(54%)-4C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|25",
+     "policy": "5.3C(54%)-4C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|30",
+     "policy": "5.3C(54%)-4C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|34",
+     "policy": "5.3C(54%)-4C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|39",
+     "policy": "5.3C(54%)-4C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|44",
+     "policy": "5.3C(54%)-4C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-05-12|9",
+     "policy": "5.4C(40%)-3.6C",
+     "warned": false,
+     "early": true,
+     "late": false,
+     "none": false,
+     "lead": 709.0
+    },
+    {
+     "cell": "2017-05-12|11",
+     "policy": "5.4C(50%)-3C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 87.0
+    },
+    {
+     "cell": "2017-05-12|16",
+     "policy": "5.4C(60%)-3.6C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 148.0
+    },
+    {
+     "cell": "2017-05-12|17",
+     "policy": "5.4C(60%)-3.6C",
+     "warned": false,
+     "early": true,
+     "late": false,
+     "none": false,
+     "lead": 581.0
+    },
+    {
+     "cell": "2017-05-12|14",
+     "policy": "5.4C(60%)-3C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-05-12|15",
+     "policy": "5.4C(60%)-3C",
+     "warned": false,
+     "early": true,
+     "late": false,
+     "none": false,
+     "lead": 417.0
+    },
+    {
+     "cell": "2017-05-12|18",
+     "policy": "5.4C(70%)-3C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 50.0
+    },
+    {
+     "cell": "2017-05-12|19",
+     "policy": "5.4C(70%)-3C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 69.0
+    },
+    {
+     "cell": "2017-05-12|20",
+     "policy": "5.4C(80%)-5.4C",
+     "warned": false,
+     "early": true,
+     "late": false,
+     "none": false,
+     "lead": 278.0
+    },
+    {
+     "cell": "2017-05-12|21",
+     "policy": "5.4C(80%)-5.4C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|4",
+     "policy": "5.6C(19%)-4.6C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|11",
+     "policy": "5.6C(19%)-4.6C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|13",
+     "policy": "5.6C(19%)-4.6C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|18",
+     "policy": "5.6C(19%)-4.6C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|26",
+     "policy": "5.6C(19%)-4.6C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|35",
+     "policy": "5.6C(19%)-4.6C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|40",
+     "policy": "5.6C(19%)-4.6C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-06-30|36",
+     "policy": "5.6C(25%)-4.5C",
+     "warned": false,
+     "early": true,
+     "late": false,
+     "none": false,
+     "lead": 315.0
+    },
+    {
+     "cell": "2018-04-12|3",
+     "policy": "5.6C(36%)-4.3C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|5",
+     "policy": "5.6C(36%)-4.3C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|12",
+     "policy": "5.6C(36%)-4.3C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|14",
+     "policy": "5.6C(36%)-4.3C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|19",
+     "policy": "5.6C(36%)-4.3C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|27",
+     "policy": "5.6C(36%)-4.3C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|36",
+     "policy": "5.6C(36%)-4.3C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|41",
+     "policy": "5.6C(36%)-4.3C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-06-30|37",
+     "policy": "5.6C(38%)-4.25C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -5.0
+    },
+    {
+     "cell": "2017-06-30|38",
+     "policy": "5.6C(47%)-4C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 117.0
+    },
+    {
+     "cell": "2017-06-30|40",
+     "policy": "5.6C(5%)-4.75C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 119.0
+    },
+    {
+     "cell": "2017-06-30|39",
+     "policy": "5.6C(58%)-3.5C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -14.0
+    },
+    {
+     "cell": "2017-06-30|41",
+     "policy": "5.6C(65%)-3C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|15",
+     "policy": "5.9C(15%)-4.6C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|29",
+     "policy": "5.9C(15%)-4.6C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|22",
+     "policy": "5.9C(60%)-3.1C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|31",
+     "policy": "5.9C(60%)-3.1C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|0",
+     "policy": "5C(67%)-4C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|8",
+     "policy": "5C(67%)-4C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|20",
+     "policy": "5C(67%)-4C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|24",
+     "policy": "5C(67%)-4C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|33",
+     "policy": "5C(67%)-4C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|38",
+     "policy": "5C(67%)-4C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-06-30|42",
+     "policy": "6C(20%)-4.5C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 104.0
+    },
+    {
+     "cell": "2017-05-12|23",
+     "policy": "6C(30%)-3.6C",
+     "warned": false,
+     "early": true,
+     "late": false,
+     "none": false,
+     "lead": 474.0
+    },
+    {
+     "cell": "2017-06-30|43",
+     "policy": "6C(31%)-4.25C",
+     "warned": false,
+     "early": true,
+     "late": false,
+     "none": false,
+     "lead": 222.0
+    },
+    {
+     "cell": "2017-06-30|45",
+     "policy": "6C(4%)-4.75C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-05-12|26",
+     "policy": "6C(40%)-3.6C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-05-12|27",
+     "policy": "6C(40%)-3.6C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-05-12|24",
+     "policy": "6C(40%)-3C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-05-12|25",
+     "policy": "6C(40%)-3C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-06-30|44",
+     "policy": "6C(40%)-4C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 104.0
+    },
+    {
+     "cell": "2017-05-12|30",
+     "policy": "6C(50%)-3.6C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 48.0
+    },
+    {
+     "cell": "2017-05-12|31",
+     "policy": "6C(50%)-3.6C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 164.0
+    },
+    {
+     "cell": "2017-05-12|28",
+     "policy": "6C(50%)-3C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-05-12|29",
+     "policy": "6C(50%)-3C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-06-30|46",
+     "policy": "6C(52%)-3.5C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 168.0
+    },
+    {
+     "cell": "2017-05-12|32",
+     "policy": "6C(60%)-3C",
+     "warned": false,
+     "early": true,
+     "late": false,
+     "none": false,
+     "lead": 451.0
+    },
+    {
+     "cell": "2017-05-12|33",
+     "policy": "6C(60%)-3C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 52.0
+    },
+    {
+     "cell": "2017-06-30|47",
+     "policy": "6C(60%)-3C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-05-12|34",
+     "policy": "7C(30%)-3.6C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -11.0
+    },
+    {
+     "cell": "2017-05-12|35",
+     "policy": "7C(30%)-3.6C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 28.0
+    },
+    {
+     "cell": "2017-05-12|38",
+     "policy": "7C(40%)-3.6C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-05-12|39",
+     "policy": "7C(40%)-3.6C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -34.0
+    },
+    {
+     "cell": "2017-05-12|36",
+     "policy": "7C(40%)-3C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 32.0
+    },
+    {
+     "cell": "2017-05-12|37",
+     "policy": "7C(40%)-3C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -10.0
+    },
+    {
+     "cell": "2017-05-12|40",
+     "policy": "8C(15%)-3.6C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-05-12|41",
+     "policy": "8C(15%)-3.6C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-05-12|42",
+     "policy": "8C(25%)-3.6C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -3.0
+    },
+    {
+     "cell": "2017-05-12|43",
+     "policy": "8C(25%)-3.6C",
+     "warned": false,
+     "early": true,
+     "late": false,
+     "none": false,
+     "lead": 404.0
+    },
+    {
+     "cell": "2017-05-12|44",
+     "policy": "8C(35%)-3.6C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-05-12|45",
+     "policy": "8C(35%)-3.6C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -78.0
+    }
+   ]
+  },
+  "EWMA": {
+   "cells": 124,
+   "warned_before_knee": 0.04032258064516129,
+   "early": 0.08064516129032258,
+   "late": 0.18548387096774194,
+   "no_alarm": 0.6935483870967742,
+   "lead_median_cycles": 20.0,
+   "lead_median_frac_of_knee": 0.055865921787709494,
+   "alarm_frac_of_life_median": 0.8114507720322283,
+   "theta_median": 14.0,
+   "theta_at_grid_floor": 0.0,
+   "theta_at_grid_end": 0.0,
+   "no_threshold_folds": 0,
+   "rows": [
+    {
+     "cell": "2017-06-30|0",
+     "policy": "1C(4%)-6C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-06-30|1",
+     "policy": "2C(10%)-6C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-06-30|2",
+     "policy": "2C(2%)-5C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -21.0
+    },
+    {
+     "cell": "2017-06-30|3",
+     "policy": "2C(7%)-5.5C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-06-30|5",
+     "policy": "3.6C(2%)-4.85C",
+     "warned": false,
+     "early": true,
+     "late": false,
+     "none": false,
+     "lead": 333.0
+    },
+    {
+     "cell": "2017-06-30|4",
+     "policy": "3.6C(22%)-5.5C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-06-30|6",
+     "policy": "3.6C(30%)-6C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-05-12|0",
+     "policy": "3.6C(80%)-3.6C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-05-12|1",
+     "policy": "3.6C(80%)-3.6C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-05-12|2",
+     "policy": "3.6C(80%)-3.6C",
+     "warned": false,
+     "early": true,
+     "late": false,
+     "none": false,
+     "lead": 398.0
+    },
+    {
+     "cell": "2017-06-30|10",
+     "policy": "3.6C(9%)-5C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|6",
+     "policy": "3.7C(31%)-5.9C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|21",
+     "policy": "3.7C(31%)-5.9C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|28",
+     "policy": "3.7C(31%)-5.9C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-06-30|17",
+     "policy": "4.4C(24%)-5C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-06-30|18",
+     "policy": "4.4C(47%)-5.5C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -47.0
+    },
+    {
+     "cell": "2017-06-30|19",
+     "policy": "4.4C(55%)-6C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-06-30|20",
+     "policy": "4.4C(8%)-4.85C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -57.0
+    },
+    {
+     "cell": "2017-05-12|5",
+     "policy": "4.4C(80%)-4.4C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-06-30|21",
+     "policy": "4.65C(19%)-4.85C",
+     "warned": false,
+     "early": true,
+     "late": false,
+     "none": false,
+     "lead": 325.0
+    },
+    {
+     "cell": "2017-06-30|22",
+     "policy": "4.65C(44%)-5C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -35.0
+    },
+    {
+     "cell": "2017-06-30|23",
+     "policy": "4.65C(69%)-6C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -45.0
+    },
+    {
+     "cell": "2017-05-12|6",
+     "policy": "4.8C(80%)-4.8C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-05-12|7",
+     "policy": "4.8C(80%)-4.8C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-06-30|24",
+     "policy": "4.8C(80%)-4.8C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-06-30|25",
+     "policy": "4.8C(80%)-4.8C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-06-30|26",
+     "policy": "4.8C(80%)-4.8C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|7",
+     "policy": "4.8C(80%)-4.8C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|10",
+     "policy": "4.8C(80%)-4.8C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|16",
+     "policy": "4.8C(80%)-4.8C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|45",
+     "policy": "4.8C(80%)-4.8C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-06-30|27",
+     "policy": "4.9C(27%)-4.75C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -35.0
+    },
+    {
+     "cell": "2017-06-30|28",
+     "policy": "4.9C(61%)-4.5C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -41.0
+    },
+    {
+     "cell": "2017-06-30|29",
+     "policy": "4.9C(69%)-4.25C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -17.0
+    },
+    {
+     "cell": "2017-06-30|11",
+     "policy": "4C(13%)-5C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-06-30|12",
+     "policy": "4C(31%)-5.5C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-06-30|14",
+     "policy": "4C(4%)-4.85C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -41.0
+    },
+    {
+     "cell": "2017-06-30|13",
+     "policy": "4C(40%)-6C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -26.0
+    },
+    {
+     "cell": "2017-05-12|3",
+     "policy": "4C(80%)-4C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-05-12|4",
+     "policy": "4C(80%)-4C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-06-30|30",
+     "policy": "5.2C(10%)-4.75C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -29.0
+    },
+    {
+     "cell": "2017-06-30|31",
+     "policy": "5.2C(37%)-4.5C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -34.0
+    },
+    {
+     "cell": "2017-06-30|32",
+     "policy": "5.2C(50%)-4.25C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -10.0
+    },
+    {
+     "cell": "2017-06-30|33",
+     "policy": "5.2C(58%)-4C",
+     "warned": false,
+     "early": true,
+     "late": false,
+     "none": false,
+     "lead": 361.0
+    },
+    {
+     "cell": "2017-06-30|34",
+     "policy": "5.2C(66%)-3.5C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -28.0
+    },
+    {
+     "cell": "2017-06-30|35",
+     "policy": "5.2C(71%)-3C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|1",
+     "policy": "5.3C(54%)-4C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|9",
+     "policy": "5.3C(54%)-4C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|17",
+     "policy": "5.3C(54%)-4C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|25",
+     "policy": "5.3C(54%)-4C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|30",
+     "policy": "5.3C(54%)-4C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|34",
+     "policy": "5.3C(54%)-4C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|39",
+     "policy": "5.3C(54%)-4C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|44",
+     "policy": "5.3C(54%)-4C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-05-12|9",
+     "policy": "5.4C(40%)-3.6C",
+     "warned": false,
+     "early": true,
+     "late": false,
+     "none": false,
+     "lead": 755.0
+    },
+    {
+     "cell": "2017-05-12|11",
+     "policy": "5.4C(50%)-3C",
+     "warned": false,
+     "early": true,
+     "late": false,
+     "none": false,
+     "lead": 557.0
+    },
+    {
+     "cell": "2017-05-12|16",
+     "policy": "5.4C(60%)-3.6C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-05-12|17",
+     "policy": "5.4C(60%)-3.6C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-05-12|14",
+     "policy": "5.4C(60%)-3C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-05-12|15",
+     "policy": "5.4C(60%)-3C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-05-12|18",
+     "policy": "5.4C(70%)-3C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-05-12|19",
+     "policy": "5.4C(70%)-3C",
+     "warned": false,
+     "early": true,
+     "late": false,
+     "none": false,
+     "lead": 532.0
+    },
+    {
+     "cell": "2017-05-12|20",
+     "policy": "5.4C(80%)-5.4C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-05-12|21",
+     "policy": "5.4C(80%)-5.4C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|4",
+     "policy": "5.6C(19%)-4.6C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|11",
+     "policy": "5.6C(19%)-4.6C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|13",
+     "policy": "5.6C(19%)-4.6C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|18",
+     "policy": "5.6C(19%)-4.6C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|26",
+     "policy": "5.6C(19%)-4.6C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|35",
+     "policy": "5.6C(19%)-4.6C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|40",
+     "policy": "5.6C(19%)-4.6C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-06-30|36",
+     "policy": "5.6C(25%)-4.5C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -9.0
+    },
+    {
+     "cell": "2018-04-12|3",
+     "policy": "5.6C(36%)-4.3C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|5",
+     "policy": "5.6C(36%)-4.3C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|12",
+     "policy": "5.6C(36%)-4.3C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|14",
+     "policy": "5.6C(36%)-4.3C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|19",
+     "policy": "5.6C(36%)-4.3C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|27",
+     "policy": "5.6C(36%)-4.3C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|36",
+     "policy": "5.6C(36%)-4.3C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|41",
+     "policy": "5.6C(36%)-4.3C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-06-30|37",
+     "policy": "5.6C(38%)-4.25C",
+     "warned": false,
+     "early": true,
+     "late": false,
+     "none": false,
+     "lead": 329.0
+    },
+    {
+     "cell": "2017-06-30|38",
+     "policy": "5.6C(47%)-4C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -19.0
+    },
+    {
+     "cell": "2017-06-30|40",
+     "policy": "5.6C(5%)-4.75C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -53.0
+    },
+    {
+     "cell": "2017-06-30|39",
+     "policy": "5.6C(58%)-3.5C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 20.0
+    },
+    {
+     "cell": "2017-06-30|41",
+     "policy": "5.6C(65%)-3C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -49.0
+    },
+    {
+     "cell": "2018-04-12|15",
+     "policy": "5.9C(15%)-4.6C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|29",
+     "policy": "5.9C(15%)-4.6C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|22",
+     "policy": "5.9C(60%)-3.1C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|31",
+     "policy": "5.9C(60%)-3.1C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|0",
+     "policy": "5C(67%)-4C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|8",
+     "policy": "5C(67%)-4C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|20",
+     "policy": "5C(67%)-4C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|24",
+     "policy": "5C(67%)-4C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|33",
+     "policy": "5C(67%)-4C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2018-04-12|38",
+     "policy": "5C(67%)-4C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-06-30|42",
+     "policy": "6C(20%)-4.5C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 1.0
+    },
+    {
+     "cell": "2017-05-12|23",
+     "policy": "6C(30%)-3.6C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-06-30|43",
+     "policy": "6C(31%)-4.25C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 131.0
+    },
+    {
+     "cell": "2017-06-30|45",
+     "policy": "6C(4%)-4.75C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -38.0
+    },
+    {
+     "cell": "2017-05-12|26",
+     "policy": "6C(40%)-3.6C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-05-12|27",
+     "policy": "6C(40%)-3.6C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-05-12|24",
+     "policy": "6C(40%)-3C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-05-12|25",
+     "policy": "6C(40%)-3C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-06-30|44",
+     "policy": "6C(40%)-4C",
+     "warned": false,
+     "early": true,
+     "late": false,
+     "none": false,
+     "lead": 316.0
+    },
+    {
+     "cell": "2017-05-12|30",
+     "policy": "6C(50%)-3.6C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-05-12|31",
+     "policy": "6C(50%)-3.6C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-05-12|28",
+     "policy": "6C(50%)-3C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-05-12|29",
+     "policy": "6C(50%)-3C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-06-30|46",
+     "policy": "6C(52%)-3.5C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 116.0
+    },
+    {
+     "cell": "2017-05-12|32",
+     "policy": "6C(60%)-3C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-05-12|33",
+     "policy": "6C(60%)-3C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -62.0
+    },
+    {
+     "cell": "2017-06-30|47",
+     "policy": "6C(60%)-3C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-05-12|34",
+     "policy": "7C(30%)-3.6C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-05-12|35",
+     "policy": "7C(30%)-3.6C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-05-12|38",
+     "policy": "7C(40%)-3.6C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -38.0
+    },
+    {
+     "cell": "2017-05-12|39",
+     "policy": "7C(40%)-3.6C",
+     "warned": false,
+     "early": true,
+     "late": false,
+     "none": false,
+     "lead": 433.0
+    },
+    {
+     "cell": "2017-05-12|36",
+     "policy": "7C(40%)-3C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-05-12|37",
+     "policy": "7C(40%)-3C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -88.0
+    },
+    {
+     "cell": "2017-05-12|40",
+     "policy": "8C(15%)-3.6C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-05-12|41",
+     "policy": "8C(15%)-3.6C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-05-12|42",
+     "policy": "8C(25%)-3.6C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-05-12|43",
+     "policy": "8C(25%)-3.6C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-05-12|44",
+     "policy": "8C(35%)-3.6C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 20.0
+    },
+    {
+     "cell": "2017-05-12|45",
+     "policy": "8C(35%)-3.6C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -17.0
+    }
+   ]
+  },
+  "CAPSLOPE": {
+   "cells": 124,
+   "warned_before_knee": 0.7258064516129032,
+   "early": 0.10483870967741936,
+   "late": 0.14516129032258066,
+   "no_alarm": 0.024193548387096774,
+   "lead_median_cycles": 46.5,
+   "lead_median_frac_of_knee": 0.09230140820007603,
+   "alarm_frac_of_life_median": 0.6922024623803009,
+   "theta_median": 0.00024000000000000003,
+   "theta_at_grid_floor": 0.0,
+   "theta_at_grid_end": 0.0,
+   "no_threshold_folds": 0,
+   "rows": [
+    {
+     "cell": "2017-06-30|0",
+     "policy": "1C(4%)-6C",
+     "warned": false,
+     "early": true,
+     "late": false,
+     "none": false,
+     "lead": 124.0
+    },
+    {
+     "cell": "2017-06-30|1",
+     "policy": "2C(10%)-6C",
+     "warned": false,
+     "early": true,
+     "late": false,
+     "none": false,
+     "lead": 56.0
+    },
+    {
+     "cell": "2017-06-30|2",
+     "policy": "2C(2%)-5C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 108.0
+    },
+    {
+     "cell": "2017-06-30|3",
+     "policy": "2C(7%)-5.5C",
+     "warned": false,
+     "early": true,
+     "late": false,
+     "none": false,
+     "lead": 109.0
+    },
+    {
+     "cell": "2017-06-30|5",
+     "policy": "3.6C(2%)-4.85C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 56.0
+    },
+    {
+     "cell": "2017-06-30|4",
+     "policy": "3.6C(22%)-5.5C",
+     "warned": false,
+     "early": true,
+     "late": false,
+     "none": false,
+     "lead": 175.0
+    },
+    {
+     "cell": "2017-06-30|6",
+     "policy": "3.6C(30%)-6C",
+     "warned": false,
+     "early": true,
+     "late": false,
+     "none": false,
+     "lead": 345.0
+    },
+    {
+     "cell": "2017-05-12|0",
+     "policy": "3.6C(80%)-3.6C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 18.0
+    },
+    {
+     "cell": "2017-05-12|1",
+     "policy": "3.6C(80%)-3.6C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-05-12|2",
+     "policy": "3.6C(80%)-3.6C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-06-30|10",
+     "policy": "3.6C(9%)-5C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 149.0
+    },
+    {
+     "cell": "2018-04-12|6",
+     "policy": "3.7C(31%)-5.9C",
+     "warned": false,
+     "early": true,
+     "late": false,
+     "none": false,
+     "lead": 320.0
+    },
+    {
+     "cell": "2018-04-12|21",
+     "policy": "3.7C(31%)-5.9C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 41.0
+    },
+    {
+     "cell": "2018-04-12|28",
+     "policy": "3.7C(31%)-5.9C",
+     "warned": false,
+     "early": true,
+     "late": false,
+     "none": false,
+     "lead": 279.0
+    },
+    {
+     "cell": "2017-06-30|17",
+     "policy": "4.4C(24%)-5C",
+     "warned": false,
+     "early": true,
+     "late": false,
+     "none": false,
+     "lead": 267.0
+    },
+    {
+     "cell": "2017-06-30|18",
+     "policy": "4.4C(47%)-5.5C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 134.0
+    },
+    {
+     "cell": "2017-06-30|19",
+     "policy": "4.4C(55%)-6C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 132.0
+    },
+    {
+     "cell": "2017-06-30|20",
+     "policy": "4.4C(8%)-4.85C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 114.0
+    },
+    {
+     "cell": "2017-05-12|5",
+     "policy": "4.4C(80%)-4.4C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 17.0
+    },
+    {
+     "cell": "2017-06-30|21",
+     "policy": "4.65C(19%)-4.85C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 115.0
+    },
+    {
+     "cell": "2017-06-30|22",
+     "policy": "4.65C(44%)-5C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 147.0
+    },
+    {
+     "cell": "2017-06-30|23",
+     "policy": "4.65C(69%)-6C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 60.0
+    },
+    {
+     "cell": "2017-05-12|6",
+     "policy": "4.8C(80%)-4.8C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 50.0
+    },
+    {
+     "cell": "2017-05-12|7",
+     "policy": "4.8C(80%)-4.8C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 121.0
+    },
+    {
+     "cell": "2017-06-30|24",
+     "policy": "4.8C(80%)-4.8C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 54.0
+    },
+    {
+     "cell": "2017-06-30|25",
+     "policy": "4.8C(80%)-4.8C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 87.0
+    },
+    {
+     "cell": "2017-06-30|26",
+     "policy": "4.8C(80%)-4.8C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 101.0
+    },
+    {
+     "cell": "2018-04-12|7",
+     "policy": "4.8C(80%)-4.8C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -120.0
+    },
+    {
+     "cell": "2018-04-12|10",
+     "policy": "4.8C(80%)-4.8C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -16.0
+    },
+    {
+     "cell": "2018-04-12|16",
+     "policy": "4.8C(80%)-4.8C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -61.0
+    },
+    {
+     "cell": "2018-04-12|45",
+     "policy": "4.8C(80%)-4.8C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -78.0
+    },
+    {
+     "cell": "2017-06-30|27",
+     "policy": "4.9C(27%)-4.75C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 64.0
+    },
+    {
+     "cell": "2017-06-30|28",
+     "policy": "4.9C(61%)-4.5C",
+     "warned": false,
+     "early": true,
+     "late": false,
+     "none": false,
+     "lead": 251.0
+    },
+    {
+     "cell": "2017-06-30|29",
+     "policy": "4.9C(69%)-4.25C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 140.0
+    },
+    {
+     "cell": "2017-06-30|11",
+     "policy": "4C(13%)-5C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 109.0
+    },
+    {
+     "cell": "2017-06-30|12",
+     "policy": "4C(31%)-5.5C",
+     "warned": false,
+     "early": true,
+     "late": false,
+     "none": false,
+     "lead": 226.0
+    },
+    {
+     "cell": "2017-06-30|14",
+     "policy": "4C(4%)-4.85C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 123.0
+    },
+    {
+     "cell": "2017-06-30|13",
+     "policy": "4C(40%)-6C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 122.0
+    },
+    {
+     "cell": "2017-05-12|3",
+     "policy": "4C(80%)-4C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -156.0
+    },
+    {
+     "cell": "2017-05-12|4",
+     "policy": "4C(80%)-4C",
+     "warned": false,
+     "early": false,
+     "late": false,
+     "none": true,
+     "lead": NaN
+    },
+    {
+     "cell": "2017-06-30|30",
+     "policy": "5.2C(10%)-4.75C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 73.0
+    },
+    {
+     "cell": "2017-06-30|31",
+     "policy": "5.2C(37%)-4.5C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 96.0
+    },
+    {
+     "cell": "2017-06-30|32",
+     "policy": "5.2C(50%)-4.25C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 71.0
+    },
+    {
+     "cell": "2017-06-30|33",
+     "policy": "5.2C(58%)-4C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 48.0
+    },
+    {
+     "cell": "2017-06-30|34",
+     "policy": "5.2C(66%)-3.5C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 48.0
+    },
+    {
+     "cell": "2017-06-30|35",
+     "policy": "5.2C(71%)-3C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 117.0
+    },
+    {
+     "cell": "2018-04-12|1",
+     "policy": "5.3C(54%)-4C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -2.0
+    },
+    {
+     "cell": "2018-04-12|9",
+     "policy": "5.3C(54%)-4C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 1.0
+    },
+    {
+     "cell": "2018-04-12|17",
+     "policy": "5.3C(54%)-4C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -30.0
+    },
+    {
+     "cell": "2018-04-12|25",
+     "policy": "5.3C(54%)-4C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 4.0
+    },
+    {
+     "cell": "2018-04-12|30",
+     "policy": "5.3C(54%)-4C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 12.0
+    },
+    {
+     "cell": "2018-04-12|34",
+     "policy": "5.3C(54%)-4C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -19.0
+    },
+    {
+     "cell": "2018-04-12|39",
+     "policy": "5.3C(54%)-4C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -8.0
+    },
+    {
+     "cell": "2018-04-12|44",
+     "policy": "5.3C(54%)-4C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 21.0
+    },
+    {
+     "cell": "2017-05-12|9",
+     "policy": "5.4C(40%)-3.6C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 6.0
+    },
+    {
+     "cell": "2017-05-12|11",
+     "policy": "5.4C(50%)-3C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 8.0
+    },
+    {
+     "cell": "2017-05-12|16",
+     "policy": "5.4C(60%)-3.6C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 139.0
+    },
+    {
+     "cell": "2017-05-12|17",
+     "policy": "5.4C(60%)-3.6C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 142.0
+    },
+    {
+     "cell": "2017-05-12|14",
+     "policy": "5.4C(60%)-3C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -3.0
+    },
+    {
+     "cell": "2017-05-12|15",
+     "policy": "5.4C(60%)-3C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 36.0
+    },
+    {
+     "cell": "2017-05-12|18",
+     "policy": "5.4C(70%)-3C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 48.0
+    },
+    {
+     "cell": "2017-05-12|19",
+     "policy": "5.4C(70%)-3C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 68.0
+    },
+    {
+     "cell": "2017-05-12|20",
+     "policy": "5.4C(80%)-5.4C",
+     "warned": false,
+     "early": true,
+     "late": false,
+     "none": false,
+     "lead": 304.0
+    },
+    {
+     "cell": "2017-05-12|21",
+     "policy": "5.4C(80%)-5.4C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 142.0
+    },
+    {
+     "cell": "2018-04-12|4",
+     "policy": "5.6C(19%)-4.6C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 12.0
+    },
+    {
+     "cell": "2018-04-12|11",
+     "policy": "5.6C(19%)-4.6C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 26.0
+    },
+    {
+     "cell": "2018-04-12|13",
+     "policy": "5.6C(19%)-4.6C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 20.0
+    },
+    {
+     "cell": "2018-04-12|18",
+     "policy": "5.6C(19%)-4.6C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -10.0
+    },
+    {
+     "cell": "2018-04-12|26",
+     "policy": "5.6C(19%)-4.6C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -5.0
+    },
+    {
+     "cell": "2018-04-12|35",
+     "policy": "5.6C(19%)-4.6C",
+     "warned": false,
+     "early": true,
+     "late": false,
+     "none": false,
+     "lead": 487.0
+    },
+    {
+     "cell": "2018-04-12|40",
+     "policy": "5.6C(19%)-4.6C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 20.0
+    },
+    {
+     "cell": "2017-06-30|36",
+     "policy": "5.6C(25%)-4.5C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 55.0
+    },
+    {
+     "cell": "2018-04-12|3",
+     "policy": "5.6C(36%)-4.3C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -8.0
+    },
+    {
+     "cell": "2018-04-12|5",
+     "policy": "5.6C(36%)-4.3C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 15.0
+    },
+    {
+     "cell": "2018-04-12|12",
+     "policy": "5.6C(36%)-4.3C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 14.0
+    },
+    {
+     "cell": "2018-04-12|14",
+     "policy": "5.6C(36%)-4.3C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 24.0
+    },
+    {
+     "cell": "2018-04-12|19",
+     "policy": "5.6C(36%)-4.3C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -15.0
+    },
+    {
+     "cell": "2018-04-12|27",
+     "policy": "5.6C(36%)-4.3C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 19.0
+    },
+    {
+     "cell": "2018-04-12|36",
+     "policy": "5.6C(36%)-4.3C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 19.0
+    },
+    {
+     "cell": "2018-04-12|41",
+     "policy": "5.6C(36%)-4.3C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 5.0
+    },
+    {
+     "cell": "2017-06-30|37",
+     "policy": "5.6C(38%)-4.25C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 120.0
+    },
+    {
+     "cell": "2017-06-30|38",
+     "policy": "5.6C(47%)-4C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 116.0
+    },
+    {
+     "cell": "2017-06-30|40",
+     "policy": "5.6C(5%)-4.75C",
+     "warned": false,
+     "early": true,
+     "late": false,
+     "none": false,
+     "lead": 185.0
+    },
+    {
+     "cell": "2017-06-30|39",
+     "policy": "5.6C(58%)-3.5C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 107.0
+    },
+    {
+     "cell": "2017-06-30|41",
+     "policy": "5.6C(65%)-3C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 78.0
+    },
+    {
+     "cell": "2018-04-12|15",
+     "policy": "5.9C(15%)-4.6C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 15.0
+    },
+    {
+     "cell": "2018-04-12|29",
+     "policy": "5.9C(15%)-4.6C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 24.0
+    },
+    {
+     "cell": "2018-04-12|22",
+     "policy": "5.9C(60%)-3.1C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 6.0
+    },
+    {
+     "cell": "2018-04-12|31",
+     "policy": "5.9C(60%)-3.1C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 42.0
+    },
+    {
+     "cell": "2018-04-12|0",
+     "policy": "5C(67%)-4C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 9.0
+    },
+    {
+     "cell": "2018-04-12|8",
+     "policy": "5C(67%)-4C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 21.0
+    },
+    {
+     "cell": "2018-04-12|20",
+     "policy": "5C(67%)-4C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 20.0
+    },
+    {
+     "cell": "2018-04-12|24",
+     "policy": "5C(67%)-4C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 12.0
+    },
+    {
+     "cell": "2018-04-12|33",
+     "policy": "5C(67%)-4C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -16.0
+    },
+    {
+     "cell": "2018-04-12|38",
+     "policy": "5C(67%)-4C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -186.0
+    },
+    {
+     "cell": "2017-06-30|42",
+     "policy": "6C(20%)-4.5C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 105.0
+    },
+    {
+     "cell": "2017-05-12|23",
+     "policy": "6C(30%)-3.6C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 10.0
+    },
+    {
+     "cell": "2017-06-30|43",
+     "policy": "6C(31%)-4.25C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 100.0
+    },
+    {
+     "cell": "2017-06-30|45",
+     "policy": "6C(4%)-4.75C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 122.0
+    },
+    {
+     "cell": "2017-05-12|26",
+     "policy": "6C(40%)-3.6C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 27.0
+    },
+    {
+     "cell": "2017-05-12|27",
+     "policy": "6C(40%)-3.6C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 24.0
+    },
+    {
+     "cell": "2017-05-12|24",
+     "policy": "6C(40%)-3C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -7.0
+    },
+    {
+     "cell": "2017-05-12|25",
+     "policy": "6C(40%)-3C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 6.0
+    },
+    {
+     "cell": "2017-06-30|44",
+     "policy": "6C(40%)-4C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 50.0
+    },
+    {
+     "cell": "2017-05-12|30",
+     "policy": "6C(50%)-3.6C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 46.0
+    },
+    {
+     "cell": "2017-05-12|31",
+     "policy": "6C(50%)-3.6C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 29.0
+    },
+    {
+     "cell": "2017-05-12|28",
+     "policy": "6C(50%)-3C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 8.0
+    },
+    {
+     "cell": "2017-05-12|29",
+     "policy": "6C(50%)-3C",
+     "warned": false,
+     "early": false,
+     "late": true,
+     "none": false,
+     "lead": -3.0
+    },
+    {
+     "cell": "2017-06-30|46",
+     "policy": "6C(52%)-3.5C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 55.0
+    },
+    {
+     "cell": "2017-05-12|32",
+     "policy": "6C(60%)-3C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 39.0
+    },
+    {
+     "cell": "2017-05-12|33",
+     "policy": "6C(60%)-3C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 55.0
+    },
+    {
+     "cell": "2017-06-30|47",
+     "policy": "6C(60%)-3C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 24.0
+    },
+    {
+     "cell": "2017-05-12|34",
+     "policy": "7C(30%)-3.6C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 76.0
+    },
+    {
+     "cell": "2017-05-12|35",
+     "policy": "7C(30%)-3.6C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 29.0
+    },
+    {
+     "cell": "2017-05-12|38",
+     "policy": "7C(40%)-3.6C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 47.0
+    },
+    {
+     "cell": "2017-05-12|39",
+     "policy": "7C(40%)-3.6C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 46.0
+    },
+    {
+     "cell": "2017-05-12|36",
+     "policy": "7C(40%)-3C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 32.0
+    },
+    {
+     "cell": "2017-05-12|37",
+     "policy": "7C(40%)-3C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 42.0
+    },
+    {
+     "cell": "2017-05-12|40",
+     "policy": "8C(15%)-3.6C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 13.0
+    },
+    {
+     "cell": "2017-05-12|41",
+     "policy": "8C(15%)-3.6C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 10.0
+    },
+    {
+     "cell": "2017-05-12|42",
+     "policy": "8C(25%)-3.6C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 19.0
+    },
+    {
+     "cell": "2017-05-12|43",
+     "policy": "8C(25%)-3.6C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 20.0
+    },
+    {
+     "cell": "2017-05-12|44",
+     "policy": "8C(35%)-3.6C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 63.0
+    },
+    {
+     "cell": "2017-05-12|45",
+     "policy": "8C(35%)-3.6C",
+     "warned": true,
+     "early": false,
+     "late": false,
+     "none": false,
+     "lead": 62.0
+    }
+   ]
+  }
+ },
+ "mcnemar_warned": {
+  "STL_vs_SLOPE": {
+   "stl_only": 29,
+   "other_only": 25,
+   "p": 0.6834892282353371
+  },
+  "STL_vs_CUSUM": {
+   "stl_only": 49,
+   "other_only": 11,
+   "p": 7.561280982396751e-07
+  },
+  "STL_vs_EWMA": {
+   "stl_only": 57,
+   "other_only": 1,
+   "p": 4.0939474033052647e-16
+  },
+  "STL_vs_CAPSLOPE": {
+   "stl_only": 10,
+   "other_only": 39,
+   "p": 3.845911694355664e-05
+  }
+ },
+ "knee_median": 552.0
+}

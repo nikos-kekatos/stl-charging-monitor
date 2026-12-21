@@ -1,0 +1,67 @@
+ID,label,q_departure,confidence,cause
+R067,1,44.3,high,second level 4.55C below 5C band at 3.54 V
+R068,2,,high,switch at 82.1 at 3.6 V limit
+R069,3,,high,sampling gap 35.7 to 66 percent
+R070,2,,high,early step-down at 3.6 V limit
+R071,2,,high,tapers only at 3.6 V limit
+R072,2,,high,late switch and taper at limit
+R073,2,,high,early step-down at 3.6 V limit
+R074,2,,high,early step-down at 3.6 V limit
+R075,2,,low,early step-down at limit; truncated end after limit
+R076,2,,high,early step-down at 3.6 V limit
+R077,2,,high,early step-down at 3.6 V limit
+R078,2,,high,early step-down at 3.6 V limit
+R079,1,27.3,high,second level 4.55C below 4.75C band at 3.54 V
+R080,2,,high,taper from limit; no step below limit
+R081,2,,high,early step-down at 3.6 V limit
+R082,3,,high,sampling gap 17 to 60 percent
+R083,3,,high,sampling gap 35 to 76 percent
+R084,3,,high,sampling gap 35 to 66 percent
+R085,2,,high,late switch at 83 percent at 3.6 V
+R086,2,,high,step-down at 3.598 V inside switching band
+R087,2,,high,taper at limit only
+R088,2,,high,step-down and taper at 3.599 V
+R089,3,,low,300 s log pause at 80 percent; earlier step at limit
+R090,2,,high,step-down at 3.600 V
+R091,2,,high,early step-down at 3.6 V limit
+R092,1,44.3,high,second level 4.55C below 5C band at 3.56 V
+R093,2,,high,step-down and taper at 3.599 V
+R094,2,,high,step-down at 3.600 V
+R095,2,,high,early step-down at 3.599 V
+R096,2,,high,early step-down at 3.600 V
+R097,2,,high,step-down at 3.598 V
+R098,3,,high,sampling gap 22 to 66 percent
+R099,2,,high,taper and step at limit
+R100,1,27.3,high,second level 4.55C below 4.75C band at 3.54 V
+R101,3,,low,gap 80 to 92 percent; earlier step at limit
+R102,2,,high,step-down at 3.5975 V near limit
+R103,2,,high,early step-down at 3.600 V
+R104,2,,high,step-down and taper at 3.599 V
+R105,2,,high,early step-down at 3.600 V
+R106,2,,high,taper from limit; no 6C level
+R107,2,,high,taper from limit; switch at 3.600 V
+R108,2,,high,early step-down at 3.600 V
+R109,2,,high,early step-down at 3.600 V
+R110,2,,high,early step-down at 3.600 V
+R111,2,,high,early step-down at 3.600 V
+R112,2,,low,step and taper at limit; no 1C step after rest
+R113,2,,high,early step-down at 3.600 V
+R114,2,,high,early step-down at 3.600 V
+R115,2,,high,early step-down at 3.600 V
+R116,2,,high,step-down at 3.5986 V and taper
+R117,2,,high,early step-down at 3.600 V
+R118,2,,high,early step-down at 3.600 V
+R119,2,,high,step-down and taper at 3.599 V
+R120,2,,high,early step-down at 3.600 V
+R121,2,,low,taper from limit; slow ramp inside switching band
+R122,2,,high,early step-down at 3.600 V
+R123,2,,high,early step-down at 3.600 V
+R124,3,,low,300 s log gap at 80 percent; earlier step at limit
+R125,3,,high,sampling gap 35 to 76 percent
+R126,2,,high,late switch at 82.1 at 3.6 V
+R127,2,,low,level below 6C only inside band then at limit
+R128,2,,high,step-down at 3.5998 V then 4.55C plateau
+R129,2,,high,step-down at 3.598 V
+R130,2,,high,early step-down at 3.600 V
+R131,2,,high,early step-down at 3.600 V
+R132,2,,high,early step-down at 3.5975 V

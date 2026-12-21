@@ -1,0 +1,5 @@
+# pip freeze of the RTAMT environment (.venv-rtamt, Python 3.9.6, Apple Command Line Tools python3), 2026-11-18.
+# RTAMT's parser does not import on Python >= 3.13, hence a second environment.
+antlr4-python3-runtime==4.7
+numpy==2.0.2
+rtamt==0.4.10

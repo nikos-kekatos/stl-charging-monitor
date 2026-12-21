@@ -1,0 +1,42 @@
+ID,label,q_departure,confidence,cause
+H000,0,,high,switch to 1C at 76.1% inside band
+H001,2,,high,switch to 1C at 75.7% after 3.6 V
+H002,2,,high,switch to 1C at 75.0% after 3.6 V
+H003,0,,high,switch at 77.9% in band; CV after limit
+H004,2,,high,5.2C and 4.16C taper at 3.6 V; rest at 83%
+H005,2,,high,switch to 1C at 76.0% after 3.6 V
+H006,0,,high,all steps and switches as declared
+H007,2,,high,switch to 1C at 75.4% after 3.6 V
+H008,2,,high,4.252C step tapers at 3.6 V
+H009,0,,high,switch at 77.9% in band
+H010,2,,high,switch to 1C at 75.5% after 3.6 V
+H011,0,,high,switch at 77.9% in band
+H012,2,,high,4.16C step tapers at 3.6 V
+H013,2,,high,4.4C and 3.834C taper at 3.6 V; rest at 85%
+H014,0,,high,switch to 1C at 76.6% inside band
+H015,2,,high,switch to 1C at 74.0% after 3.6 V
+H016,0,,high,switch at 77.9% in band
+H017,0,,high,all steps and switches as declared
+H018,0,,high,switch at 77.9% in band
+H019,2,,high,switch to 1C at 75.8% after 3.6 V
+H020,2,,high,5.6C and 4.755C taper at 3.6 V
+H021,3,,low,duplicated sample during rest at 80%
+H022,2,,high,switch to 1C at 75.4% after 3.6 V
+H023,0,,high,all steps as declared; CV in 1C step
+H024,0,,high,all steps and switches as declared
+H025,2,,high,5.2C and 4.16C taper at 3.6 V; rest at 82%
+H026,2,,high,8C step tapers at 3.6 V; later CV taper
+H027,3,,low,duplicated sample during rest at 80%
+H028,0,,high,switch at 77.8% in band
+H029,0,,high,switch at 77.9% in band
+H030,2,,high,switch to 1C at 70.7% after 3.6 V
+H031,0,,high,all steps and switches as declared
+H032,0,,high,switch at 77.9% in band
+H033,2,,high,8C 4.4C 3.94C taper at 3.6 V
+H034,0,,high,switch at 77.6% in band
+H035,2,,high,switch to 1C at 74.4% after 3.6 V
+H036,2,,high,switch to 1C at 74.3% after 3.6 V
+H037,2,,high,switch to 1C at 67.6% after 3.6 V
+H038,2,,high,4.755C step tapers at 3.6 V
+H039,3,,low,duplicated sample during rest at 80%
+H040,2,,high,4.4C and 3.834C taper at 3.6 V; rest at 85%

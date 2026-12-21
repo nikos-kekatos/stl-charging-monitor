@@ -1,0 +1,172 @@
+[heavy_gate 19:43:47] waiting: memfree 34% < 45%; 
+[heavy_gate 19:44:48] waiting: memfree 33% < 45%; 
+[heavy_gate 19:45:48] waiting: memfree 39% < 45%; 
+[heavy_gate 19:46:48] waiting: memfree 33% < 45%; 
+[heavy_gate 19:47:48] waiting: swap free 860MB < 1000MB with memfree 34%; memfree 34% < 45%; 
+[heavy_gate 19:48:48] waiting: memfree 35% < 45%; 
+[heavy_gate 19:49:48] waiting: memfree 39% < 45%; 
+[heavy_gate 19:50:49] waiting: memfree 34% < 45%; 
+[heavy_gate 19:51:49] waiting: swap free 425MB < 1000MB with memfree 32%; memfree 32% < 45%; 
+[heavy_gate 19:52:50] waiting: swap free 598MB < 1000MB with memfree 35%; memfree 35% < 45%; 
+[heavy_gate 19:53:50] waiting: swap free 644MB < 1000MB with memfree 35%; 
+[heavy_gate 19:54:50] waiting: swap free 733MB < 1000MB with memfree 35%; 
+[heavy_gate 19:55:50] waiting: swap free 748MB < 1000MB with memfree 38%; 
+[heavy_gate 19:56:50] waiting: swap free 623MB < 1000MB with memfree 34%; memfree 34% < 35%; 
+[heavy_gate 19:57:50] waiting: swap free 663MB < 1000MB with memfree 35%; 
+[heavy_gate 19:58:50] waiting: swap free 624MB < 1000MB with memfree 36%; 
+[heavy_gate 19:59:50] waiting: swap free 347MB < 1000MB with memfree 38%; 
+[heavy_gate 20:00:50] waiting: swap free 333MB < 1000MB with memfree 38%; 
+[heavy_gate 20:01:50] waiting: swap free 488MB < 1000MB with memfree 37%; 
+[heavy_gate 20:02:50] waiting: swap free 572MB < 1000MB with memfree 36%; 
+[heavy_gate 20:03:50] waiting: swap free 660MB < 1000MB with memfree 34%; memfree 34% < 35%; 
+[heavy_gate 20:04:51] waiting: swap free 745MB < 1000MB with memfree 39%; 
+[heavy_gate 20:05:51] waiting: swap free 929MB < 1000MB with memfree 41%; 
+[heavy_gate 20:06:51] waiting: memfree 39% < 45%; 
+[heavy_gate 20:07:51] waiting: memfree 36% < 45%; 
+[heavy_gate 20:08:51] waiting: memfree 37% < 45%; 
+[heavy_gate 20:09:51] waiting: swap free 657MB < 1000MB with memfree 33%; memfree 33% < 45%; 
+[heavy_gate 20:10:52] waiting: memfree 34% < 45%; 
+[heavy_gate 20:11:52] waiting: swap free 651MB < 1000MB with memfree 35%; memfree 35% < 45%; 
+[heavy_gate 20:12:52] waiting: swap free 746MB < 1000MB with memfree 30%; memfree 30% < 45%; 
+[heavy_gate 20:13:52] waiting: swap free 895MB < 1000MB with memfree 35%; memfree 35% < 45%; 
+[heavy_gate 20:14:52] waiting: swap free 605MB < 1000MB with memfree 35%; memfree 35% < 45%; 
+[heavy_gate 20:15:53] waiting: swap free 781MB < 1000MB with memfree 34%; memfree 34% < 45%; 
+[heavy_gate 20:16:53] waiting: swap free 931MB < 1000MB with memfree 36%; memfree 36% < 45%; 
+[heavy_gate 20:17:53] waiting: swap free 963MB < 1000MB with memfree 32%; memfree 32% < 45%; 
+[heavy_gate 20:18:53] waiting: swap free 917MB < 1000MB with memfree 34%; memfree 34% < 45%; 
+[heavy_gate 20:19:53] waiting: swap free 957MB < 1000MB with memfree 32%; memfree 32% < 45%; 
+[heavy_gate 20:20:54] waiting: swap free 726MB < 1000MB with memfree 33%; memfree 33% < 45%; 
+[heavy_gate 20:21:54] waiting: swap free 768MB < 1000MB with memfree 32%; memfree 32% < 45%; 
+[heavy_gate 20:22:54] waiting: swap free 491MB < 1000MB with memfree 38%; memfree 38% < 45%; 
+[heavy_gate 20:23:54] waiting: swap free 764MB < 1000MB with memfree 34%; memfree 34% < 45%; 
+[heavy_gate 20:24:55] waiting: swap free 671MB < 1000MB with memfree 31%; memfree 31% < 45%; 
+[heavy_gate 20:25:55] waiting: swap free 703MB < 1000MB with memfree 34%; memfree 34% < 45%; 
+[heavy_gate 20:26:55] waiting: swap free 663MB < 1000MB with memfree 32%; memfree 32% < 45%; 
+[heavy_gate 20:27:56] waiting: swap free 832MB < 1000MB with memfree 31%; memfree 31% < 45%; 
+[heavy_gate 20:28:56] waiting: swap free 903MB < 1000MB with memfree 34%; memfree 34% < 45%; 
+[heavy_gate 20:29:56] waiting: memfree 33% < 45%; 
+[heavy_gate 20:30:56] waiting: memfree 31% < 45%; 
+[heavy_gate 20:31:56] waiting: memfree 36% < 45%; 
+[heavy_gate 20:32:57] waiting: swap free 974MB < 1000MB with memfree 31%; memfree 31% < 45%; 
+[heavy_gate 20:33:57] waiting: swap free 845MB < 1000MB with memfree 46%; 
+[heavy_gate 20:34:57] waiting: swap free 965MB < 1000MB with memfree 44%; 
+[heavy_gate 20:35:57] acquired slot(s) 3 for: s3_margin (try 1)
+1 105
+2 105
+3 105
+4 105
+5 105
+6 105
+7 105
+8 105
+9 105
+10 105
+11 105
+12 105
+13 105
+14 105
+15 105
+16 105
+17 105
+18 105
+19 105
+20 105
+21 105
+22 105
+23 105
+24 105
+25 105
+26 105
+27 105
+28 105
+29 105
+30 105
+31 105
+32 105
+33 105
+34 105
+35 105
+36 105
+37 105
+38 105
+39 105
+40 105
+41 105
+42 105
+43 105
+44 105
+45 105
+46 105
+47 105
+48 105
+49 105
+50 105
+51 105
+52 105
+53 105
+54 105
+55 105
+56 105
+57 105
+58 105
+59 105
+60 105
+61 105
+62 105
+63 105
+64 105
+65 105
+66 105
+67 105
+68 105
+69 105
+70 105
+71 105
+72 105
+73 105
+74 105
+75 105
+76 105
+77 105
+78 105
+79 105
+80 105
+81 105
+82 105
+83 105
+84 105
+85 105
+86 105
+87 105
+88 105
+89 105
+90 105
+91 105
+92 105
+93 105
+94 105
+95 105
+96 105
+97 105
+98 105
+99 105
+100 105
+101 105
+102 105
+103 105
+104 105
+105 105
+# S3 margin comparator (experiments/s3_margin.py; steelman r1 MAJOR 2)
+
+Two-valued monitor (s3_band two_valued configuration) that abstains when the smallest normalised nominal robustness over the clauses lies within [-m, m]. The band row is recomputed from results/s3_band.csv.gz with the same metric code. Reversals: conclusive verdict on the original that becomes the opposite conclusive verdict on the perturbed copy (both under the same rule), per conclusive verdict on the original. Correctness: level and early-switch edits outside the tolerance, unedited charge ok under the same rule.
+
+Band conclusive share on edited charges: 0.2648. Matched margin: margin 3.
+
+| monitor   |   edited_conclusive_share |   noise_unedited_pct |   noise_unedited_rev |   noise_unedited_conc |   noise_unedited_changed_pct |   noise_edited_pct |   noise_edited_rev |   noise_edited_conc |   ds2_edited_pct |   ds2_edited_rev |   ds2_edited_conc |   le_out_conc |   le_out_correct |   le_out_n |   le_out_correct_of_conc_pct |   le_in_conc |   le_in_correct |
+|:----------|--------------------------:|---------------------:|---------------------:|----------------------:|-----------------------------:|-------------------:|-------------------:|--------------------:|-----------------:|-----------------:|------------------:|--------------:|-----------------:|-----------:|-----------------------------:|-------------:|----------------:|
+| band      |                    0.2648 |               0.3984 |                    3 |                   753 |                      15.0066 |             0.1747 |                  6 |                3435 |           0.9607 |               22 |              2290 |           586 |              557 |        996 |                      95.0512 |          267 |             263 |
+| margin 0  |                    0.9898 |               6.9393 |                   56 |                   807 |                       6.9393 |            13.7695 |               1768 |               12840 |          10.479  |              897 |              8560 |           996 |              757 |        996 |                      76.004  |         1251 |            1246 |
+| margin 3  |                    0.2898 |               0      |                    0 |                    24 |                      16.6667 |             0      |                  0 |                3759 |           0      |                0 |              2506 |             0 |                0 |          0 |                       0      |            0 |               0 |
+
+## Curve
+[heavy_gate 20:36:30] released: s3_margin rc=0

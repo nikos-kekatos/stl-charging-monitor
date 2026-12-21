@@ -1,0 +1,2 @@
+prop cvDurationBounded :
+  chend -> P[<=90] cv

@@ -1,0 +1,13 @@
+ID,label,reason
+R025,2,CV hold at 3.600 V from 66% through late 1C switch at 83.2%; ruling (a): at-limit difference is protective
+R028,2,small taper at 3.5995 V then logged 300 s rest at 80% after limit; differences exist so not 0
+R031,2,CV hold at 3.600 V from 61% through late 1C switch at 83.2%; ruling (a) protective
+R035,2,CV hold at 3.600 V through late 1C switch at 82.3%; ruling (a) protective
+R038,2,CV hold at 3.600 V through late 1C switch at 82.4%; ruling (a) protective
+R043,2,step cut at 3.600 V near 54% then CV hold through late 1C switch at 82.4%; ruling (a)
+R045,2,step cut at 3.600 V near 61% then CV hold through late 1C switch at 83.3%; ruling (a)
+R053,2,lower plateau after 3.5996 V; slow ramp stays inside 67-71% switching band and reaches 3.595 V by 70.9%
+R075,2,early step at 3.600 V; taper; resume ramp inside 78-82% band reaches 3.594 V; overshoot while current falls
+R089,3,all cycler differences after limit; first non-protective difference is the 300 s log gap at 79.9%; ruling (b)
+R121,2,switch at limit; slow ramp inside 63-67% band reaches 3.59 V by 66.2%; overshoot and taper while current falls
+R140,3,6C taper after limit is protective; first non-protective difference is the 29000 s log gap at 80%; ruling (b)

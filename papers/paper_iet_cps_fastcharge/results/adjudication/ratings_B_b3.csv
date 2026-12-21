@@ -1,0 +1,67 @@
+ID,label,q_departure,confidence,cause
+R133,2,,high,pause and taper only at 3.6 V
+R134,2,,high,step-down at 3.6 V then taper
+R135,2,,high,step-down within 3 mV of limit then taper
+R136,2,,high,step-down at 3.598 V then taper
+R137,2,,high,taper at limit; late 80% switch after limit
+R138,2,,high,early step at 3.599 V
+R139,2,,high,early step at 3.600 V
+R140,3,,low,29000 s log gap in rest at 80%; rest taper protective
+R141,2,,high,early step at 3.600 V
+R142,2,,high,taper at limit
+R143,2,,high,taper at limit
+R144,2,,high,step-down at 3.599 V then taper
+R145,2,,high,taper at limit
+R146,2,,high,pause at 3.600 V then taper
+R147,2,,high,taper at limit
+R148,2,,high,late 80% switch after limit
+R149,2,,high,early step at 3.600 V
+R150,2,,high,early step at 3.600 V
+R151,3,,high,349 s log gap at limit
+R152,1,44.3,high,second level 4.55C not 5C at 3.55 V
+R153,2,,high,all taper at limit
+R154,2,,high,early step at 3.600 V
+R155,3,,high,515 s log gap at 26 pct
+R156,2,,high,early step at 3.600 V
+R157,2,,high,early step at 3.600 V
+R158,2,,high,early step and taper at limit
+R159,2,,high,early step at 3.600 V
+R160,2,,high,late 80% switch after limit
+R161,2,,high,taper at limit
+R162,2,,high,early step-down at 3.600 V then pause
+R163,2,,high,taper at limit; late 80% switch
+R164,2,,high,early step and taper at limit
+R165,3,,high,394 s log gap at limit
+R166,3,,high,513 s log gap at limit
+R167,2,,high,early step at 3.600 V
+R168,2,,high,early step at 3.600 V
+R169,2,,high,early step at 3.600 V then taper
+R170,2,,high,taper at limit; switches in band
+R171,2,,high,early step at 3.600 V
+R172,2,,high,step-down at limit then lower plateau
+R173,2,,high,step-down at 3.5997 V then taper
+R174,2,,high,taper at limit; late 80% switch
+R175,2,,high,early step at 3.600 V
+R176,2,,high,taper at limit; switches in band
+R177,2,,high,taper at limit; late 80% switch
+R178,2,,high,taper at limit; switches in band
+R179,2,,high,taper at limit; 1C step never reached
+R180,2,,high,taper at limit; late 80% switch
+R181,2,,high,early step at 3.600 V
+R182,2,,high,early step at 3.600 V
+R183,2,,high,taper at limit; switch in band
+R184,2,,high,taper at limit; switch in band
+R185,2,,high,early step at 3.600 V then taper
+R186,2,,high,early step at 3.600 V
+R187,1,27.3,high,second level 4.55C not 4.75C at 3.55 V
+R188,2,,high,early step at 3.600 V then taper
+R189,2,,high,step-down at 3.600 V then lower plateau
+R190,2,,high,step-down at 3.597 V then taper
+R191,3,,high,465 s and 528 s log gaps
+R192,2,,high,early step at 3.600 V
+R193,2,,high,step-down at 3.599 V then taper
+R194,2,,high,taper at limit; switch in band
+R195,2,,high,step-down at limit; V sensor noise only
+R196,2,,high,step-down at 3.597 V then taper
+R197,2,,high,early step at 3.600 V
+R198,3,,high,481 s and 521 s log gaps

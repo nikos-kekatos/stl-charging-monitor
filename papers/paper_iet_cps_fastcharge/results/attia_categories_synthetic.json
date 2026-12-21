@@ -1,0 +1,113 @@
+{
+ "cells": 4,
+ "switches": [
+  20.0,
+  40.0,
+  60.0
+ ],
+ "config": {
+  "Q_SRC": "int"
+ },
+ "cycles_1_100": [
+  {
+   "category": "taper",
+   "cause": "voltage-limited fast step",
+   "cells": 1,
+   "cycles": 20
+  }
+ ],
+ "whole_life": [
+  {
+   "cycles": "1-100",
+   "cells": 4,
+   "charges": 400,
+   "vlim_pct": 5.0,
+   "deviation_pct": 0.0,
+   "insufficient_pct": 0.0,
+   "finding_pct": 0.0,
+   "finding_pct_in_vlim": 0.0,
+   "finding_pct_not_vlim": 0.0
+  },
+  {
+   "cycles": "101-200",
+   "cells": 4,
+   "charges": 400,
+   "vlim_pct": 68.0,
+   "deviation_pct": 1.25,
+   "insufficient_pct": 0.0,
+   "finding_pct": 1.25,
+   "finding_pct_in_vlim": 1.84,
+   "finding_pct_not_vlim": 0.0
+  },
+  {
+   "cycles": "201-400",
+   "cells": 4,
+   "charges": 480,
+   "vlim_pct": 100.0,
+   "deviation_pct": 0.0,
+   "insufficient_pct": 0.0,
+   "finding_pct": 0.0,
+   "finding_pct_in_vlim": 0.0,
+   "finding_pct_not_vlim": NaN
+  }
+ ],
+ "excluded_high_deviation": [],
+ "causes_by_band": [
+  {
+   "category": "deviation",
+   "cause": "level outside band",
+   "1-100": 0,
+   "101-200": 5,
+   "201-400": 0,
+   "401-700": 0,
+   "701-end": 0,
+   "total": 5
+  }
+ ],
+ "per_cell": [
+  {
+   "cell": 0,
+   "policy": "3.6-6-5.6-4.755",
+   "flags": "synthetic",
+   "charges": 320,
+   "vlim_pct": 75.0,
+   "deviation": 5,
+   "insufficient": 0,
+   "cut_cycles": 0,
+   "top_cause": "level outside band"
+  },
+  {
+   "cell": 1,
+   "policy": "5.2-5.2-5.2-4.16",
+   "flags": "synthetic",
+   "charges": 320,
+   "vlim_pct": 58.8,
+   "deviation": 0,
+   "insufficient": 0,
+   "cut_cycles": 0,
+   "top_cause": ""
+  },
+  {
+   "cell": 2,
+   "policy": "6-5.6-4.4-4.36",
+   "flags": "synthetic",
+   "charges": 320,
+   "vlim_pct": 66.2,
+   "deviation": 0,
+   "insufficient": 0,
+   "cut_cycles": 0,
+   "top_cause": ""
+  },
+  {
+   "cell": 3,
+   "policy": "8-4.4-4-3.6",
+   "flags": "synthetic",
+   "charges": 320,
+   "vlim_pct": 41.2,
+   "deviation": 0,
+   "insufficient": 0,
+   "cut_cycles": 0,
+   "top_cause": ""
+  }
+ ]
+}

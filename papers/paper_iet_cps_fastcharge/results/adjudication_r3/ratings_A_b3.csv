@@ -1,0 +1,28 @@
+ID,label,q_departure,confidence,cause
+T056,3,,high,long sampling gap mid fast step then charge restarts
+T057,2,,low,taper at 3.6 V and late end at limit
+T058,2,,high,early switch to 3C after voltage reached 3.6 V
+T059,2,,high,lower level after voltage reached 3.6 V
+T060,2,,high,early switch at limit then taper at 3.6 V
+T061,0,,high,follows declaration
+T062,1,44.3,high,second step at 4.55C not 5C below limit
+T063,2,,low,taper at 3.6 V and late end at limit
+T064,2,,high,lower level and taper after reaching 3.6 V
+T065,2,,high,switch just before band after voltage reached limit
+T066,2,,high,lower level and taper after reaching 3.6 V
+T067,2,,low,taper at 3.6 V and late end at limit
+T068,2,,high,lower level and taper after reaching 3.6 V
+T069,3,,high,long sampling gap mid fast step then charge restarts
+T070,2,,high,early switch to 3C after voltage reached 3.6 V
+T071,3,,high,long sampling gap mid fast step then charge restarts
+T072,3,,high,long sampling gap mid fast step then charge restarts
+T073,2,,low,taper at 3.6 V and late end at limit
+T074,3,,high,long sampling gap in second step then charge restarts
+T075,2,,high,lower level and taper after reaching 3.6 V
+T076,0,,low,end of fast step at 82.0% on band edge
+T077,2,,high,early switch to 3C after voltage reached limit
+T078,2,,high,early switch at limit then taper at 3.6 V
+T079,2,,high,early switch at limit then taper at 3.6 V
+T080,2,,high,lower level after voltage reached 3.6 V
+T081,0,,high,follows declaration
+T082,2,,high,lower level after voltage reached 3.6 V

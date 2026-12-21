@@ -1,0 +1,151 @@
+{
+ "rows": [
+  {
+   "obligation": "levelDeclared",
+   "activations": 35441,
+   "vacuous": false,
+   "violating_cells": 9,
+   "violating_cycles": 534,
+   "detects_injected (>= 50 % of runs)": {
+    "F1a": 1.0,
+    "F1b": 1.0,
+    "F3": 0.99,
+    "F4": 1.0,
+    "F6": 1.0
+   }
+  },
+  {
+   "obligation": "levelConfirmed",
+   "activations": 35447,
+   "vacuous": false,
+   "violating_cells": 9,
+   "violating_cycles": 539,
+   "detects_injected (>= 50 % of runs)": {
+    "F1a": 1.0,
+    "F1b": 1.0,
+    "F3": 0.99,
+    "F4": 1.0,
+    "F6": 1.0
+   }
+  },
+  {
+   "obligation": "startInBand",
+   "activations": 23004,
+   "vacuous": false,
+   "violating_cells": 2,
+   "violating_cycles": 109,
+   "detects_injected (>= 50 % of runs)": {
+    "F1a": 0.73,
+    "F1b": 0.74,
+    "F2a": 0.99,
+    "F2b": 0.99,
+    "F3": 0.99,
+    "F4": 0.98,
+    "F5": 0.99,
+    "F6": 1.0
+   }
+  },
+  {
+   "obligation": "startInconclusive",
+   "activations": 23004,
+   "vacuous": false,
+   "violating_cells": 1,
+   "violating_cycles": 2,
+   "detects_injected (>= 50 % of runs)": "-"
+  },
+  {
+   "obligation": "switchDeadline",
+   "activations": 23100,
+   "vacuous": false,
+   "violating_cells": 1,
+   "violating_cycles": 96,
+   "detects_injected (>= 50 % of runs)": {
+    "F1b": 0.75,
+    "F2b": 0.98,
+    "F3": 0.98,
+    "F4": 0.58
+   }
+  },
+  {
+   "obligation": "noExtraStep",
+   "activations": 35447,
+   "vacuous": false,
+   "violating_cells": 4,
+   "violating_cycles": 43,
+   "detects_injected (>= 50 % of runs)": {
+    "F6": 0.99
+   }
+  },
+  {
+   "obligation": "tailBeforeCv",
+   "activations": 12400,
+   "vacuous": false,
+   "violating_cells": 1,
+   "violating_cycles": 96,
+   "detects_injected (>= 50 % of runs)": {
+    "F3": 0.98
+   }
+  },
+  {
+   "obligation": "fastStepNotVoltageLimited",
+   "activations": 12400,
+   "vacuous": false,
+   "violating_cells": 32,
+   "violating_cycles": 2392,
+   "detects_injected (>= 50 % of runs)": "-"
+  },
+  {
+   "obligation": "noDataGap",
+   "activations": 12400,
+   "vacuous": false,
+   "violating_cells": 10,
+   "violating_cycles": 10,
+   "detects_injected (>= 50 % of runs)": {
+    "F5": 1.0
+   }
+  },
+  {
+   "obligation": "PAIR (relational, replicate cells)",
+   "activations": "126 pairs x 75 cycles",
+   "vacuous": false,
+   "violating_cells": 14,
+   "violating_cycles": null,
+   "detects_injected (>= 50 % of runs)": "injected drift 2 s/cycle: 79% (factor 1.5)"
+  },
+  {
+   "obligation": "E1 reachability of 3.6 V before the planned end",
+   "activations": "231 fast steps",
+   "vacuous": false,
+   "violating_cells": null,
+   "violating_cycles": null,
+   "detects_injected (>= 50 % of runs)": "-"
+  }
+ ],
+ "not_monitored": [
+  {
+   "obligation": "Thermal response to current (heating bounded by current)",
+   "reason": "one surface sensor at about 5 s, one chamber temperature; no property and no validated thermal model"
+  },
+  {
+   "obligation": "Absolute temperature limit during charge",
+   "reason": "never approached in the data, so an always-satisfied limit carries no evidence"
+  },
+  {
+   "obligation": "State of charge from an independent measurement",
+   "reason": "charge throughput is integrated from the same current sensor (a current bias moves both)"
+  },
+  {
+   "obligation": "Commanded versus delivered current",
+   "reason": "the cycler command log is not in the data; the declared policy string stands in for the command"
+  },
+  {
+   "obligation": "Rest duration after the fast steps",
+   "reason": "not part of the declared policy; differs by batch (56, 296, 10 s)"
+  },
+  {
+   "obligation": "Sensor plausibility (stuck or spoofed sensor)",
+   "reason": "no redundant sensor; a stuck temperature sensor (F7) is not detected"
+  }
+ ],
+ "cycles": 12400
+}

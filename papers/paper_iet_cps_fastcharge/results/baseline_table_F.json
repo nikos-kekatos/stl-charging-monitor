@@ -1,0 +1,103 @@
+{
+ "F": {
+  "table": [
+   {
+    "fault": "F1a",
+    "n": 105,
+    "auto_det": 1.0,
+    "qmt_det": 1.0,
+    "det_p": 1.0,
+    "auto_rc": 1.0,
+    "qmt_rc": 0.981,
+    "rc_p": 0.5,
+    "auto_first_mode": "levelConfirmed@1",
+    "qmt_first_mode": "level@1"
+   },
+   {
+    "fault": "F1b",
+    "n": 105,
+    "auto_det": 1.0,
+    "qmt_det": 1.0,
+    "det_p": 1.0,
+    "auto_rc": 1.0,
+    "qmt_rc": 0.981,
+    "rc_p": 0.5,
+    "auto_first_mode": "levelConfirmed@1",
+    "qmt_first_mode": "level@1"
+   },
+   {
+    "fault": "F2a",
+    "n": 105,
+    "auto_det": 0.99,
+    "qmt_det": 0.981,
+    "det_p": 1.0,
+    "auto_rc": 0.943,
+    "qmt_rc": 0.981,
+    "rc_p": 0.125,
+    "auto_first_mode": "startInBand@2",
+    "qmt_first_mode": "switch@2"
+   },
+   {
+    "fault": "F2b",
+    "n": 105,
+    "auto_det": 0.981,
+    "qmt_det": 0.971,
+    "det_p": 1.0,
+    "auto_rc": 0.971,
+    "qmt_rc": 0.971,
+    "rc_p": 1.0,
+    "auto_first_mode": "switchDeadline@2",
+    "qmt_first_mode": "switch@2"
+   },
+   {
+    "fault": "F3",
+    "n": 105,
+    "auto_det": 0.99,
+    "qmt_det": 0.99,
+    "det_p": 1.0,
+    "auto_rc": 0.981,
+    "qmt_rc": 0.981,
+    "rc_p": 1.0,
+    "auto_first_mode": "switchDeadline@2",
+    "qmt_first_mode": "switch@2"
+   },
+   {
+    "fault": "F4",
+    "n": 105,
+    "auto_det": 1.0,
+    "qmt_det": 1.0,
+    "det_p": 1.0,
+    "auto_rc": NaN,
+    "qmt_rc": NaN,
+    "rc_p": NaN,
+    "auto_first_mode": "levelConfirmed@1",
+    "qmt_first_mode": "switch@2"
+   },
+   {
+    "fault": "F6",
+    "n": 105,
+    "auto_det": 1.0,
+    "qmt_det": 1.0,
+    "det_p": 1.0,
+    "auto_rc": NaN,
+    "qmt_rc": NaN,
+    "rc_p": NaN,
+    "auto_first_mode": "startInBand@2",
+    "qmt_first_mode": "level@1"
+   }
+  ],
+  "unedited_qmt_alarm": 0.0,
+  "det_diff_ci": [
+   -0.0023433963749434237,
+   0.008571428571428563
+  ],
+  "rc_diff_ci": [
+   -0.01568737607402506,
+   0.01553398058252431
+  ],
+  "det_auto": 0.9945578231292517,
+  "det_qmt": 0.9918367346938776,
+  "ok_auto": 0.979047619047619,
+  "ok_qmt": 0.979047619047619
+ }
+}

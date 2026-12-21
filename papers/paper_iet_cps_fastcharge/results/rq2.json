@@ -1,0 +1,35 @@
+{
+ "hardware": {
+  "cpu": "Apple M4 Pro",
+  "mem_GB": 24.0,
+  "os": "macOS-15.3.2-arm64-arm-64bit-Mach-O",
+  "python": "3.14.8"
+ },
+ "abstraction": {
+  "cells": 10,
+  "samples": 1046088,
+  "us_per_sample": 25.122237684554495,
+  "peak_kB_per_cycle_monitor": 7.421875,
+  "peak_kB_per_cycle_monitor_max": 1071.830078125
+ },
+ "incremental": {
+  "updates": 998640,
+  "us_per_update": 0.008401843480403825,
+  "method": "bare inner loop over a Python list (no call, no allocation per update)",
+  "us_per_update_call": 0.07194588743562813,
+  "method_call": "one update(i, [(name, value)]) method call per update, as in the RTAMT loop"
+ },
+ "rtamt_us_per_update": {
+  "R1": 4.161363917975518,
+  "R2": 4.306032319630813,
+  "R3": 4.71683023560205,
+  "R4": 4.294263263525306
+ },
+ "dejavu": {
+  "us_per_event_analysis": 49.53836727795148,
+  "events": 189328,
+  "synthesis_s": 0.45960426330566406,
+  "wall_s_per_cell_median": 0.6944999999999999,
+  "wall_s_per_cell_max": 1.039
+ }
+}

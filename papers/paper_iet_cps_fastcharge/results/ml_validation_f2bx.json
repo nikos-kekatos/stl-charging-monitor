@@ -1,0 +1,222 @@
+{
+ "PHYS0": {
+  "alarm_rate_unedited": {
+   "IFOREST": 0.057,
+   "LOF": 0.057,
+   "AUTOENC": 0.067
+  },
+  "detection": {
+   "F1a": {
+    "n": 105,
+    "IFOREST": 0.39,
+    "IFOREST_auc": 0.883,
+    "LOF": 0.276,
+    "LOF_auc": 0.883,
+    "AUTOENC": 0.362,
+    "AUTOENC_auc": 0.916
+   },
+   "F1b": {
+    "n": 105,
+    "IFOREST": 0.162,
+    "IFOREST_auc": 0.792,
+    "LOF": 0.248,
+    "LOF_auc": 0.916,
+    "AUTOENC": 0.524,
+    "AUTOENC_auc": 0.927
+   },
+   "F2a": {
+    "n": 105,
+    "IFOREST": 0.057,
+    "IFOREST_auc": 0.637,
+    "LOF": 0.267,
+    "LOF_auc": 0.846,
+    "AUTOENC": 0.362,
+    "AUTOENC_auc": 0.909
+   },
+   "F2b": {
+    "n": 105,
+    "IFOREST": 0.086,
+    "IFOREST_auc": 0.584,
+    "LOF": 0.257,
+    "LOF_auc": 0.869,
+    "AUTOENC": 0.343,
+    "AUTOENC_auc": 0.9
+   },
+   "F3": {
+    "n": 95,
+    "IFOREST": 0.137,
+    "IFOREST_auc": 0.787,
+    "LOF": 0.442,
+    "LOF_auc": 0.918,
+    "AUTOENC": 0.579,
+    "AUTOENC_auc": 0.934
+   },
+   "F4": {
+    "n": 98,
+    "IFOREST": 0.643,
+    "IFOREST_auc": 0.983,
+    "LOF": 0.704,
+    "LOF_auc": 0.971,
+    "AUTOENC": 0.949,
+    "AUTOENC_auc": 0.967
+   },
+   "F5": {
+    "n": 105,
+    "IFOREST": 0.076,
+    "IFOREST_auc": 0.553,
+    "LOF": 0.067,
+    "LOF_auc": 0.556,
+    "AUTOENC": 0.086,
+    "AUTOENC_auc": 0.558
+   },
+   "F6": {
+    "n": 105,
+    "IFOREST": 0.086,
+    "IFOREST_auc": 0.698,
+    "LOF": 0.476,
+    "LOF_auc": 0.91,
+    "AUTOENC": 0.562,
+    "AUTOENC_auc": 0.946
+   },
+   "F7": {
+    "n": 105,
+    "IFOREST": 0.057,
+    "IFOREST_auc": 0.545,
+    "LOF": 0.048,
+    "LOF_auc": 0.503,
+    "AUTOENC": 0.057,
+    "AUTOENC_auc": 0.551
+   },
+   "F8": {
+    "n": 105,
+    "IFOREST": 0.152,
+    "IFOREST_auc": 0.837,
+    "LOF": 0.143,
+    "LOF_auc": 0.738,
+    "AUTOENC": 0.067,
+    "AUTOENC_auc": 0.869
+   },
+   "F9": {
+    "n": 105,
+    "IFOREST": 0.057,
+    "IFOREST_auc": 0.511,
+    "LOF": 0.057,
+    "LOF_auc": 0.522,
+    "AUTOENC": 0.067,
+    "AUTOENC_auc": 0.542
+   }
+  },
+  "n_train": 12152,
+  "n_test": 1243
+ },
+ "PHYS1": {
+  "alarm_rate_unedited": {
+   "IFOREST": 0.057,
+   "LOF": 0.057,
+   "AUTOENC": 0.067
+  },
+  "detection": {
+   "F1a": {
+    "n": 105,
+    "IFOREST": 0.419,
+    "IFOREST_auc": 0.879,
+    "LOF": 0.257,
+    "LOF_auc": 0.884,
+    "AUTOENC": 0.362,
+    "AUTOENC_auc": 0.915
+   },
+   "F1b": {
+    "n": 105,
+    "IFOREST": 0.248,
+    "IFOREST_auc": 0.805,
+    "LOF": 0.248,
+    "LOF_auc": 0.913,
+    "AUTOENC": 0.524,
+    "AUTOENC_auc": 0.926
+   },
+   "F2a": {
+    "n": 105,
+    "IFOREST": 0.057,
+    "IFOREST_auc": 0.64,
+    "LOF": 0.276,
+    "LOF_auc": 0.855,
+    "AUTOENC": 0.362,
+    "AUTOENC_auc": 0.909
+   },
+   "F2b": {
+    "n": 105,
+    "IFOREST": 0.076,
+    "IFOREST_auc": 0.554,
+    "LOF": 0.238,
+    "LOF_auc": 0.864,
+    "AUTOENC": 0.343,
+    "AUTOENC_auc": 0.899
+   },
+   "F3": {
+    "n": 95,
+    "IFOREST": 0.179,
+    "IFOREST_auc": 0.764,
+    "LOF": 0.337,
+    "LOF_auc": 0.914,
+    "AUTOENC": 0.579,
+    "AUTOENC_auc": 0.934
+   },
+   "F4": {
+    "n": 98,
+    "IFOREST": 0.694,
+    "IFOREST_auc": 0.984,
+    "LOF": 0.714,
+    "LOF_auc": 0.971,
+    "AUTOENC": 0.949,
+    "AUTOENC_auc": 0.967
+   },
+   "F5": {
+    "n": 105,
+    "IFOREST": 0.076,
+    "IFOREST_auc": 0.553,
+    "LOF": 0.067,
+    "LOF_auc": 0.556,
+    "AUTOENC": 0.086,
+    "AUTOENC_auc": 0.558
+   },
+   "F6": {
+    "n": 105,
+    "IFOREST": 0.076,
+    "IFOREST_auc": 0.708,
+    "LOF": 0.514,
+    "LOF_auc": 0.914,
+    "AUTOENC": 0.562,
+    "AUTOENC_auc": 0.946
+   },
+   "F7": {
+    "n": 105,
+    "IFOREST": 0.057,
+    "IFOREST_auc": 0.545,
+    "LOF": 0.048,
+    "LOF_auc": 0.503,
+    "AUTOENC": 0.057,
+    "AUTOENC_auc": 0.551
+   },
+   "F8": {
+    "n": 105,
+    "IFOREST": 0.152,
+    "IFOREST_auc": 0.837,
+    "LOF": 0.143,
+    "LOF_auc": 0.738,
+    "AUTOENC": 0.067,
+    "AUTOENC_auc": 0.869
+   },
+   "F9": {
+    "n": 105,
+    "IFOREST": 0.057,
+    "IFOREST_auc": 0.511,
+    "LOF": 0.057,
+    "LOF_auc": 0.522,
+    "AUTOENC": 0.067,
+    "AUTOENC_auc": 0.542
+   }
+  },
+  "n_train": 12152,
+  "n_test": 1243
+ }
+}

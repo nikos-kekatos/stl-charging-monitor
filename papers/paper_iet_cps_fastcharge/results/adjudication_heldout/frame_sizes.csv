@@ -1,0 +1,13 @@
+dataset,cat,age,frame
+Attia,insufficient,aged,1180
+Attia,none,aged,4959
+Attia,none,young,16806
+Attia,taper,aged,11303
+Attia,taper,young,615
+HUST,deviation,young,1
+HUST,insufficient,aged,44606
+HUST,insufficient,young,278
+HUST,none,aged,19505
+HUST,none,young,69275
+HUST,taper,aged,8969
+HUST,taper,young,3488

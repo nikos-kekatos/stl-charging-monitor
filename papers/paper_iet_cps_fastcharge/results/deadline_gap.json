@@ -1,0 +1,12 @@
+{
+ "cells": 124,
+ "cycles": 12400,
+ "switchDeadline_violations": 192,
+ "deadline_then_start_meets_band": 0,
+ "deadline_then_start_inside_band": 0,
+ "examples_meets": [],
+ "confirmed_steps_k_ge_2": 23004,
+ "in_band_levels_k_ge_2": 22865,
+ "level_ratio_above_1.01": 1,
+ "level_ratio_max": 1.0133333333333334
+}

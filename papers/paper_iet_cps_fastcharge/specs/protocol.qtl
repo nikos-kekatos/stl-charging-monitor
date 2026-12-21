@@ -1,0 +1,50 @@
+// protocol.qtl -- declared-protocol obligations (Phase 2, after the freeze), DejaVu 2.1.
+// Logs from experiments/declared_protocol.py. Units: levels in centi-C, charge throughput in deci-per-cent
+// of the nominal 1.1 Ah. declared/band/tail are written once per cell, before the first cycle.
+
+pred declared(k,lo,hi), band(k,lo,hi), tail(k), cycle(n), stepstart(k,a,b), steplevel(k,c), levelconf(k,c), soc(q), vlim(k,q), cv, chend, gap(d)
+
+// The measured level of a declared step lies in one of its declared bands.
+prop levelDeclared :
+  Forall k . Forall c . (steplevel(k,c) & (exists lo . exists hi . P declared(k,lo,hi))) ->
+    (exists lo . exists hi . (P declared(k,lo,hi)) & !(c < lo) & !(hi < c))
+
+// The level of the confirming samples lies in a declared band (decided at confirmation, 8 s after the start).
+prop levelConfirmed :
+  Forall k . Forall c . (levelconf(k,c) & (exists lo . exists hi . P declared(k,lo,hi))) ->
+    (exists lo . exists hi . (P declared(k,lo,hi)) & !(c < lo) & !(hi < c))
+
+// Transition deadline: once the throughput has passed every start band of step k, step k must have started in
+// this cycle (decidable at the first soc tick beyond the band, before or without the switch).
+prop switchDeadline :
+  Forall q . soc(q) ->
+    !(exists k . (exists l . exists h . P band(k,l,h)) & !(exists l . exists h . (P band(k,l,h)) & !(h < q))
+       & !((! exists n . cycle(n)) S (exists a . exists b . stepstart(k,a,b))))
+
+// A step with start bands starts inside one of them: violated when the start interval [a,b] meets none.
+// (Several bands per step encode the admissible structures of a policy whose switch is not observable.)
+prop startInBand :
+  Forall k . Forall a . Forall b . (stepstart(k,a,b) & (exists l . exists h . P band(k,l,h))) ->
+    (exists l . exists h . (P band(k,l,h)) & !(b < l) & !(h < a))
+
+// The start interval meets a band but lies inside none, so the verdict is inconclusive.
+prop startInconclusive :
+  Forall k . Forall a . Forall b .
+    (stepstart(k,a,b) & (exists l . exists h . (P band(k,l,h)) & !(b < l) & !(h < a))) ->
+    (exists l . exists h . (P band(k,l,h)) & !(a < l) & !(h < b))
+
+// Every step that starts is a declared step.
+prop noExtraStep :
+  Forall k . Forall a . Forall b . stepstart(k,a,b) -> (exists lo . exists hi . P declared(k,lo,hi))
+
+// The constant-voltage phase begins only after the 1C tail step of the same cycle has started.
+prop tailBeforeCv :
+  cv -> (exists t . (P tail(t)) & ((! exists n . cycle(n)) S (exists a . exists b . stepstart(t,a,b))))
+
+// A fast step reaches the cycler voltage limit (operational observation, not a protocol violation).
+prop fastStepNotVoltageLimited :
+  Forall k . Forall q . vlim(k,q) -> false
+
+// The cycler records no sampling gap above 60 s inside a charge (telemetry quality).
+prop noDataGap :
+  Forall d . gap(d) -> false

@@ -1,0 +1,53 @@
+# S2a F9 runs that are satisfied (experiments/s2a_f9_hidden.py)
+
+- F9 verdicts: {'viol': 217, 'sat': 49, 'inc': 6, 'inc_gap': 3}
+- satisfied F9 runs: 49; spike never held on the 1 s grid: 49
+- 2017-05-12/15 cycle 300: next raw sample after 0.0 s; not on grid
+- 2017-05-12/11 cycle 50: next raw sample after 0.0 s; not on grid
+- 2017-05-12/14 cycle 300: next raw sample after 0.0 s; not on grid
+- 2017-05-12/9 cycle 600: next raw sample after 0.0 s; not on grid
+- 2017-05-12/17 cycle 50: next raw sample after 0.001 s; not on grid
+- 2017-05-12/23 cycle 50: next raw sample after 0.0 s; not on grid
+- 2017-05-12/25 cycle 300: next raw sample after 0.0 s; not on grid
+- 2017-05-12/24 cycle 600: next raw sample after 0.0 s; not on grid
+- 2017-05-12/26 cycle 600: next raw sample after 0.0 s; not on grid
+- 2017-05-12/28 cycle 300: next raw sample after 0.0 s; not on grid
+- 2017-05-12/29 cycle 50: next raw sample after 0.0 s; not on grid
+- 2017-05-12/33 cycle 300: next raw sample after 0.0 s; not on grid
+- 2017-05-12/32 cycle 50: next raw sample after 0.0 s; not on grid
+- 2017-05-12/31 cycle 300: next raw sample after 0.0 s; not on grid
+- 2017-05-12/34 cycle 600: next raw sample after 0.902 s; not on grid
+- 2017-05-12/38 cycle 300: next raw sample after 0.0 s; not on grid
+- 2017-05-12/42 cycle 300: next raw sample after 0.634 s; not on grid
+- 2017-05-12/41 cycle 50: next raw sample after 0.536 s; not on grid
+- 2017-05-12/41 cycle 600: next raw sample after 0.482 s; not on grid
+- 2017-06-30/1 cycle 50: next raw sample after 0.0 s; not on grid
+- 2017-05-12/43 cycle 50: next raw sample after 0.694 s; not on grid
+- 2017-05-12/43 cycle 300: next raw sample after 0.662 s; not on grid
+- 2017-06-30/3 cycle 300: next raw sample after 0.0 s; not on grid
+- 2017-06-30/4 cycle 300: next raw sample after 0.001 s; not on grid
+- 2017-06-30/6 cycle 50: next raw sample after 0.0 s; not on grid
+- 2017-06-30/6 cycle 300: next raw sample after 0.013 s; not on grid
+- 2017-06-30/12 cycle 50: next raw sample after 0.0 s; not on grid
+- 2017-06-30/13 cycle 50: next raw sample after 0.0 s; not on grid
+- 2017-06-30/13 cycle 300: next raw sample after 0.001 s; not on grid
+- 2017-06-30/21 cycle 50: next raw sample after 0.0 s; not on grid
+- 2017-06-30/22 cycle 50: next raw sample after 0.0 s; not on grid
+- 2017-06-30/28 cycle 50: next raw sample after 0.0 s; not on grid
+- 2017-06-30/31 cycle 50: next raw sample after 0.0 s; not on grid
+- 2017-06-30/31 cycle 300: next raw sample after 0.0 s; not on grid
+- 2017-06-30/39 cycle 50: next raw sample after 0.0 s; not on grid
+- 2017-06-30/40 cycle 50: next raw sample after 0.326 s; not on grid
+- 2017-06-30/42 cycle 50: next raw sample after 0.018 s; not on grid
+- 2017-06-30/44 cycle 50: next raw sample after 0.0 s; not on grid
+- 2017-06-30/44 cycle 300: next raw sample after 0.184 s; not on grid
+- 2017-06-30/45 cycle 50: next raw sample after 0.603 s; not on grid
+- 2017-06-30/46 cycle 50: next raw sample after 0.055 s; not on grid
+- 2017-06-30/47 cycle 50: next raw sample after 0.0 s; not on grid
+- 2017-06-30/47 cycle 300: next raw sample after 0.501 s; not on grid
+- 2017-06-30/47 cycle 600: next raw sample after 0.086 s; not on grid
+- 2018-04-12/4 cycle 300: next raw sample after 0.839 s; not on grid
+- 2018-04-12/15 cycle 600: next raw sample after 0.671 s; not on grid
+- 2018-04-12/18 cycle 300: next raw sample after 0.849 s; not on grid
+- 2018-04-12/26 cycle 50: next raw sample after 0.863 s; not on grid
+- 2018-04-12/40 cycle 50: next raw sample after 0.879 s; not on grid

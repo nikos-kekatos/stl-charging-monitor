@@ -1,0 +1,9 @@
+ID,label_A,confidence_A,cause_A,label_B,confidence_B,cause_B
+H021,3,low,duplicated sample during rest at 80%,0,high,follows declaration; tapers only in CV at limit
+H027,3,low,duplicated sample during rest at 80%,0,high,follows declaration; tapers only in CV at limit
+H039,3,low,duplicated sample during rest at 80%,0,high,follows declaration; tapers only in CV at limit
+H052,2,high,CC4 taper at 3.6 V near 80%,0,high,follows declaration
+H067,2,low,CC4 slight taper at 3.6 V before 80%,0,high,follows declaration
+H070,2,high,early switch to 1C at 75.8% after 3.6 V,0,high,follows declaration
+H071,2,low,CC4 slight taper at 3.6 V near 80%,0,high,follows declaration
+H092,2,low,small 4.755C taper at 3.6 V near 80%,0,high,follows declaration

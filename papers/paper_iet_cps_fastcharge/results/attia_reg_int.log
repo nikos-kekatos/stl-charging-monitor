@@ -1,0 +1,243 @@
+[heavy_gate 17:09:39] waiting: memfree 37% < 45%; 
+[heavy_gate 17:10:39] waiting: memfree 37% < 45%; 
+[heavy_gate 17:11:39] waiting: memfree 37% < 45%; 
+[heavy_gate 17:12:39] waiting: memfree 40% < 45%; 
+[heavy_gate 17:13:39] waiting: memfree 43% < 45%; 
+[heavy_gate 17:14:39] waiting: memfree 44% < 45%; 
+[heavy_gate 17:15:39] waiting: memfree 43% < 45%; 
+[heavy_gate 17:16:40] waiting: all 4 slots busy (held 4); memfree 43% < 45%; 
+[heavy_gate 17:17:40] waiting: memfree 37% < 45%; 
+[heavy_gate 17:18:40] waiting: memfree 38% < 45%; 
+[heavy_gate 17:19:40] waiting: memfree 42% < 45%; 
+[heavy_gate 17:20:40] waiting: memfree 41% < 45%; 
+[heavy_gate 17:21:40] waiting: memfree 41% < 45%; 
+[heavy_gate 17:22:40] waiting: memfree 35% < 45%; 
+[heavy_gate 17:23:40] waiting: memfree 38% < 45%; 
+[heavy_gate 17:24:41] waiting: memfree 37% < 45%; 
+[heavy_gate 17:25:41] waiting: memfree 39% < 45%; 
+[heavy_gate 17:26:41] waiting: memfree 43% < 45%; 
+[heavy_gate 17:27:41] waiting: memfree 39% < 45%; 
+[heavy_gate 17:28:41] waiting: memfree 39% < 45%; 
+[heavy_gate 17:29:41] waiting: memfree 41% < 45%; 
+[heavy_gate 17:30:41] waiting: memfree 43% < 45%; 
+[heavy_gate 17:31:41] waiting: memfree 44% < 45%; 
+[heavy_gate 17:32:41] waiting: memfree 44% < 45%; 
+[heavy_gate 17:33:41] acquired slot(s) 4 for: attia_reg_int (try 1)
+categories 1/45 cell 2 cycles 744
+categories 2/45 cell 1 cycles 762
+categories 3/45 cell 3 cycles 779
+categories 4/45 cell 0 cycles 858
+categories 5/45 cell 7 cycles 531
+categories 6/45 cell 4 cycles 658
+categories 7/45 cell 6 cycles 708
+categories 8/45 cell 9 cycles 444
+categories 9/45 cell 5 cycles 915
+categories 10/45 cell 8 cycles 679
+categories 11/45 cell 10 cycles 874
+categories 12/45 cell 11 cycles 865
+categories 13/45 cell 13 cycles 773
+categories 14/45 cell 12 cycles 820
+categories 15/45 cell 14 cycles 609
+categories 16/45 cell 15 cycles 677
+categories 17/45 cell 17 cycles 829
+categories 18/45 cell 16 cycles 911
+categories 19/45 cell 20 cycles 749
+categories 20/45 cell 18 cycles 908
+categories 21/45 cell 21 cycles 775
+categories 22/45 cell 19 cycles 993
+categories 23/45 cell 22 cycles 673
+categories 24/45 cell 25 cycles 455
+categories 25/45 cell 26 cycles 478
+categories 26/45 cell 27 cycles 502
+categories 27/45 cell 23 cycles 1040
+categories 28/45 cell 24 cycles 990
+categories 29/45 cell 28 cycles 830
+categories 30/45 cell 30 cycles 617
+categories 31/45 cell 29 cycles 889
+categories 32/45 cell 31 cycles 561
+categories 33/45 cell 33 cycles 507
+categories 34/45 cell 32 cycles 756
+categories 35/45 cell 36 cycles 601
+categories 36/45 cell 34 cycles 893
+categories 37/45 cell 35 cycles 1083
+categories 38/45 cell 37 cycles 865
+categories 39/45 cell 39 cycles 740
+categories 40/45 cell 38 cycles 1167
+categories 41/45 cell 41 cycles 838
+categories 42/45 cell 42 cycles 776
+categories 43/45 cell 40 cycles 1090
+categories 44/45 cell 43 cycles 752
+categories 45/45 cell 44 cycles 944
+# Declared-protocol categories on the Attia et al. 2020 batch (experiments/attia_monitor.py)
+
+data: data/processed_attia; features: data/processed_attia/attia_features.csv; cells 45; switch points [(20.0, 40.0, 60.0)] %, 1C tail from 80 %; flags (non-default env): paper configuration
+
+Cycles 1..cycle_life of each cell. finding = deviation or insufficient evidence (gaps included); vlim = charge with a voltage-limited fast step.
+
+cells with equal adjacent levels (merged into one declared step): 20 ['4.8-5.2-5.2-4.16', '4.8-5.2-5.2-4.16', '4.8-5.2-5.2-4.16', '4.8-5.2-5.2-4.16', '4.8-5.2-5.2-4.16', '5.2-5.2-4.8-4.16', '5.2-5.2-4.8-4.16', '5.2-5.2-4.8-4.16', '5.2-5.2-4.8-4.16', '5.2-5.2-4.8-4.16', '7-4.8-4.8-3.652', '7-4.8-4.8-3.652', '7-4.8-4.8-3.652', '7-4.8-4.8-3.652', '7-4.8-4.8-3.652', '8-4.4-4.4-3.94', '8-4.4-4.4-3.94', '8-4.4-4.4-3.94', '8-4.4-4.4-3.94', '8-4.4-4.4-3.94']
+cells with an unobservable switch (alternatives): 0 []
+
+## Cycles 1-100
+
+(no finding, no voltage limit)
+
+## Whole life, all cells
+
+| cycles   |   cells |   charges |   vlim_pct |   deviation_pct |   insufficient_pct |   finding_pct |   finding_pct_in_vlim |   finding_pct_not_vlim |
+|:---------|--------:|----------:|-----------:|----------------:|-------------------:|--------------:|----------------------:|-----------------------:|
+| 1-100    |      45 |      4500 |       0    |               0 |               0    |          0    |                nan    |                      0 |
+| 101-200  |      45 |      4500 |       1.02 |               0 |               0    |          0    |                  0    |                      0 |
+| 201-400  |      45 |      9000 |      11.27 |               0 |               0.08 |          0.08 |                  0.69 |                      0 |
+| 401-700  |      45 |     11678 |      59.91 |               0 |               4.04 |          4.04 |                  6.75 |                      0 |
+| 701-end  |      31 |      5185 |      97.24 |               0 |              13.52 |         13.52 |                 13.9  |                      0 |
+
+## Causes of findings by cycle band (charges)
+
+| category     | cause                                                |   1-100 |   101-200 |   201-400 |   401-700 |   701-end |   total |
+|:-------------|:-----------------------------------------------------|--------:|----------:|----------:|----------:|----------:|--------:|
+| insufficient | plateau cut by the voltage limit before confirmation |       0 |         0 |         3 |       222 |       362 |     587 |
+| insufficient | verdict after the voltage limit                      |       0 |         0 |         4 |       250 |       339 |     593 |
+
+## Per cell
+
+|   cell | policy            | flags                                                                               |   charges |   vlim_pct |   deviation |   insufficient |   cut_cycles | top_cause                                            |
+|-------:|:------------------|:------------------------------------------------------------------------------------|----------:|-----------:|------------:|---------------:|-------------:|:-----------------------------------------------------|
+|      0 | 4.8-5.2-5.2-4.16  | nan                                                                                 |       857 |       56.2 |           0 |             17 |           27 | plateau cut by the voltage limit before confirmation |
+|      1 | 3.6-6-5.6-4.755   | nan                                                                                 |       761 |       70.7 |           0 |             47 |           64 | plateau cut by the voltage limit before confirmation |
+|      2 | 3.6-6-5.6-4.755   | anomalous_prediction                                                                |       743 |       51.8 |           0 |             20 |           28 | plateau cut by the voltage limit before confirmation |
+|      3 | 8-4.4-4.4-3.94    | nan                                                                                 |       778 |       27.4 |           0 |             12 |           17 | plateau cut by the voltage limit before confirmation |
+|      4 | 8-6-4.8-3         | nan                                                                                 |       657 |       13.4 |           0 |             12 |           13 | plateau cut by the voltage limit before confirmation |
+|      5 | 4.4-5.6-5.2-4.252 | thermocouple_dropout(block_drop=7.5C)                                               |       914 |       35.8 |           0 |             16 |           12 | verdict after the voltage limit                      |
+|      6 | 8-4.4-4.4-3.94    | nan                                                                                 |       707 |       35.5 |           0 |             20 |           19 | plateau cut by the voltage limit before confirmation |
+|      7 | 8-6-4.8-3         | nan                                                                                 |       530 |       14.5 |           0 |             22 |           11 | verdict after the voltage limit                      |
+|      8 | 4.4-5.6-5.2-4.252 | nan                                                                                 |       678 |       50.1 |           0 |             64 |           26 | verdict after the voltage limit                      |
+|      9 | 8-7-5.2-2.68      | nan                                                                                 |       443 |       64.8 |           0 |             49 |           63 | plateau cut by the voltage limit before confirmation |
+|     10 | 4.8-5.2-5.2-4.16  | nan                                                                                 |       873 |       40.2 |           0 |             46 |           24 | verdict after the voltage limit                      |
+|     11 | 4.8-5.2-5.2-4.16  | nan                                                                                 |       864 |       45.3 |           0 |             48 |           22 | verdict after the voltage limit                      |
+|     12 | 6-5.6-4.4-3.834   | nan                                                                                 |       819 |       33.8 |           0 |             38 |           17 | verdict after the voltage limit                      |
+|     13 | 6-5.6-4.4-3.834   | nan                                                                                 |       772 |       31.6 |           0 |             37 |           17 | verdict after the voltage limit                      |
+|     14 | 8-4.4-4.4-3.94    | nan                                                                                 |       608 |       43.3 |           0 |             50 |           23 | verdict after the voltage limit                      |
+|     15 | 8-4.4-4.4-3.94    | nan                                                                                 |       676 |       36.1 |           0 |             41 |           21 | verdict after the voltage limit                      |
+|     16 | 7-4.8-4.8-3.652   | thermocouple_dropout(block_drop=4.4C)                                               |       910 |       21.5 |           0 |             10 |           19 | plateau cut by the voltage limit before confirmation |
+|     17 | 7-4.8-4.8-3.652   | nan                                                                                 |       828 |       28.6 |           0 |              1 |           18 | plateau cut by the voltage limit before confirmation |
+|     18 | 3.6-6-5.6-4.755   | nan                                                                                 |       907 |       59.3 |           0 |             26 |           31 | plateau cut by the voltage limit before confirmation |
+|     19 | 7-4.8-4.8-3.652   | nan                                                                                 |       992 |       20.8 |           0 |              6 |           20 | plateau cut by the voltage limit before confirmation |
+|     20 | 3.6-6-5.6-4.755   | nan                                                                                 |       748 |       68   |           0 |             29 |           39 | plateau cut by the voltage limit before confirmation |
+|     21 | 4.8-5.2-5.2-4.16  | thermocouple_flat(median_charge_rise<0.5C)                                          |       774 |       43.8 |           0 |             44 |           21 | verdict after the voltage limit                      |
+|     22 | 8-6-4.8-3         | nan                                                                                 |       672 |       14   |           0 |              7 |           14 | plateau cut by the voltage limit before confirmation |
+|     23 | 6-5.6-4.4-3.834   | nan                                                                                 |      1039 |       28.6 |           0 |             15 |           19 | plateau cut by the voltage limit before confirmation |
+|     24 | 4.4-5.6-5.2-4.252 | nan                                                                                 |       989 |       46.3 |           0 |              9 |           17 | plateau cut by the voltage limit before confirmation |
+|     25 | 8-7-5.2-2.68      | nan                                                                                 |       454 |       20.9 |           0 |             19 |           18 | verdict after the voltage limit                      |
+|     26 | 8-7-5.2-2.68      | nan                                                                                 |       477 |       16.4 |           0 |             15 |           17 | verdict after the voltage limit                      |
+|     27 | 8-6-4.8-3         | nan                                                                                 |       501 |       19.6 |           0 |             21 |           14 | plateau cut by the voltage limit before confirmation |
+|     28 | 6-5.6-4.4-3.834   | nan                                                                                 |       829 |       32.6 |           0 |             34 |           19 | verdict after the voltage limit                      |
+|     29 | 5.2-5.2-4.8-4.16  | nan                                                                                 |       888 |       28.3 |           0 |             56 |           21 | verdict after the voltage limit                      |
+|     30 | 3.6-6-5.6-4.755   | nan                                                                                 |       616 |       67   |           0 |            102 |           56 | verdict after the voltage limit                      |
+|     31 | 8-6-4.8-3         | thermocouple_flat(median_charge_rise<0.5C)                                          |       560 |       15.7 |           0 |             21 |           15 | plateau cut by the voltage limit before confirmation |
+|     32 | 7-4.8-4.8-3.652   | nan                                                                                 |       755 |       29.4 |           0 |             35 |           16 | verdict after the voltage limit                      |
+|     33 | 8-7-5.2-2.68      | nan                                                                                 |       506 |       21.5 |           0 |             27 |           21 | verdict after the voltage limit                      |
+|     34 | 5.2-5.2-4.8-4.16  | nan                                                                                 |       892 |       37.7 |           0 |              0 |           18 |                                                      |
+|     35 | 4.8-5.2-5.2-4.16  | nan                                                                                 |      1082 |       43.8 |           0 |              5 |           20 | plateau cut by the voltage limit before confirmation |
+|     36 | 8-7-5.2-2.68      | nan                                                                                 |       600 |       15.8 |           0 |              6 |           17 | plateau cut by the voltage limit before confirmation |
+|     37 | 7-4.8-4.8-3.652   | nan                                                                                 |       864 |       26.6 |           0 |              0 |           18 |                                                      |
+|     38 | 5.2-5.2-4.8-4.16  | arbin_stop;capacity_dip_cycles=1056/1097;thermocouple_flat(median_charge_rise<0.5C) |      1166 |       44.9 |           0 |              0 |           28 |                                                      |
+|     39 | 8-4.4-4.4-3.94    | nan                                                                                 |       739 |       42.9 |           0 |              7 |           22 | plateau cut by the voltage limit before confirmation |
+|     40 | 4.4-5.6-5.2-4.252 | arbin_stop;capacity_dip_cycles=872/909                                              |      1089 |       46.3 |           0 |              0 |           19 |                                                      |
+|     41 | 5.2-5.2-4.8-4.16  | nan                                                                                 |       837 |       38.7 |           0 |             41 |           20 | verdict after the voltage limit                      |
+|     42 | 5.2-5.2-4.8-4.16  | nan                                                                                 |       775 |       40.4 |           0 |             43 |           20 | verdict after the voltage limit                      |
+|     43 | 4.4-5.6-5.2-4.252 | nan                                                                                 |       751 |       49.5 |           0 |             46 |           22 | verdict after the voltage limit                      |
+|     44 | 6-5.6-4.4-3.834   | nan                                                                                 |       943 |       37.4 |           0 |             16 |           18 | plateau cut by the voltage limit before confirmation |
+
+faults 1/45
+faults 2/45
+faults 3/45
+faults 4/45
+faults 5/45
+faults 6/45
+faults 7/45
+faults 8/45
+faults 9/45
+faults 10/45
+faults 11/45
+faults 12/45
+faults 13/45
+faults 14/45
+faults 15/45
+faults 16/45
+faults 17/45
+faults 18/45
+faults 19/45
+faults 20/45
+faults 21/45
+faults 22/45
+faults 23/45
+faults 24/45
+faults 25/45
+faults 26/45
+faults 27/45
+faults 28/45
+faults 29/45
+faults 30/45
+faults 31/45
+faults 32/45
+faults 33/45
+faults 34/45
+faults 35/45
+faults 36/45
+faults 37/45
+faults 38/45
+faults 39/45
+faults 40/45
+faults 41/45
+faults 42/45
+faults 43/45
+faults 44/45
+faults 45/45
+# Fault study on the Attia et al. 2020 batch (experiments/attia_monitor.py)
+
+data: data/processed_attia; cycles (50, 300) (when the cell lives that long); switch points per cell from S1..S3 (default [20.0, 40.0, 60.0]) %; flags (non-default env): paper configuration
+
+Faults (fault_injection.inject_n): F1a/F1b@k level of fast step k x0.92 / x1.08; F2a/F2b@k switch k (step k -> k+1) 5 % early / late; F3@k fast step k skipped (step k-1 level held). Equal adjacent levels are merged first, so a step index refers to the merged plan; a fault with no plateau samples is not applicable.
+PROTO is credited with new (obligation, step) pairs only; QSTATIC and STATIC only when the unedited charge raises no alarm of the same checker.
+
+## Unedited charges (share with an alarm; vlim = voltage-limited fast step)
+
+|   at |   charges |   PROTO |   QSTATIC |   STATIC |      vlim |
+|-----:|----------:|--------:|----------:|---------:|----------:|
+|   50 |        45 |       0 |         0 |        0 | 0         |
+|  300 |        45 |       0 |         0 |        0 | 0.0888889 |
+
+## Detection (share of applicable runs)
+
+|                |   n |   PROTO |   PROTO_expected |   PROTO_conclusive |   PROTO_delay_med_s |   PROTO_delay_max_s |   QSTATIC |   QSTATIC_delay_med_s |   STATIC |
+|:---------------|----:|--------:|-----------------:|-------------------:|--------------------:|--------------------:|----------:|----------------------:|---------:|
+| (50, 'F1a@1')  |  45 |   1     |         1        |           1        |               8.16  |               8.487 |     1     |                 3.768 |    0.778 |
+| (50, 'F1a@2')  |  45 |   1     |         1        |           1        |              10.023 |              35.096 |     1     |                15.026 |    0.556 |
+| (50, 'F1b@1')  |  45 |   1     |         1        |           1        |               8.16  |               8.487 |     1     |                 3.768 |    0.889 |
+| (50, 'F1b@2')  |  45 |   1     |         1        |           1        |              10.03  |              30.11  |     1     |                15.042 |    0.778 |
+| (50, 'F2a@1')  |  45 |   1     |         1        |           1        |              10.023 |              10.05  |     1     |                15.036 |    0     |
+| (50, 'F2a@2')  |  45 |   1     |         1        |           1        |              10.027 |              10.045 |     1     |                15.039 |    0     |
+| (50, 'F2b@1')  |  45 |   1     |         1        |           1        |              25.09  |              55.181 |     1     |                20.037 |    0     |
+| (50, 'F2b@2')  |  45 |   1     |         1        |           1        |              30.048 |              40.129 |     1     |                20.047 |    0     |
+| (50, 'F3@2')   |  45 |   1     |         1        |           1        |              25.09  |              60.196 |     1     |                20.037 |    0     |
+| (50, 'F3@3')   |  45 |   1     |         1        |           1        |              30.048 |              40.129 |     1     |                20.047 |    0     |
+| (300, 'F1a@1') |  45 |   1     |         1        |           1        |               8.259 |               8.581 |     1     |                 3.675 |    0.778 |
+| (300, 'F1a@2') |  45 |   1     |         1        |           1        |              10.019 |              35.138 |     1     |                15.025 |    0.556 |
+| (300, 'F1b@1') |  45 |   1     |         1        |           1        |               8.259 |               8.581 |     1     |                 3.675 |    0.889 |
+| (300, 'F1b@2') |  45 |   1     |         1        |           1        |              10.03  |              30.09  |     1     |                15.043 |    0.778 |
+| (300, 'F2a@1') |  45 |   1     |         1        |           1        |              10.028 |              10.052 |     1     |                15.044 |    0     |
+| (300, 'F2a@2') |  45 |   0.978 |         0.977778 |           0.977778 |              10.025 |              10.048 |     0.978 |                15.035 |    0     |
+| (300, 'F2b@1') |  45 |   1     |         1        |           1        |              25.085 |              55.173 |     1     |                20.039 |    0     |
+| (300, 'F2b@2') |  45 |   1     |         1        |           1        |              30.049 |              40.125 |     1     |                20.058 |    0     |
+| (300, 'F3@2')  |  45 |   1     |         1        |           1        |              25.085 |              59.558 |     1     |                20.039 |    0     |
+| (300, 'F3@3')  |  45 |   1     |         1        |           1        |              30.049 |              40.125 |     1     |                20.058 |    0     |
+
+New obligations by fault (all cycles): {"F1a@1": [["levelConfirmed", 90], ["levelDeclared", 90], ["startInBand", 20], ["switchDeadline", 20], ["tailBeforeCv", 20]], "F1a@2": [["levelConfirmed", 90], ["levelDeclared", 90], ["startInBand", 50], ["switchDeadline", 40], ["tailBeforeCv", 40]], "F1b@1": [["levelConfirmed", 90], ["levelDeclared", 90], ["startInconclusive", 57], ["startInBand", 20], ["switchDeadline", 20], ["tailBeforeCv", 10]], "F1b@2": [["levelConfirmed", 90], ["levelDeclared", 90], ["startInBand", 50], ["switchDeadline", 50], ["startInconclusive", 29], ["tailBeforeCv", 20]], "F2a@1": [["startInBand", 90], ["switchDeadline", 10], ["startInconclusive", 2]], "F2a@2": [["startInBand", 89]], "F2b@1": [["startInBand", 90], ["switchDeadline", 90], ["startInconclusive", 16]], "F2b@2": [["startInBand", 90], ["switchDeadline", 90]], "F3@2": [["levelConfirmed", 90], ["levelDeclared", 90], ["startInBand", 90], ["switchDeadline", 90], ["tailBeforeCv", 90]], "F3@3": [["levelConfirmed", 90], ["levelDeclared", 90], ["startInBand", 90], ["switchDeadline", 90], ["tailBeforeCv", 90]]}
+
+## Runs without a new PROTO finding
+
+|   cell | policy       |   cycle | fault   | base_vlim   | QSTATIC   |
+|-------:|:-------------|--------:|:--------|:------------|:----------|
+|      9 | 8-7-5.2-2.68 |     300 | F2a@2   | True        | False     |
+
+[heavy_gate 17:37:53] released: attia_reg_int rc=0

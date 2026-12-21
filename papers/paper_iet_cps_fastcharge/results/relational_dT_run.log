@@ -1,0 +1,89 @@
+<repo>/papers/paper_iet_cps_fastcharge/experiments/relational.py:97: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(peers, axis=0)
+<repo>/papers/paper_iet_cps_fastcharge/experiments/relational.py:98: RuntimeWarning: All-NaN slice encountered
+  mad = np.nanmedian(np.abs(peers - med), axis=0)
+<repo>/papers/paper_iet_cps_fastcharge/experiments/relational.py:97: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(peers, axis=0)
+<repo>/papers/paper_iet_cps_fastcharge/experiments/relational.py:98: RuntimeWarning: All-NaN slice encountered
+  mad = np.nanmedian(np.abs(peers - med), axis=0)
+# Relational monitoring over replicate cells (exploratory), experiments/relational.py
+
+groups 27 (8 with >= 3 cells), cells 80
+
+## Alarms on the recorded traces (cycles 26-100): cells with an alarm / cells
+
+- PAIR: 30 / 80
+- DEVIANT: 2 / 42
+- SINGLE: 13 / 80
+- PEER_Z: 6 / 42
+
+## Injected drift (all groups; DEVIANT and PEER_Z only in groups >= 3)
+
+|                    |   detected |   delay_median |   alarm_before_onset |   n |
+|:-------------------|-----------:|---------------:|---------------------:|----:|
+| ('DEVIANT', 0.005) |      0.024 |           10   |                0.024 | 252 |
+| ('DEVIANT', 0.01)  |      0.024 |           10   |                0.024 | 252 |
+| ('DEVIANT', 0.02)  |      0.048 |           41.5 |                0.024 | 252 |
+| ('DEVIANT', 0.04)  |      0.425 |           44   |                0.024 | 252 |
+| ('PAIR', 0.005)    |      0.35  |           21   |                0.108 | 480 |
+| ('PAIR', 0.01)     |      0.502 |           21   |                0.108 | 480 |
+| ('PAIR', 0.02)     |      0.654 |           15   |                0.108 | 480 |
+| ('PAIR', 0.04)     |      0.846 |           14   |                0.108 | 480 |
+| ('PEER_Z', 0.005)  |      0.171 |           38   |                0.127 | 252 |
+| ('PEER_Z', 0.01)   |      0.413 |           33.5 |                0.127 | 252 |
+| ('PEER_Z', 0.02)   |      0.687 |           24   |                0.127 | 252 |
+| ('PEER_Z', 0.04)   |      0.817 |           14   |                0.127 | 252 |
+| ('SINGLE', 0.005)  |      0.233 |           25   |                0.021 | 480 |
+| ('SINGLE', 0.01)   |      0.429 |           28.5 |                0.021 | 480 |
+| ('SINGLE', 0.02)   |      0.75  |           24   |                0.021 | 480 |
+| ('SINGLE', 0.04)   |      0.938 |           16   |                0.021 | 480 |
+
+## Injected drift, groups with >= 3 cells only
+
+|                    |   detected |   delay_median |   alarm_before_onset |   n |
+|:-------------------|-----------:|---------------:|---------------------:|----:|
+| ('DEVIANT', 0.005) |      0.024 |           10   |                0.024 | 252 |
+| ('DEVIANT', 0.01)  |      0.024 |           10   |                0.024 | 252 |
+| ('DEVIANT', 0.02)  |      0.048 |           41.5 |                0.024 | 252 |
+| ('DEVIANT', 0.04)  |      0.425 |           44   |                0.024 | 252 |
+| ('PAIR', 0.005)    |      0.175 |           10   |                0.159 | 252 |
+| ('PAIR', 0.01)     |      0.258 |           21   |                0.159 | 252 |
+| ('PAIR', 0.02)     |      0.437 |           32.5 |                0.159 | 252 |
+| ('PAIR', 0.04)     |      0.77  |           27   |                0.159 | 252 |
+| ('PEER_Z', 0.005)  |      0.171 |           38   |                0.127 | 252 |
+| ('PEER_Z', 0.01)   |      0.413 |           33.5 |                0.127 | 252 |
+| ('PEER_Z', 0.02)   |      0.687 |           24   |                0.127 | 252 |
+| ('PEER_Z', 0.04)   |      0.817 |           14   |                0.127 | 252 |
+| ('SINGLE', 0.005)  |      0.087 |           30   |                0.04  | 252 |
+| ('SINGLE', 0.01)   |      0.246 |           39   |                0.04  | 252 |
+| ('SINGLE', 0.02)   |      0.615 |           33   |                0.04  | 252 |
+| ('SINGLE', 0.04)   |      0.893 |           22   |                0.04  | 252 |
+
+## Threshold sweep (false-alarm rate = cells with an alarm on the recorded traces)
+
+| monitor   |   factor |   z_threshold |   false_alarm_cells |   det_s0.005 |   det_s0.01 |   det_s0.02 |   det_s0.04 |
+|:----------|---------:|--------------:|--------------------:|-------------:|------------:|------------:|------------:|
+| PAIR      |      1   |             2 |               0.612 |        0.471 |       0.554 |       0.721 |       0.783 |
+| DEVIANT   |      1   |             2 |               0.048 |        0.024 |       0.032 |       0.175 |       0.627 |
+| SINGLE    |      1   |             2 |               0.375 |        0.358 |       0.592 |       0.85  |       0.952 |
+| PEER_Z    |      1   |             2 |               0.357 |        0.337 |       0.544 |       0.722 |       0.774 |
+| PAIR      |      1.5 |             3 |               0.375 |        0.35  |       0.502 |       0.654 |       0.846 |
+| DEVIANT   |      1.5 |             3 |               0.048 |        0.024 |       0.024 |       0.048 |       0.425 |
+| SINGLE    |      1.5 |             3 |               0.162 |        0.233 |       0.429 |       0.75  |       0.938 |
+| PEER_Z    |      1.5 |             3 |               0.143 |        0.171 |       0.413 |       0.687 |       0.817 |
+| PAIR      |      2   |             4 |               0.162 |        0.244 |       0.371 |       0.529 |       0.767 |
+| DEVIANT   |      2   |             4 |               0.024 |        0.016 |       0.016 |       0.02  |       0.226 |
+| SINGLE    |      2   |             4 |               0.088 |        0.173 |       0.315 |       0.64  |       0.892 |
+| PEER_Z    |      2   |             4 |               0.143 |        0.079 |       0.262 |       0.571 |       0.782 |
+| PAIR      |      3   |             6 |               0.038 |        0.125 |       0.271 |       0.381 |       0.542 |
+| DEVIANT   |      3   |             6 |               0     |        0     |       0     |       0.004 |       0.052 |
+| SINGLE    |      3   |             6 |               0.012 |        0.098 |       0.202 |       0.417 |       0.765 |
+| PEER_Z    |      3   |             6 |               0.119 |        0.044 |       0.127 |       0.417 |       0.714 |
+| PAIR      |      4   |             8 |               0     |        0.025 |       0.162 |       0.329 |       0.438 |
+| DEVIANT   |      4   |             8 |               0     |        0     |       0     |       0     |       0     |
+| SINGLE    |      4   |             8 |               0.012 |        0.031 |       0.138 |       0.321 |       0.619 |
+| PEER_Z    |      4   |             8 |               0.095 |        0.048 |       0.091 |       0.29  |       0.651 |
+| PAIR      |      6   |            12 |               0     |        0     |       0.054 |       0.246 |       0.35  |
+| DEVIANT   |      6   |            12 |               0     |        0     |       0     |       0     |       0     |
+| SINGLE    |      6   |            12 |               0.012 |        0.004 |       0.05  |       0.215 |       0.444 |
+| PEER_Z    |      6   |            12 |               0.071 |        0.044 |       0.071 |       0.159 |       0.448 |

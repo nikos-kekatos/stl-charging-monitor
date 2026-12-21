@@ -1,0 +1,21 @@
+ID,label,q_departure,confidence,cause
+D041,0,,high,follows declaration; taper after limit only
+D042,2,,low,step down at 3.5935 V near limit
+D043,2,,high,current taper after limit reached
+D044,1,24.6,high,step 2 at 4.5C not 5C below limit
+D045,2,,low,drop to 4.55C at limit; 3C within band
+D046,1,44.3,high,step 2 at 4.55C not 5C below limit
+D047,0,,high,follows declaration
+D048,1,24.6,high,step 2 at 4.55C not 5C below limit
+D049,1,27.3,high,step 2 at 4.55C not 4.75C below limit
+D050,1,44.3,high,step 2 at 4.55C not 5C below limit
+D051,2,,high,early switch to 3.6C at limit
+D052,1,19.4,high,step 2 at 4.55C not 4.85C below limit
+D053,1,44.3,high,step 2 at 4.55C not 5C below limit
+D054,1,44.3,high,step 2 at 4.55C not 5C below limit
+D055,0,,high,follows declaration
+D056,1,24.6,high,step 2 at 4.55C not 5C below limit
+D057,1,44.3,high,step 2 at 4.55C not 5C below limit
+D058,2,,high,early switch to 3C at 3.598 V
+D059,3,,high,482 s sampling gap
+D060,1,44.3,high,step 2 at 4.55C not 5C below limit

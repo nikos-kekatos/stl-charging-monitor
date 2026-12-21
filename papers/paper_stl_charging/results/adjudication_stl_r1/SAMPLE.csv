@@ -1,0 +1,61 @@
+ID,rating_batch,dataset,batch,cell,cell_id,cycle,declared,levels,switches,end_fast
+S001,1,attia,2019-01-24,24,,765,"four steps 4.4C-5.6C-5.2C-4.252C over 0-20/20-40/40-60/60-80 %, then 1C to 3.6 V and constant voltage",4.4|5.6|5.2|4.252,20|40|60,80.0
+S002,1,severson,2017-05-12,35,,564,"7C(30%)-3.6C, then 1C to 3.6 V and constant voltage",7|3.6,30,80.0
+S003,1,severson,2018-04-12,36,,809,"5.6C(36%)-4.3C, then 1C to 3.6 V and constant voltage",5.6|4.3,36,80.0
+S004,1,attia,2019-01-24,8,,435,"four steps 4.4C-5.6C-5.2C-4.252C over 0-20/20-40/40-60/60-80 %, then 1C to 3.6 V and constant voltage",4.4|5.6|5.2|4.252,20|40|60,80.0
+S005,1,severson,2017-06-30,31,,457,"5.2C(37%)-4.5C, then 1C to 3.6 V and constant voltage",5.2|4.5,37,80.0
+S006,1,attia,2019-01-24,30,,393,"four steps 3.6C-6C-5.6C-4.755C over 0-20/20-40/40-60/60-80 %, then 1C to 3.6 V and constant voltage",3.6|6|5.6|4.755,20|40|60,80.0
+S007,1,hust,hust,43,6-6,1309,"5C up to 78 %, then 1C to 3.6 V and constant voltage",5,,78.0
+S008,1,hust,hust,57,8-5,1044,"5C up to 78 %, then 1C to 3.6 V and constant voltage",5,,78.0
+S009,1,severson,2018-04-12,26,,810,"5.6C(19%)-4.6C, then 1C to 3.6 V and constant voltage",5.6|4.6,19,80.0
+S010,1,attia,2019-01-24,29,,862,"four steps 5.2C-5.2C-4.8C-4.16C over 0-20/20-40/40-60/60-80 %, then 1C to 3.6 V and constant voltage",5.2|5.2|4.8|4.16,20|40|60,80.0
+S011,1,severson,2018-04-12,13,,709,"5.6C(19%)-4.6C, then 1C to 3.6 V and constant voltage",5.6|4.6,19,80.0
+S012,1,severson,2018-04-12,4,,886,"5.6C(19%)-4.6C, then 1C to 3.6 V and constant voltage",5.6|4.6,19,80.0
+S013,1,severson,2017-05-12,3,,1175,"4C(80%)-4C, then 1C to 3.6 V and constant voltage",4|4,80,80.0
+S014,1,hust,hust,3,1-4,1250,"5C up to 78 %, then 1C to 3.6 V and constant voltage",5,,78.0
+S015,1,severson,2017-06-30,47,,401,"6C(60%)-3C, then 1C to 3.6 V and constant voltage",6|3,60,80.0
+S016,1,hust,hust,31,5-1,1924,"5C up to 78 %, then 1C to 3.6 V and constant voltage",5,,78.0
+S017,1,severson,2017-06-30,12,,101,"4C(31%)-5.5C, then 1C to 3.6 V and constant voltage",4|5.5,31,80.0
+S018,1,severson,2017-06-30,4,,371,"3.6C(22%)-5.5C, then 1C to 3.6 V and constant voltage",3.6|5.5,22,80.0
+S019,1,attia,2019-01-24,43,,663,"four steps 4.4C-5.6C-5.2C-4.252C over 0-20/20-40/40-60/60-80 %, then 1C to 3.6 V and constant voltage",4.4|5.6|5.2|4.252,20|40|60,80.0
+S020,1,attia,2019-01-24,0,,720,"four steps 4.8C-5.2C-5.2C-4.16C over 0-20/20-40/40-60/60-80 %, then 1C to 3.6 V and constant voltage",4.8|5.2|5.2|4.16,20|40|60,80.0
+S021,2,severson,2017-06-30,6,,487,"3.6C(30%)-6C, then 1C to 3.6 V and constant voltage",3.6|6,30,80.0
+S022,2,severson,2018-04-12,36,,711,"5.6C(36%)-4.3C, then 1C to 3.6 V and constant voltage",5.6|4.3,36,80.0
+S023,2,hust,hust,31,5-1,2397,"5C up to 78 %, then 1C to 3.6 V and constant voltage",5,,78.0
+S024,2,severson,2017-06-30,12,,278,"4C(31%)-5.5C, then 1C to 3.6 V and constant voltage",4|5.5,31,80.0
+S025,2,hust,hust,2,1-3,1450,"5C up to 78 %, then 1C to 3.6 V and constant voltage",5,,78.0
+S026,2,severson,2018-04-12,27,,616,"5.6C(36%)-4.3C, then 1C to 3.6 V and constant voltage",5.6|4.3,36,80.0
+S027,2,severson,2017-05-12,34,,605,"7C(30%)-3.6C, then 1C to 3.6 V and constant voltage",7|3.6,30,80.0
+S028,2,hust,hust,1,1-2,2122,"5C up to 78 %, then 1C to 3.6 V and constant voltage",5,,78.0
+S029,2,hust,hust,68,9-8,2236,"5C up to 78 %, then 1C to 3.6 V and constant voltage",5,,78.0
+S030,2,attia,2019-01-24,14,,567,"four steps 8C-4.4C-4.4C-3.94C over 0-20/20-40/40-60/60-80 %, then 1C to 3.6 V and constant voltage",8|4.4|4.4|3.94,20|40|60,80.0
+S031,2,severson,2017-06-30,10,,208,"3.6C(9%)-5C, then 1C to 3.6 V and constant voltage",3.6|5,9,80.0
+S032,2,severson,2018-04-12,21,,425,"3.7C(31%)-5.9C, then 1C to 3.6 V and constant voltage",3.7|5.9,31,80.0
+S033,2,severson,2018-04-12,13,,701,"5.6C(19%)-4.6C, then 1C to 3.6 V and constant voltage",5.6|4.6,19,80.0
+S034,2,severson,2018-04-12,28,,279,"3.7C(31%)-5.9C, then 1C to 3.6 V and constant voltage",3.7|5.9,31,80.0
+S035,2,attia,2019-01-24,4,,629,"four steps 8C-6C-4.8C-3C over 0-20/20-40/40-60/60-80 %, then 1C to 3.6 V and constant voltage",8|6|4.8|3,20|40|60,80.0
+S036,2,severson,2017-06-30,32,,336,"5.2C(50%)-4.25C, then 1C to 3.6 V and constant voltage",5.2|4.25,50,80.0
+S037,2,severson,2017-06-30,12,,126,"4C(31%)-5.5C, then 1C to 3.6 V and constant voltage",4|5.5,31,80.0
+S038,2,severson,2018-04-12,41,,503,"5.6C(36%)-4.3C, then 1C to 3.6 V and constant voltage",5.6|4.3,36,80.0
+S039,2,attia,2019-01-24,0,,760,"four steps 4.8C-5.2C-5.2C-4.16C over 0-20/20-40/40-60/60-80 %, then 1C to 3.6 V and constant voltage",4.8|5.2|5.2|4.16,20|40|60,80.0
+S040,2,hust,hust,73,10-5,1875,"5C up to 78 %, then 1C to 3.6 V and constant voltage",5,,78.0
+S041,3,hust,hust,1,1-2,1420,"5C up to 78 %, then 1C to 3.6 V and constant voltage",5,,78.0
+S042,3,hust,hust,42,6-5,1149,"5C up to 78 %, then 1C to 3.6 V and constant voltage",5,,78.0
+S043,3,attia,2019-01-24,15,,645,"four steps 8C-4.4C-4.4C-3.94C over 0-20/20-40/40-60/60-80 %, then 1C to 3.6 V and constant voltage",8|4.4|4.4|3.94,20|40|60,80.0
+S044,3,severson,2018-04-12,5,,583,"5.6C(36%)-4.3C, then 1C to 3.6 V and constant voltage",5.6|4.3,36,80.0
+S045,3,severson,2017-06-30,3,,350,"2C(7%)-5.5C, then 1C to 3.6 V and constant voltage",2|5.5,7,80.0
+S046,3,severson,2017-06-30,47,,683,"6C(60%)-3C, then 1C to 3.6 V and constant voltage",6|3,60,80.0
+S047,3,attia,2019-01-24,38,,1006,"four steps 5.2C-5.2C-4.8C-4.16C over 0-20/20-40/40-60/60-80 %, then 1C to 3.6 V and constant voltage",5.2|5.2|4.8|4.16,20|40|60,80.0
+S048,3,attia,2019-01-24,0,,557,"four steps 4.8C-5.2C-5.2C-4.16C over 0-20/20-40/40-60/60-80 %, then 1C to 3.6 V and constant voltage",4.8|5.2|5.2|4.16,20|40|60,80.0
+S049,3,severson,2018-04-12,1,,926,"5.3C(54%)-4C, then 1C to 3.6 V and constant voltage",5.3|4,54,80.0
+S050,3,hust,hust,1,1-2,2132,"5C up to 78 %, then 1C to 3.6 V and constant voltage",5,,78.0
+S051,3,hust,hust,54,8-2,1695,"5C up to 78 %, then 1C to 3.6 V and constant voltage",5,,78.0
+S052,3,attia,2019-01-24,16,,844,"four steps 7C-4.8C-4.8C-3.652C over 0-20/20-40/40-60/60-80 %, then 1C to 3.6 V and constant voltage",7|4.8|4.8|3.652,20|40|60,80.0
+S053,3,attia,2019-01-24,19,,918,"four steps 7C-4.8C-4.8C-3.652C over 0-20/20-40/40-60/60-80 %, then 1C to 3.6 V and constant voltage",7|4.8|4.8|3.652,20|40|60,80.0
+S054,3,hust,hust,60,8-8,1415,"5C up to 78 %, then 1C to 3.6 V and constant voltage",5,,78.0
+S055,3,severson,2018-04-12,18,,1009,"5.6C(19%)-4.6C, then 1C to 3.6 V and constant voltage",5.6|4.6,19,80.0
+S056,3,severson,2017-06-30,39,,317,"5.6C(58%)-3.5C, then 1C to 3.6 V and constant voltage",5.6|3.5,58,80.0
+S057,3,severson,2017-05-12,23,,857,"6C(30%)-3.6C, then 1C to 3.6 V and constant voltage",6|3.6,30,80.0
+S058,3,attia,2019-01-24,35,,848,"four steps 4.8C-5.2C-5.2C-4.16C over 0-20/20-40/40-60/60-80 %, then 1C to 3.6 V and constant voltage",4.8|5.2|5.2|4.16,20|40|60,80.0
+S059,3,hust,hust,43,6-6,2256,"5C up to 78 %, then 1C to 3.6 V and constant voltage",5,,78.0
+S060,3,severson,2017-06-30,46,,285,"6C(52%)-3.5C, then 1C to 3.6 V and constant voltage",6|3.5,52,80.0

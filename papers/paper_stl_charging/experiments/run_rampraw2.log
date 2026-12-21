@@ -1,0 +1,4 @@
+[heavy_gate 10:52:25] waiting: swap free 844MB < 1000MB with memfree 43%; 
+[heavy_gate 10:53:25] waiting: swap free 860MB < 1000MB with memfree 44%; 
+[heavy_gate 10:54:25] acquired slot(s) 1 for: rampraw2 (try 1)
+[heavy_gate 10:57:20] released: rampraw2 rc=1

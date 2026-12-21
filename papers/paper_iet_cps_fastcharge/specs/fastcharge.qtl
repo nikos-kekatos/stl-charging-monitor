@@ -1,0 +1,70 @@
+// fastcharge.qtl.in -- DejaVu 2.1 property library for fast-charging safety envelopes.
+// Template: upper-case placeholders between at-signs are filled from specs/thresholds.json by
+// experiments/render_spec.py. Thresholds are fixed before the full monitoring run
+// (PROPERTIES.md, "Threshold rule"). Property names are camelCase because DejaVu
+// truncates names at an underscore (../paper_abstraction/dejavu/README.md, defect 4).
+//
+// Trace: one timed log per cell (file name contains ".timed."), time unit = 1 s since
+// the start of the cell's first cycle. Integer payloads only:
+//   currents in centi-C (360 = 3.6C), voltages in mV, temperatures in 0.1 degC.
+//
+// Event vocabulary (produced by experiments/abstract_events.py):
+//   cycle(n)          cycle n starts
+//   step(k,c)         charge step k (1-based) starts at constant current c (centi-C);
+//                     the final 1C step of the CC-CV tail is also a step
+//   stepend(k,w)      step k ends; w = "soc" (planned SOC target), "vlim" (voltage limit)
+//   vlim(k)           terminal voltage first reaches V_max during step k
+//   rest              current falls to |I| < 2 centi-C inside a charge
+//   relax(dv)         end of that rest; dv = voltage drop over the rest (mV)
+//   cv                constant-voltage phase at V_max begins
+//   chend             charge ends (discharge begins)
+//   heaton / heatoff  smoothed dT/dt rises above / falls below 5 (0.1 degC/min)
+//   thot / tcool      T rises above / falls below the chamber band (330, 0.1 degC)
+//   tover             T exceeds the cell's absolute charge limit
+
+pred chargeStart = exists c . step(1,c)
+pred cycleStart = exists n . cycle(n)
+pred inStep(k) = @ [ (exists c . step(k,c)), (exists w . stepend(k,w)) )
+
+// ---- Electrical --------------------------------------------------------------
+
+// E1. A fast step (> 1C) must end on its SOC target, not on the voltage limit.
+prop fastStepNotVoltageLimited :
+  Forall k . vlim(k) -> ! (exists c . (@ [step(k,c), (exists w . stepend(k,w)))) & c > 100)
+
+// E2. Charge current is non-increasing across the steps of one charge
+//     (Severson/Attia protocol family: C1, C2, then 1C CC-CV).
+prop currentNonIncreasing :
+  Forall k . Forall c . step(k,c) ->
+    ! (@ ((! cycleStart) S (exists j . exists d . step(j,d) & d < c)))
+
+// E3. A rest inside a charge occurs only directly after a step ended
+//     (an unplanned pause inside a step is a violation).
+prop restOnlyAtStepBoundary :
+  rest -> @ (exists k . exists w . stepend(k,w))
+
+// E4. The constant-voltage tail ends within 900 time units of its start.
+//     Checked when the charge ends (cv occurs once per charge, before chend).
+prop cvDurationBounded :
+  chend -> P[<=900] cv
+
+// ---- Thermal -----------------------------------------------------------------
+
+// T1. Heating faster than 5 (0.1 degC/min) lasts at most 300 time units.
+//     heaton/heatoff alternate, so the latest heaton is the one this heatoff closes.
+prop sustainedHeatingBounded :
+  heatoff -> P[<=300] heaton
+
+// T2. A charge starts only when the cell is back inside the chamber band.
+prop chargeStartsCool :
+  chargeStart -> (! (@ [thot, tcool)))
+
+// T3. Absolute temperature limit (conformance; expected never violated in this data).
+prop tempBelowLimit :
+  ! tover
+
+// ---- Electrochemical proxy -----------------------------------------------------
+
+// C1. The voltage drop over the rest after the fast steps is at most 150 mV.
+prop relaxationBounded :
+  Forall dv . relax(dv) -> dv <= 150

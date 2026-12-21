@@ -1,0 +1,68 @@
+ID,label,q_departure,confidence,cause
+R000,2,,high,early switch and tapers all at 3.6 V
+R001,2,,high,early switch and taper at 3.6 V
+R002,2,,high,early switch and taper at 3.6 V
+R003,2,,high,early switch at 3.5998 V
+R004,1,69.1,low,slow current ramp after pause with V 3.50 below band
+R005,2,,low,taper and pause at 3.6 V
+R006,2,,high,early switch at 3.6 V and taper
+R007,2,,high,step and taper at limit
+R008,3,,high,404 s gap with throughput jump
+R009,2,,high,steps and pause at limit
+R010,2,,high,early switch at 3.5998 V
+R011,2,,high,step down and taper at limit
+R012,2,,high,step down and taper at limit
+R013,2,,low,taper from 23 percent at limit then early end
+R014,2,,high,early switch at 3.6 V
+R015,2,,high,slight decline and switch at limit
+R016,2,,high,step down and taper at limit
+R017,2,,high,taper and decline at limit
+R018,2,,high,taper from 47 percent at limit
+R019,2,,high,taper and switch at limit
+R020,2,,high,taper at limit and pause
+R021,2,,high,step down and taper at limit
+R022,2,,high,pause and taper at limit
+R023,2,,high,early switch at 3.6 V
+R024,2,,high,early switch at 3.6006 V
+R025,2,,high,early switch and taper at limit
+R026,2,,high,step down at limit then in-band switch
+R027,2,,high,early switch at 3.6 V
+R028,2,,high,step down at limit near 80 percent
+R029,2,,high,pause and taper at limit
+R030,2,,high,early switch at 3.6 V
+R031,2,,high,taper and late switch at limit
+R032,2,,high,early switch at 3.6001 V
+R033,2,,high,early switch at 3.6 V
+R034,2,,low,step and taper at limit ends before 80 percent
+R035,2,,high,taper and pause at limit
+R036,2,,high,pause and taper at limit
+R037,2,,high,step down at limit and in-band switch
+R038,2,,high,taper and pause at limit
+R039,1,19.4,high,4.55C level below band at V 3.54
+R040,2,,high,early switch at 3.6 V
+R041,3,,high,521 s gap with throughput jump
+R042,2,,high,early switch at 3.6 V
+R043,2,,high,early switch at 3.6 V and taper
+R044,2,,high,early switch at 3.6 V
+R045,2,,high,taper and switch at limit
+R046,2,,high,early switch and taper at limit
+R047,2,,low,step and taper at limit ends before 80 percent
+R048,2,,high,early switch at 3.6 V
+R049,2,,high,early switch at 3.6 V
+R050,2,,high,early switch at 3.6001 V
+R051,2,,high,early switch and taper at limit
+R052,2,,high,step down and taper at limit
+R053,1,69.1,low,slow current ramp after pause with V 3.52 below band
+R054,2,,high,early switch at 3.6 V
+R055,2,,high,early switch and taper at limit
+R056,2,,high,pause and step down at 3.6 V
+R057,2,,low,pause and taper at limit ends before 80 percent
+R058,2,,high,early switch at 3.6 V
+R059,3,,high,505 s gap with throughput jump
+R060,2,,high,pause and taper below 6C at limit
+R061,2,,high,early switch at 3.6 V
+R062,2,,high,pause and taper at limit
+R063,2,,high,early switch at 3.6 V
+R064,3,,high,364 s gap with throughput jump
+R065,2,,high,step down and pause at limit
+R066,2,,high,pause and step down at 3.6 V

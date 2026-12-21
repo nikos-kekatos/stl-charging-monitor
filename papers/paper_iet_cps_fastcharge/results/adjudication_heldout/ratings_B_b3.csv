@@ -1,0 +1,40 @@
+ID,label,q_departure,confidence,cause
+H082,0,,high,follows declaration
+H083,0,,low,follows declaration
+H084,2,,high,taper at 3.6 V from 73.7 percent
+H085,2,,high,taper and late switches all at 3.6 V
+H086,0,,high,follows declaration
+H087,0,,high,follows declaration
+H088,0,,high,follows declaration
+H089,0,,high,follows declaration
+H090,0,,high,follows declaration
+H091,0,,high,follows declaration
+H092,0,,high,follows declaration
+H093,2,,high,early switch to 1C at 75.7 at limit
+H094,0,,high,follows declaration
+H095,2,,high,taper and late switches at 3.6 V
+H096,0,,high,follows declaration
+H097,0,,high,follows declaration
+H098,0,,low,follows declaration
+H099,0,,high,follows declaration
+H100,0,,high,follows declaration
+H101,2,,high,taper and late end switch at 3.6 V
+H102,2,,low,slight taper and late switch at 3.6 V
+H103,0,,high,follows declaration
+H104,2,,low,slight taper and late switch at 3.6 V
+H105,0,,high,follows declaration
+H106,2,,high,early switch to 1C at 74.4 at limit
+H107,2,,high,early switch to 1C at 75.7 at limit
+H108,0,,high,follows declaration
+H109,0,,high,follows declaration
+H110,0,,high,follows declaration
+H111,0,,high,follows declaration
+H112,0,,high,follows declaration
+H113,2,,high,taper from 68.9 at 3.6 V no 1C step
+H114,0,,high,follows declaration
+H115,2,,high,early switch to 1C at 71.1 at limit
+H116,0,,high,follows declaration
+H117,2,,high,taper and late switches at 3.6 V
+H118,0,,high,follows declaration
+H119,0,,high,follows declaration
+H120,0,,high,follows declaration

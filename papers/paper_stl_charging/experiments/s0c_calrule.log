@@ -1,0 +1,49 @@
+[heavy_gate 20:07:43] waiting: memfree 39% < 45%; 
+[heavy_gate 20:08:43] waiting: memfree 37% < 45%; 
+[heavy_gate 20:09:43] waiting: memfree 34% < 45%; 
+[heavy_gate 20:10:44] waiting: memfree 33% < 45%; 
+[heavy_gate 20:11:44] waiting: swap free 581MB < 1000MB with memfree 29%; memfree 29% < 45%; 
+[heavy_gate 20:12:44] waiting: swap free 634MB < 1000MB with memfree 33%; memfree 33% < 45%; 
+[heavy_gate 20:13:45] waiting: swap free 854MB < 1000MB with memfree 33%; memfree 33% < 45%; 
+[heavy_gate 20:14:45] waiting: swap free 605MB < 1000MB with memfree 38%; memfree 38% < 45%; 
+[heavy_gate 20:15:45] waiting: swap free 757MB < 1000MB with memfree 35%; memfree 35% < 45%; 
+[heavy_gate 20:16:45] waiting: swap free 915MB < 1000MB with memfree 34%; memfree 34% < 45%; 
+[heavy_gate 20:17:45] waiting: swap free 995MB < 1000MB with memfree 31%; memfree 31% < 45%; 
+[heavy_gate 20:18:46] waiting: memfree 31% < 45%; 
+[heavy_gate 20:19:46] waiting: swap free 949MB < 1000MB with memfree 33%; memfree 33% < 45%; 
+[heavy_gate 20:20:46] waiting: swap free 694MB < 1000MB with memfree 32%; memfree 32% < 45%; 
+[heavy_gate 20:21:46] waiting: memfree 31% < 45%; 
+[heavy_gate 20:22:47] waiting: swap free 427MB < 1000MB with memfree 36%; memfree 36% < 45%; 
+[heavy_gate 20:23:47] waiting: swap free 764MB < 1000MB with memfree 34%; memfree 34% < 45%; 
+[heavy_gate 20:24:47] waiting: swap free 647MB < 1000MB with memfree 35%; memfree 35% < 45%; 
+[heavy_gate 20:25:47] waiting: swap free 703MB < 1000MB with memfree 34%; memfree 34% < 45%; 
+[heavy_gate 20:26:47] waiting: swap free 655MB < 1000MB with memfree 33%; memfree 33% < 45%; 
+[heavy_gate 20:27:48] waiting: swap free 881MB < 1000MB with memfree 30%; memfree 30% < 45%; 
+[heavy_gate 20:28:48] waiting: swap free 903MB < 1000MB with memfree 35%; memfree 35% < 45%; 
+[heavy_gate 20:29:48] waiting: memfree 36% < 45%; 
+[heavy_gate 20:30:48] waiting: memfree 30% < 45%; 
+[heavy_gate 20:31:48] waiting: swap free 755MB < 1000MB with memfree 30%; memfree 30% < 45%; 
+[heavy_gate 20:32:49] waiting: swap free 950MB < 1000MB with memfree 41%; memfree 41% < 45%; 
+[heavy_gate 20:33:49] waiting: swap free 797MB < 1000MB with memfree 44%; 
+[heavy_gate 20:34:49] waiting: swap free 965MB < 1000MB with memfree 43%; 
+[heavy_gate 20:35:49] waiting: memfree 43% < 45%; 
+[heavy_gate 20:36:49] waiting: memfree 42% < 45%; 
+[heavy_gate 20:37:49] waiting: memfree 40% < 45%; 
+[heavy_gate 20:38:49] waiting: memfree 42% < 45%; 
+[heavy_gate 20:39:49] waiting: memfree 41% < 45%; 
+[heavy_gate 20:40:49] waiting: memfree 42% < 45%; 
+[heavy_gate 20:41:50] waiting: memfree 36% < 45%; 
+[heavy_gate 20:42:50] waiting: memfree 37% < 45%; 
+[heavy_gate 20:43:50] waiting: memfree 40% < 45%; 
+[heavy_gate 20:44:50] waiting: memfree 35% < 45%; 
+[heavy_gate 20:45:50] acquired slot(s) 2 for: s0c_calrule2 (try 1)
+# S0c: per-cycler calibration rule for V_S and T_R (experiments/s0c_calrule.py; steelman r1 MAJOR 5)
+
+Rule: V_S = floor(q_0.01% of the constant-voltage grid voltage, to 0.1 mV) - 0.1 mV; T_R = round(q_99% of the raw sampling interval in the fast steps) + 1 s (first version with ceil reported in the last column); cycles 1-25 of every cell of the dataset. Frozen constants: V_S = 3.5995 V, T_R = 6 s. Sensitivity analysis only.
+
+|          |   n_vcv |   V_cv_q0.01 |   V_cv_q1 |   V_cv_q50 |   n_dt |   dt_fast_q50 |   dt_fast_q99 |   dt_fast_max |    V_S |   T_R |   T_R_first_version_ceil |
+|:---------|--------:|-------------:|----------:|-----------:|-------:|--------------:|--------------:|--------------:|-------:|------:|-------------------------:|
+| severson |  944831 |      3.59961 |   3.59978 |    3.60007 | 781969 |         1.111 |         5.028 |         5.045 | 3.5995 |     6 |                        7 |
+| attia    |  331117 |      3.59978 |   3.59988 |    3.6     | 230933 |         4.965 |         5.03  |         5.042 | 3.5996 |     6 |                        7 |
+| hust     |  464197 |      3.5977  |   3.598   |    3.5993  | 217458 |         5     |         5     |         5     | 3.5976 |     6 |                        6 |
+[heavy_gate 20:46:36] released: s0c_calrule2 rc=0

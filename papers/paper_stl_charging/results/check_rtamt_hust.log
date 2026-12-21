@@ -1,0 +1,124 @@
+[heavy_gate 16:55:34] waiting: swap free 888MB < 1000MB with memfree 32%; 
+[heavy_gate 16:56:34] waiting: swap free 992MB < 1000MB with memfree 44%; 
+[heavy_gate 16:57:34] waiting: memfree 36% < 45%; 
+[heavy_gate 16:58:34] waiting: swap free 819MB < 1000MB with memfree 35%; memfree 35% < 45%; 
+[heavy_gate 16:59:35] waiting: swap free 614MB < 1000MB with memfree 40%; memfree 40% < 45%; 
+[heavy_gate 17:00:35] waiting: swap free 630MB < 1000MB with memfree 37%; memfree 37% < 45%; 
+[heavy_gate 17:01:35] waiting: swap free 654MB < 1000MB with memfree 41%; 
+[heavy_gate 17:02:35] waiting: swap free 654MB < 1000MB with memfree 37%; 
+[heavy_gate 17:03:35] waiting: swap free 670MB < 1000MB with memfree 37%; 
+[heavy_gate 17:04:35] waiting: swap free 686MB < 1000MB with memfree 38%; 
+[heavy_gate 17:05:35] waiting: swap free 415MB < 1000MB with memfree 37%; 
+[heavy_gate 17:06:35] waiting: memfree 44% < 45%; 
+[heavy_gate 17:07:35] waiting: all 4 slots busy (held 4); memfree 36% < 45%; 
+[heavy_gate 17:08:35] waiting: all 4 slots busy (held 4); memfree 35% < 45%; 
+[heavy_gate 17:09:36] waiting: memfree 38% < 45%; 
+[heavy_gate 17:10:36] waiting: memfree 37% < 45%; 
+[heavy_gate 17:11:36] waiting: memfree 37% < 45%; 
+[heavy_gate 17:12:36] waiting: memfree 39% < 45%; 
+[heavy_gate 17:13:36] waiting: memfree 43% < 45%; 
+[heavy_gate 17:14:36] waiting: memfree 44% < 45%; 
+[heavy_gate 17:15:36] waiting: memfree 43% < 45%; 
+[heavy_gate 17:16:36] acquired slot(s) 4 for: rtamt_hust (try 1)
+module <repo>/papers/paper_stl_charging/experiments/stl_monitor.py md5 3a4ef7f88fe30acec0625717bea7929b
+hust/0/50 5C(78%)-1C none steps 1 sat 1s
+hust/0/50 5C(78%)-1C F1a steps 1 viol 2s
+hust/0/50 5C(78%)-1C F9 steps 1 viol 3s
+hust/0/50 5C(78%)-1C F2a steps 1 viol 3s
+hust/0/50 5C(78%)-1C F2a20 steps 1 viol 4s
+hust/0/300 5C(78%)-1C none steps 1 sat 5s
+hust/0/708 5C(78%)-1C none steps 1 sat 6s
+hust/0/1504 5C(78%)-1C none steps 1 sat 7s
+hust/12/50 5C(78%)-1C none steps 1 inc 8s
+hust/12/50 5C(78%)-1C F1a steps 1 viol 9s
+hust/12/50 5C(78%)-1C F9 steps 1 viol 10s
+hust/12/50 5C(78%)-1C F2a steps 1 viol 10s
+hust/12/50 5C(78%)-1C F2a20 steps 1 viol 11s
+hust/12/300 5C(78%)-1C none steps 1 inc 12s
+hust/12/1148 5C(78%)-1C none steps 1 inc 13s
+hust/12/1572 5C(78%)-1C none steps 1 inc 13s
+hust/40/50 5C(78%)-1C none steps 1 sat 14s
+hust/40/50 5C(78%)-1C F1a steps 1 viol 15s
+hust/40/50 5C(78%)-1C F9 steps 1 viol 16s
+hust/40/50 5C(78%)-1C F2a steps 1 viol 17s
+hust/40/50 5C(78%)-1C F2a20 steps 1 viol 18s
+hust/40/300 5C(78%)-1C none steps 1 inc 19s
+hust/40/1193 5C(78%)-1C none steps 1 sat 19s
+hust/40/1804 5C(78%)-1C none steps 1 sat 20s
+hust/76/50 5C(78%)-1C none steps 1 inc 20s
+hust/76/50 5C(78%)-1C F1a steps 1 viol 21s
+hust/76/50 5C(78%)-1C F9 steps 1 viol 22s
+hust/76/50 5C(78%)-1C F2a steps 1 viol 23s
+hust/76/50 5C(78%)-1C F2a20 steps 1 viol 24s
+hust/76/300 5C(78%)-1C none steps 1 inc 24s
+hust/76/845 5C(78%)-1C none steps 1 inc 25s
+hust/76/1400 5C(78%)-1C none steps 1 inc 26s
+charges 32 verdicts {('hold', 'sat'): 5, ('adv', 'sat'): 7, ('hold', 'viol'): 20, ('adv', 'viol'): 16, ('hold', 'inc'): 7, ('adv', 'inc'): 9}
+  G                            32/32
+  Lminus                       32/32
+  Lplus                        32/32
+  adv.nom.A                    32/32
+  adv.nom.end                  32/32
+  adv.nom.lev.first            32/32
+  adv.nom.lev.rho              32/32
+  adv.nom.mon.first            32/32
+  adv.nom.mon.rho              32/32
+  adv.nom.s                    32/32
+  adv.nom.up.first             32/32
+  adv.nom.up.rho               32/32
+  adv.nom.volt.first           32/32
+  adv.nom.volt.rho             32/32
+  adv.sat.A                    32/32
+  adv.sat.end                  32/32
+  adv.sat.lev.first            32/32
+  adv.sat.lev.rho              32/32
+  adv.sat.mon.first            32/32
+  adv.sat.mon.rho              32/32
+  adv.sat.s                    32/32
+  adv.sat.up.first             32/32
+  adv.sat.up.rho               32/32
+  adv.sat.volt.first           32/32
+  adv.sat.volt.rho             32/32
+  adv.verdict                  32/32
+  adv.viol.A                   32/32
+  adv.viol.end                 32/32
+  adv.viol.lev.first           32/32
+  adv.viol.lev.rho             32/32
+  adv.viol.mon.first           32/32
+  adv.viol.mon.rho             32/32
+  adv.viol.s                   32/32
+  adv.viol.up.first            32/32
+  adv.viol.up.rho              32/32
+  adv.viol.volt.first          32/32
+  adv.viol.volt.rho            32/32
+  evidence                     32/32
+  hold.nom.end                 32/32
+  hold.nom.lev.first           32/32
+  hold.nom.lev.rho             32/32
+  hold.nom.mon.first           32/32
+  hold.nom.mon.rho             32/32
+  hold.nom.up.first            32/32
+  hold.nom.up.rho              32/32
+  hold.nom.volt.first          32/32
+  hold.nom.volt.rho            32/32
+  hold.sat.end                 32/32
+  hold.sat.lev.first           32/32
+  hold.sat.lev.rho             32/32
+  hold.sat.mon.first           32/32
+  hold.sat.mon.rho             32/32
+  hold.sat.up.first            32/32
+  hold.sat.up.rho              32/32
+  hold.sat.volt.first          32/32
+  hold.sat.volt.rho            32/32
+  hold.verdict                 32/32
+  hold.viol.end                32/32
+  hold.viol.lev.first          32/32
+  hold.viol.lev.rho            32/32
+  hold.viol.mon.first          32/32
+  hold.viol.mon.rho            32/32
+  hold.viol.up.first           32/32
+  hold.viol.up.rho             32/32
+  hold.viol.volt.first         32/32
+  hold.viol.volt.rho           32/32
+TOTAL 2112/2112
+[heavy_gate 17:17:02] released: rtamt_hust rc=0

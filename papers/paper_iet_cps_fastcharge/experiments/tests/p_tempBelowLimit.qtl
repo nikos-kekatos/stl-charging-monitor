@@ -1,0 +1,6 @@
+pred chargeStart = exists c . step(1,c)
+pred cycleStart = exists n . cycle(n)
+pred inStep(k) = @ [ (exists c . step(k,c)), (exists w . stepend(k,w)) )
+
+prop tempBelowLimit :
+  ! tover

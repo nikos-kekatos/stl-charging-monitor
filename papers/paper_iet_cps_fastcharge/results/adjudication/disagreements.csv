@@ -1,0 +1,13 @@
+ID,label_A,q_departure_A,confidence_A,cause_A,label_B,q_departure_B,confidence_B,cause_B
+R025,1,82.0,low,1C switch late at 83.2% with current near 1.9C,2,,high,early switch and taper at limit
+R028,0,,high,follows declaration with final CV at limit,2,,high,step down at limit near 80 percent
+R031,1,82.0,low,1C switch late at 83.2% with current near 2.4C,2,,high,taper and late switch at limit
+R035,1,82.0,low,1C switch late at 82.3% with current near 4.3C,2,,high,taper and pause at limit
+R038,1,82.0,low,1C switch late at 82.4% with current near 2.8C,2,,high,taper and pause at limit
+R043,1,82.0,low,1C switch late at 82.4% with current near 2.4C,2,,high,early switch at 3.6 V and taper
+R045,1,82.0,low,1C switch late at 83.3% with current near 1.5C,2,,high,taper and switch at limit
+R053,2,,low,slow ramp after switch reaches 3.598 V by band end,1,69.1,low,slow current ramp after pause with V 3.52 below band
+R075,1,79.8,high,resumed below 1C at 3.55 V then overshoot 3.626 V,2,,low,early step-down at limit; truncated end after limit
+R089,2,,high,4.55C plateau begins at 3.600 V then taper,3,,low,300 s log pause at 80 percent; earlier step at limit
+R121,1,64.6,high,C2 ramps below 3C at 3.51 V; overshoot 3.624 V,2,,low,taper from limit; slow ramp inside switching band
+R140,2,,high,taper of 6C step after voltage reaches limit,3,,low,29000 s log gap in rest at 80%; rest taper protective

@@ -1,0 +1,21 @@
+ID,label,q_departure,confidence,cause
+S041,2,,high,cut or taper only at 3.6 V limit
+S042,2,,high,cut or taper only at 3.6 V limit
+S043,2,,high,cut or taper only at 3.6 V limit
+S044,2,,high,cut or taper only at 3.6 V limit
+S045,2,,low,taper at limit then long rest and truncated at 77 percent
+S046,2,,low,taper at limit then 300 s rest before 1C
+S047,2,,high,cut or taper only at 3.6 V limit
+S048,2,,high,cut or taper only at 3.6 V limit
+S049,2,,high,cut or taper only at 3.6 V limit
+S050,2,,high,cut or taper only at 3.6 V limit
+S051,2,,high,cut or taper only at 3.6 V limit
+S052,2,,high,cut or taper only at 3.6 V limit
+S053,2,,high,cut or taper only at 3.6 V limit
+S054,2,,high,cut or taper only at 3.6 V limit
+S055,2,,high,cut or taper only at 3.6 V limit
+S056,2,,high,cut or taper only at 3.6 V limit
+S057,2,,high,cut or taper only at 3.6 V limit
+S058,2,,high,cut or taper only at 3.6 V limit
+S059,2,,high,cut or taper only at 3.6 V limit
+S060,2,,high,cut or taper only at 3.6 V limit

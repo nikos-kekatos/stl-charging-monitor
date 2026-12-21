@@ -1,0 +1,49 @@
+{
+ "cycles": 8802,
+ "cells": 106,
+ "seconds_julia": 436.8123068809509,
+ "verdict_vs_observed": {
+  "false": {
+   "excluded": 4787,
+   "possible": 2874,
+   "unavoidable": 0
+  },
+  "true": {
+   "excluded": 0,
+   "possible": 850,
+   "unavoidable": 291
+  }
+ },
+ "excluded_but_observed": [],
+ "unavoidable_precision": 1.0,
+ "auc_margin": 0.9751227548708696,
+ "auc_margin_cell_bootstrap": [
+  0.9340849635355419,
+  0.9981632542632065
+ ],
+ "reach_alarm": {
+  "tp": 1141,
+  "fp": 2874,
+  "fn": 0
+ },
+ "persistence": {
+  "tp": 1102,
+  "fp": 36,
+  "fn": 39
+ },
+ "first_occurrences": 39,
+ "first_occurrences_flagged": 39,
+ "first_occurrences_unavoidable": 0,
+ "lead_q_median_pct": 40.59868774414062,
+ "margin_lopo_fa_max": 0.01,
+ "margin_lopo": {
+  "tp": 793,
+  "fp": 130,
+  "fn": 348,
+  "first_occurrences_flagged": 15
+ },
+ "either_persistence_or_margin": {
+  "tp": 1117,
+  "fp": 152
+ }
+}

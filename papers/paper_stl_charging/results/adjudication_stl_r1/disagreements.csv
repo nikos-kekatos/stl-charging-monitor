@@ -1,0 +1,4 @@
+ID,label_A,confidence_A,cause_A,label_B,confidence_B,cause_B
+S004,0,high,all steps and switches in band,2,high,taper at 3.6 V limit only
+S056,0,high,levels and switches in band. rest at 80 in band,2,high,cut or taper only at 3.6 V limit
+S060,0,high,levels and switches in band. rest at 80 in band,2,high,cut or taper only at 3.6 V limit

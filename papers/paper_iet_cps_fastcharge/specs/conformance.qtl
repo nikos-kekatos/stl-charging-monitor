@@ -1,0 +1,20 @@
+// conformance.qtl -- first-order past-time conformance properties (DejaVu 2.1), reported
+// descriptively (ANALYSIS_PLAN.FROZEN-20261024.md Section 1). Untimed: no metric operator, so the
+// BDD time encoding (PROPERTIES.md, smoke tests) does not arise.
+// Events from experiments/abstraction_causal.py (EVENT_DIR mode). steplevel(k,c) is emitted when
+// step k ends: c is the median plateau current of the step in centi-C at 0.05C resolution.
+
+pred cycle(n), step(k,c), steplevel(k,c), stepend(k), vlim(k), pause(k), resume(k), cv, chend, gap(d)
+
+// A fast step (above 1.05C) reaches the cycler voltage limit before its planned end.
+prop fastStepNotVoltageLimited :
+  Forall k . vlim(k) -> false
+
+// Step k runs at the same measured level as its previous occurrence (each change counts once).
+prop stepLevelConsistent :
+  Forall k . Forall c . steplevel(k,c) ->
+    ! (exists d . (@ ((! (exists e . steplevel(k,e))) S steplevel(k,d))) & (d < c | d > c))
+
+// The cycler records no sampling gap above 60 s inside a charge.
+prop noDataGap :
+  Forall d . gap(d) -> false

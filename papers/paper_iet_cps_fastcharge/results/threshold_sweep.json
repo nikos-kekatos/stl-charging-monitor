@@ -1,0 +1,74 @@
+[
+ {
+  "variant": "paper configuration (DV_TRIG 5 mV, two samples, onset 2, CV at 3.5995 V)",
+  "charges": 78639,
+  "deviation %": 0.44,
+  "insufficient %": 15.9,
+  "taper %": 36.54,
+  "none %": 47.12
+ },
+ {
+  "variant": "step-down window 3 mV",
+  "charges": 78639,
+  "deviation %": 0.59,
+  "insufficient %": 15.75,
+  "taper %": 35.03,
+  "none %": 48.63
+ },
+ {
+  "variant": "step-down window 8 mV",
+  "charges": 78639,
+  "deviation %": 0.4,
+  "insufficient %": 15.94,
+  "taper %": 38.9,
+  "none %": 44.76
+ },
+ {
+  "variant": "limit event after one sample",
+  "charges": 78639,
+  "deviation %": 0.4,
+  "insufficient %": 15.93,
+  "taper %": 36.54,
+  "none %": 47.12
+ },
+ {
+  "variant": "limit event after three samples",
+  "charges": 78639,
+  "deviation %": 0.45,
+  "insufficient %": 15.89,
+  "taper %": 36.54,
+  "none %": 47.12
+ },
+ {
+  "variant": "observed onset with one sample",
+  "charges": 78639,
+  "deviation %": 0.44,
+  "insufficient %": 15.2,
+  "taper %": 37.24,
+  "none %": 47.12
+ },
+ {
+  "variant": "observed onset with three samples",
+  "charges": 78639,
+  "deviation %": 0.44,
+  "insufficient %": 16.96,
+  "taper %": 35.48,
+  "none %": 47.12
+ },
+ {
+  "variant": "constant voltage from 3.596 V",
+  "charges": 78639,
+  "deviation %": 0.44,
+  "insufficient %": 15.9,
+  "taper %": 36.54,
+  "none %": 47.12
+ },
+ {
+  "variant": "constant voltage from 3.598 V",
+  "charges": 78639,
+  "deviation %": 0.44,
+  "insufficient %": 15.9,
+  "taper %": 36.54,
+  "none %": 47.12
+ }
+]

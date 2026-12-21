@@ -1,0 +1,68 @@
+ID,label,q_departure,confidence,cause
+R000,2,,high,early switch and taper at 3.6 V limit
+R001,2,,high,early switch at 3.599 V then taper at limit
+R002,2,,high,early switch at 3.600 V then taper at limit
+R003,2,,high,early switch at 3.600 V
+R004,1,71.0,high,slow ramp below 4.25C band with voltage below limit
+R005,2,,high,taper from 60% at voltage limit
+R006,2,,high,early switch at 3.600 V then taper at limit
+R007,2,,high,lower plateau after 3.599 V then taper
+R008,3,,high,404 s sampling gap from 37% to 70%
+R009,2,,high,lower plateau after 3.599 V then taper
+R010,2,,high,early switch at 3.600 V
+R011,2,,high,lower plateau after 3.598 V then taper
+R012,2,,high,early step down at 3.599 V then taper
+R013,2,,high,taper from 23% at limit and charge ends at limit
+R014,2,,high,early switch at 3.600 V
+R015,2,,high,level sag at limit before switch
+R016,2,,high,lower plateau after 3.598 V then taper
+R017,2,,high,level sag at limit then taper
+R018,2,,high,taper at voltage limit
+R019,2,,high,taper at voltage limit
+R020,2,,high,taper at voltage limit
+R021,2,,high,lower plateau after 3.598 V then taper
+R022,2,,high,dropout and taper at voltage limit
+R023,2,,high,early switch at 3.600 V
+R024,2,,high,early switch at 3.601 V then taper
+R025,1,82.0,low,1C switch late at 83.2% with current near 1.9C
+R026,2,,high,lower plateau after 3.600 V then taper
+R027,2,,high,early switch at 3.600 V
+R028,0,,high,follows declaration with final CV at limit
+R029,2,,high,dropout at 3.600 V then taper at limit
+R030,2,,high,early switch at 3.600 V
+R031,1,82.0,low,1C switch late at 83.2% with current near 2.4C
+R032,2,,high,early switch at 3.600 V then taper
+R033,2,,high,early switch at 3.600 V
+R034,2,,high,lower plateau after 3.599 V then taper to end
+R035,1,82.0,low,1C switch late at 82.3% with current near 4.3C
+R036,2,,high,dropout at 3.600 V then taper at limit
+R037,2,,high,lower plateau after 3.599 V
+R038,1,82.0,low,1C switch late at 82.4% with current near 2.8C
+R039,1,19.6,high,C2 level 4.55C not 4.85C at 3.54 V
+R040,2,,high,early switch at 3.600 V then taper
+R041,3,,high,521 s sampling gap from 16.7% to 68.8%
+R042,2,,high,early switch at 3.600 V then taper
+R043,1,82.0,low,1C switch late at 82.4% with current near 2.4C
+R044,2,,high,early switch at 3.600 V
+R045,1,82.0,low,1C switch late at 83.3% with current near 1.5C
+R046,2,,high,early switch at 3.600 V then taper
+R047,2,,high,lower plateau after 3.599 V then taper to end
+R048,2,,high,early switch at 3.600 V
+R049,2,,high,early switch at 3.600 V
+R050,2,,high,early switch at 3.600 V
+R051,2,,high,early switch at 3.600 V then taper
+R052,2,,low,step down after noisy 3.602 V spike baseline 3.592 V
+R053,2,,low,slow ramp after switch reaches 3.598 V by band end
+R054,2,,high,early switch at 3.600 V then taper
+R055,2,,high,early switch at 3.600 V then taper
+R056,2,,high,step down at 3.600 V then lower plateau
+R057,2,,high,dropout at 3.599 V then taper to end at limit
+R058,2,,high,early switch at 3.600 V
+R059,3,,high,505 s sampling gap from 11.4% to 61.9%
+R060,2,,high,taper at limit and 6C blocked by limit
+R061,2,,high,early switch at 3.600 V then taper
+R062,2,,high,dropout at 3.598 V then lower plateau and taper
+R063,2,,high,early switch at 3.600 V then taper
+R064,3,,high,364 s sampling gap from 49.5% to 79.8%
+R065,2,,high,lower plateau after 3.599 V
+R066,2,,high,dropout at 3.600 V then lower plateau

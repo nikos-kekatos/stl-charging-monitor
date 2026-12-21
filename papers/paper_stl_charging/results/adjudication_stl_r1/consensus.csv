@@ -1,0 +1,4 @@
+ID,label,reason
+S004,0,Taper at 3.6 V from 77.8 % stays in 4.252C band (min 4.185C); all switches in band
+S056,0,Taper at 3.6 V from 57.1 % stays in 5.6C band (min 5.534C); switch at 57.8 % in band
+S060,0,Taper at 3.6 V from 51.6 % stays in 6C band (min 5.947C); switch at 52.0 % in band
